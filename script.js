@@ -728,48 +728,17 @@ document.addEventListener("DOMContentLoaded", () => {
     const btn = form.querySelector("button[type=submit]");
     const ok = form.querySelector(".form-ok");
     const err = form.querySelector(".form-err");
-    const showErr = msg => { if (err) { err.textContent = msg; err.classList.add("show"); } };
     if (err) err.classList.remove("show");
-    if (ok) ok.classList.remove("show");
-    // হানিপট: "website" ঘর ভরা থাকলে স্প্যাম — নীরবে বাতিল
-    // (ধন্যবাদের বার্তা দেখিয়ে, কিন্তু কিছু পাঠানো হয় না)।
-    const hp = form.querySelector('input[name="website"]');
-    if (hp && hp.value.trim()) {
-      if (ok) ok.classList.add("show");
-      form.reset();
-      return true;
+    if (ok) {
+      ok.textContent = lang === "bn"
+        ? "ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।"
+        : "Demo complete: no information was sent to or stored on a server.";
+      ok.classList.add("show");
     }
-    // ডেমো মোডে কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয় না।
     if (btn) btn.disabled = true;
-    if (ok) { ok.textContent = lang === "bn" ? "ডেমো সফল: কোনো তথ্য পাঠানো বা সংরক্ষণ করা হয়নি।" : "Demo complete: no information was sent or stored."; ok.classList.add("show"); }
     form.reset();
     if (btn) btn.disabled = false;
     return true;
-    const origText = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = t("form.sending");
-    try {
-      const res = await fetch(SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/" + table, {
-        method: "POST",
-        headers: {
-          apikey: SUPABASE_ANON_KEY,
-          Authorization: "Bearer " + SUPABASE_ANON_KEY,
-          "Content-Type": "application/json",
-          Prefer: "return=minimal"
-        },
-        body: JSON.stringify(payload)
-      });
-      if (!res.ok) throw new Error("Supabase insert failed: " + res.status);
-      if (ok) ok.classList.add("show");
-      form.reset();
-      return true;
-    } catch (e) {
-      showErr(t("form.error"));
-      return false;
-    } finally {
-      btn.disabled = false;
-      btn.textContent = origText;
-    }
   }
   function phoneGuard(form, phoneEl) {
     if (validPhone(phoneEl.value)) return true;
