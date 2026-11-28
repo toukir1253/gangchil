@@ -10,43 +10,43 @@ const I18N = {
     "nav.how": "কীভাবে কাজ করে",
     "nav.profit": "লাভের ভাগ",
     "nav.join": "যোগ দিন",
-    "hero.eyebrow": "কৃষি প্ল্যাটফর্ম — ইন্টারঅ্যাকটিভ ডেমো",
-    "hero.title": "কৃষি উদ্যোগ ও ডিজিটাল সংযোগ — এক প্ল্যাটফর্মে",
-    "hero.sub": "কৃষক, উৎপাদন ও বাজারকে এক প্ল্যাটফর্মে আনার একটি পরীক্ষামূলক ধারণা।",
+    "hero.eyebrow": "প্রজেক্ট আলফা — কৃষি ফিনটেক প্ল্যাটফর্ম",
+    "hero.title": "খামার আর ইনভেস্ট — এক প্ল্যাটফর্মে",
+    "hero.sub": "আপনি ইনভেস্ট করবেন, খামারী খামার করবেন, আর সবকিছু দেখভাল করবে গাংচিল। খামারের লাভে সবার ভাগ।",
     "hero.cta1": "প্রজেক্ট দেখুন",
-    "hero.cta2": "ডেমো সম্পর্কে জানুন",
-    "hero.chip1": "নমুনা প্রকল্পের তথ্য",
-    "hero.chip2": "ধারণাভিত্তিক প্রদর্শনী",
-    "hero.chip3": "নমুনা অগ্রগতি",
-    "hero.start": "প্রকল্পের তথ্যগুলো নমুনা",
-    "hero.tagline": "কৃষি উদ্যোগের জন্য একটি ডিজিটাল সংযোগ",
+    "hero.cta2": "ইনভেস্ট করতে চাই",
+    "hero.chip1": "লিখিত চুক্তি ও স্ট্যাম্প",
+    "hero.chip2": "সরাসরি এসে দেখতে পারবেন",
+    "hero.chip3": "মাসিক WhatsApp আপডেট",
+    "hero.start": "সব প্রজেক্ট শুরু: জানুয়ারি ২০২৭",
+    "hero.tagline": "connecting farms / corporate trade",
     "stats.title": "সবকিছু খোলাখুলি — গাংচিল ড্যাশবোর্ড",
-    "stats.sub": "ড্যাশবোর্ডে প্রদর্শিত সব সংখ্যা নমুনা; কোনো বাস্তব বিনিয়োগ বা ব্যবহারকারীর তথ্য নয়।",
+    "stats.sub": "কতজন খামারী, কতজন ইনভেস্টর, মোট কত ইনভেস্ট — সব সংখ্যা এখানেই দেখা যায়।",
     "stats.farmers": "খামারী",
     "stats.investors": "ইনভেস্টর",
     "stats.invested": "মোট ইনভেস্ট (টাকা)",
     "stats.projects": "প্রজেক্ট",
-    "stats.note": "নমুনা ডেটা; লাইভ আপডেট নয়।",
+    "stats.note": "সংখ্যাগুলো নিয়মিত আপডেট করা হয়।",
     "how.eyebrow": "কীভাবে কাজ করে",
     "how.title": "তিন পক্ষ, একটাই প্ল্যাটফর্ম",
     "how.sub": "গাংচিল মাঝখানে থেকে সবকিছু সাজায় — ইনভেস্টর টাকা দেন, খামারী কাজ করেন, গাংচিল সব দেখভাল করে।",
-    "how.1t": "অংশগ্রহণকারী প্রকল্প বেছে নেবেন",
-    "how.1d": "ডেমোতে প্রকল্পের বিবরণ ও নমুনা বাজেট দেখবেন।",
+    "how.1t": "ইনভেস্টর ইনভেস্ট করবেন",
+    "how.1d": "পছন্দের প্রজেক্ট বেছে ইনভেস্ট করবেন। লিখিত চুক্তি ও স্ট্যাম্প থাকবে।",
     "how.2t": "খামারী খামার করবেন",
     "how.2d": "খামারী জমিতে কাজ করবেন — চিংড়ি, গরু, আম, মুরগি, ধান, সবজি। খামারের কাজ খামারীর হাতে।",
     "how.3t": "গাংচিল সব দেখবে",
-    "how.3d": "ভবিষ্যৎ প্ল্যাটফর্মে হিসাব ও অগ্রগতি দেখানোর ধারণা এখানে তুলে ধরা হয়েছে।",
+    "how.3d": "প্ল্যাটফর্ম টাকা খামারীর কাছে পৌঁছে দেবে, হিসাব রাখবে, আপডেট দেবে, আর লাভ ভাগ করে দেবে।",
     "split.eyebrow": "লাভের ভাগ",
-    "split.title": "লাভ বণ্টনের একটি নমুনা কাঠামো",
+    "split.title": "লাভ হলে ভাগ হবে এভাবে",
     "split.sub": "প্রজেক্টের লাভ তিন ভাগে ভাগ হয় — সবচেয়ে বড় ভাগ খামারীর।",
     "split.farmer": "খামারী",
     "split.investor": "ইনভেস্টর",
     "split.platform": "গাংচিল",
-    "split.note": "উদাহরণ: নিট লাভ ১,০০,০০০ টাকা হলে ৬০:২৫:১৫ অনুপাতে যথাক্রমে ৬০,০০০, ২৫,০০০ ও ১৫,০০০ টাকা। এটি কেবল গণনার নমুনা, আয়ের প্রতিশ্রুতি নয়।",
-    "split.loss": "লোকসান, দায় ও ঝুঁকি ভবিষ্যতের লিখিত চুক্তিতে নির্ধারণ করতে হবে; এই ডেমো কোনো নিশ্চয়তা দেয় না।",
+    "split.note": "ইনভেস্টরের ২৫% মানে প্রজেক্টের আসল লাভের ২৫% — এটা নির্দিষ্ট কোনো রিটার্ন নয়। প্রজেক্টে যত লাভ হবে, তার ২৫% ইনভেস্টর পাবেন। লাভ কম হলে পাওনাও কম হবে।",
+    "split.loss": "প্রজেক্টে লস হলে ইনভেস্টর আর গাংচিল বহন করবে — খামারী নয়।",
     "proj.eyebrow": "আমাদের প্রজেক্ট",
-    "proj.title": "কোন প্রকল্পের ধারণাটি দেখতে চান?",
-    "proj.sub": "প্রকল্পের বিবরণ, বাজেট ও সম্ভাব্য ফলাফলের সব তথ্য প্রদর্শনীর জন্য; যাচাইকৃত প্রস্তাব নয়।",
+    "proj.title": "কোন প্রজেক্টে ইনভেস্ট করবেন?",
+    "proj.sub": "প্রতিটা প্রজেক্ট আলাদা — পছন্দের প্রজেক্ট বেছে ইনভেস্ট করবেন। লাভের % আনুমানিক, নির্দিষ্ট নয়।",
     "proj.budget": "বাজেট",
     "proj.duration": "মেয়াদ",
     "proj.location": "জায়গা",
@@ -54,25 +54,25 @@ const I18N = {
     "proj.returnNote": "আনুমানিক — নির্দিষ্ট নয়",
     "proj.months": "মাস",
     "proj.lakh": "লাখ টাকা",
-    "proj.invest": "প্রকল্পের বিস্তারিত দেখুন",
+    "proj.invest": "এই প্রজেক্টে ইনভেস্ট করতে চাই",
     "proj.start": "শুরু: জানুয়ারি ২০২৭",
     "terms.eyebrow": "ইনভেস্টের নিয়ম",
-    "terms.title": "ডেমো ব্যবহারের আগে জেনে নিন",
-    "terms.1": "এই ডেমোতে কোনো বিনিয়োগ গ্রহণ করা হয় না।",
-    "terms.2": "প্রকল্পের বাজেট ও বিবরণ নমুনা তথ্য।",
-    "terms.3": "লাভ, লোকসান বা মেয়াদের কোনো নিশ্চয়তা দেওয়া হচ্ছে না।",
-    "terms.4": "কোনো চুক্তি বা আর্থিক দায় এই ডেমো থেকে তৈরি হয় না।",
-    "terms.5": "ছবি ও প্রকল্পের বিবরণ নমুনা; বাস্তব পরিদর্শনের নিশ্চয়তা নয়।",
-    "terms.6": "লাইভ আপডেট বা WhatsApp সেবা এই সংস্করণে চালু নেই।",
-    "terms.pay": "ভবিষ্যৎ পেমেন্ট ব্যবস্থা (চালু নয়):",
+    "terms.title": "ইনভেস্ট করার আগে জেনে নিন",
+    "terms.1": "সর্বনিম্ন ইনভেস্ট ৫,০০০ টাকা — সর্বোচ্চ কোনো সীমা নেই।",
+    "terms.2": "প্রতিটা প্রজেক্টে আলাদা করে ইনভেস্ট করবেন — পছন্দের প্রজেক্ট বেছে নিন।",
+    "terms.3": "প্রজেক্ট শেষ হলে লাভ পাবেন — ৪ মাসের প্রজেক্ট হলে ৪ মাসে, ১২ মাসের হলে ১২ মাসে।",
+    "terms.4": "লিখিত চুক্তি, কাগজপত্র ও স্ট্যাম্প থাকবে — সবকিছু কাগজে-কলমে।",
+    "terms.5": "চাইলে সশরীরে এসে প্রজেক্ট দেখে যেতে পারবেন — নিজের চোখে দেখে তারপর ইনভেস্ট করবেন।",
+    "terms.6": "আপডেট পাবেন প্রতি মাসে WhatsApp গ্রুপে, আর ওয়েবসাইটে প্রতিদিন।",
+    "terms.pay": "লেনদেনের মাধ্যম:",
     "pay.bkash": "বিকাশ",
     "pay.nagad": "নগদ",
     "pay.bank": "ব্যাংক ট্রান্সফার",
-    "terms.license": "এটি ডেমো প্রকল্প; কোনো নিবন্ধন, লাইসেন্স বা বিনিয়োগ-গ্রহণের দাবি করা হচ্ছে না।",
+    "terms.license": "কোম্পানি নিবন্ধন ও ট্রেড লাইসেন্স প্রক্রিয়াধীন — শীঘ্রই যুক্ত হবে।",
     "join.eyebrow": "যোগ দিন",
-    "join.title": "ইন্টারঅ্যাকটিভ ডেমো ফর্ম",
-    "join.sub": "ফর্ম জমা দিয়ে শুধু স্ক্রিনে ডেমো প্রতিক্রিয়া দেখুন; কোনো তথ্য পাঠানো বা সংরক্ষণ করা হয় না।",
-    "join.tabInvestor": "বিনিয়োগকারী হিসেবে (ডেমো)",
+    "join.title": "ইনভেস্টর বা খামারী — ফর্ম পূরণ করুন",
+    "join.sub": "ফর্ম পূরণ করলেই হবে — গাংচিল টিম আপনার সাথে যোগাযোগ করবে।",
+    "join.tabInvestor": "ইনভেস্টর হিসেবে",
     "join.tabFarmer": "খামারী হিসেবে",
     "form.name": "আপনার নাম",
     "form.namePh": "নাম লিখুন",
@@ -80,15 +80,15 @@ const I18N = {
     "form.phonePh": "যেমন: 01XXXXXXXXX",
     "form.project": "কোন প্রজেক্টে ইনভেস্ট করবেন",
     "form.projectPh": "প্রজেক্ট বেছে নিন",
-    "form.amount": "নমুনা বিনিয়োগের পরিমাণ (শুধু ডেমো)",
-    "form.amountPh": "যেমন: ৫০০০০ (নমুনা)",
+    "form.amount": "কত টাকা ইনভেস্ট করবেন",
+    "form.amountPh": "যেমন: ৫০০০০",
     "form.farmType": "কীসের খামার",
     "form.farmTypePh": "খামারের ধরন বেছে নিন",
     "form.land": "জমির পরিমাণ ও ঠিকানা",
     "form.landPh": "যেমন: ২ বিঘা, সাতক্ষীরা",
-    "form.submit": "ডেমো জমা দিন",
+    "form.submit": "জমা দিন",
     "form.sending": "পাঠানো হচ্ছে…",
-    "form.ok": "ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।",
+    "form.ok": "ধন্যবাদ! আপনার তথ্য পেয়েছি। গাংচিল টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।",
     "form.error": "দুঃখিত, এখন ফর্ম জমা দেওয়া যাচ্ছে না। সরাসরি যোগাযোগ করুন — ফোন: 01909-787087।",
     "form.phoneError": "সঠিক ফোন নম্বর দিন — যেমন: 01XXXXXXXXX",
     "farmTypes": ["চিংড়ির ঘের", "গরু ও ছাগলের খামার", "আম বাগান", "মুরগির ফার্ম", "কৃষি", "সবজি", "অন্যান্য"],
@@ -117,14 +117,14 @@ const I18N = {
     "proj.dDemo": "ডেমো বিবরণ — লঞ্চের আগে মালিক আসল বিবরণ বসাবেন।",
     "market.eyebrow": "বেচা-কেনা",
     "market.title": "গাংচিল বাজার",
-    "market.sub": "নমুনা পণ্য ও বাজারের অভিজ্ঞতা দেখানোর জন্য এই অংশটি তৈরি। কোনো অর্ডার নেওয়া হয় না।",
-    "market.sell": "পণ্য তালিকার ডেমো দেখুন",
+    "market.sub": "খামারীরা এখানে তাদের পণ্য রাখেন — চিংড়ি, মুরগি, গরু, আম। কিনতে চাইলে আবেদন করুন।",
+    "market.sell": "বিক্রি করতে চাই",
     "market.buy": "কিনতে চাই",
     "market.seller": "বিক্রেতা",
     "market.quantity": "পরিমাণ",
     "market.price": "দাম",
     "market.location": "জায়গা",
-    "market.demoNote": "সব পণ্য ও দাম নমুনা; বাস্তব বিক্রয় নয়।",
+    "market.demoNote": "ডেমো তালিকা — আসল পণ্যের তালিকা এখানে দেখা যাবে।",
     "market.empty": "এখনো কোনো পণ্য নেই — প্রথমে আপনিই বিক্রি করুন!",
     "buy.title": "এই পণ্যটি কিনতে চাই",
     "buy.qty": "কতটুকু নিতে চান",
@@ -172,7 +172,45 @@ const I18N = {
     "auth.unavailable": "লগইন এখন করা যাচ্ছে না। পরে আবার চেষ্টা করুন।",
     "auth.needLogin": "কিনতে হলে লগইন করুন।",
     "auth.needLoginSell": "বিক্রি করতে হলে লগইন করুন।",
-    "auth.farmerOnly": "বিক্রি শুধু খামারী অ্যাকাউন্টের জন্য। পণ্য দিতে খামারী হিসাবে সাইন আপ করুন।"
+    "auth.farmerOnly": "বিক্রি শুধু খামারী অ্যাকাউন্টের জন্য। পণ্য দিতে খামারী হিসাবে সাইন আপ করুন।",
+    "inv.eyebrow": "বিনিয়োগকারীর অভিজ্ঞতা",
+    "inv.title": "নমুনা ইনভেস্ট করে দেখুন",
+    "inv.sub": "প্রজেক্ট বেছে নমুনা বরাদ্দ দিন এবং বরাদ্দ কেমন দেখাবে তা দেখুন। এখানে কোনো টাকা নেওয়া হয় না।",
+    "inv.project": "প্রকল্প নির্বাচন",
+    "inv.budget": "আপনার মোট নমুনা বরাদ্দ (টাকা)",
+    "inv.progress": "প্রকল্পের নমুনা অগ্রগতি",
+    "inv.note": "অগ্রগতির ধাপগুলো কেবল প্রদর্শনের জন্য; কোনো বাস্তব প্রকল্পের লাইভ রিপোর্ট নয়।",
+    "inv.selBudget": "নির্বাচিত প্রকল্পের নমুনা বাজেট",
+    "inv.yourAlloc": "আপনার নমুনা বরাদ্দ",
+    "inv.share": "বাজেটের অংশ",
+    "inv.allocNote": "বরাদ্দটি প্রকল্পের মোট নমুনা বাজেটের তুলনায় দেখানো হয়েছে।",
+    "inv.phase": "পর্যায়",
+    "inv.currentPhase": "নমুনা বর্তমান ধাপ",
+    "inv.nextPhase": "পরবর্তী নমুনা ধাপ",
+    "calc.title": "স্বচ্ছতা যাচাই — নমুনা হিসাব",
+    "calc.sub": "প্রকল্পের মোট বিক্রয় থেকে পরিচালন খরচ বাদ দিয়ে নিট লাভ/লোকসান নির্ণয় করুন। ৬০:২৫:১৫ ভাগ কেবল নিট লাভ থাকলেই প্রযোজ্য হবে।",
+    "calc.sales": "মোট বিক্রয় (টাকা)",
+    "calc.cost": "মোট খরচ (টাকা)",
+    "calc.net": "নিট ফল",
+    "calc.note": "এটি নিট লাভের বণ্টন; মূলধন ফেরত/কর/অন্যান্য দায়ের নিয়ম এখানে অন্তর্ভুক্ত নয়।",
+    "calc.loss": "নমুনা লোকসান",
+    "calc.lossText": "বিক্রয় খরচের চেয়ে কম। লাভ নেই, তাই ৬০:২৫:১৫ বণ্টন প্রযোজ্য নয়। লোকসান কার দায় হবে তা লিখিত চুক্তিতে নির্ধারণ করতে হবে।",
+    "calc.riskTitle": "ঝুঁকি ও লোকসানের নিয়ম:",
+    "calc.risk": "বিক্রয় কমে যাওয়া, রোগ/পোকা, আবহাওয়া, বাজারদর, পরিবহন ও সংরক্ষণ ব্যয় বাড়তে পারে। লোকসান হলে এই লাভ-বণ্টন সূত্রে কোনো পক্ষের লাভ দেখানো হবে না; কে কী ক্ষতি বহন করবে তা বাস্তব চুক্তিতে স্পষ্ট করতে হবে।",
+    "market.searchPh": "পণ্যের নাম বা অবস্থান খুঁজুন",
+    "market.allCat": "সব ক্যাটাগরি",
+    "market.allLoc": "সব অবস্থান",
+    "market.detail": "বিস্তারিত",
+    "market.listNote": "পণ্যের তথ্য নমুনা; বাস্তব অর্ডার গ্রহণ করা হয় না।",
+    "proj.planCost": "বাজেটের নমুনা বণ্টন",
+    "proj.phases": "পর্যায় ও মেয়াদ",
+    "proj.risks": "ঝুঁকি",
+    "proj.sampleIO": "সম্ভাব্য আয়-ব্যয়ের নমুনা",
+    "proj.sampleBudget": "বাজেট",
+    "proj.sampleSales": "নমুনা বিক্রয়",
+    "proj.sampleCost": "নমুনা খরচ",
+    "proj.sampleNet": "সম্ভাব্য নিট",
+    "proj.sampleIOTxt": "প্রকৃত ফল ভিন্ন হতে পারে।"
   },
   en: {
     "nav.projects": "Projects",
@@ -180,7 +218,7 @@ const I18N = {
     "nav.profit": "Profit share",
     "nav.join": "Join",
     "hero.eyebrow": "Project Alpha — Agri-Fintech Platform",
-    "hero.title": "Agriculture and digital collaboration — on one platform",
+    "hero.title": "Farms and investment — on one platform",
     "hero.sub": "You invest, the farmer farms, and Gangchil takes care of everything. Everyone shares the farm's profit.",
     "hero.cta1": "See the projects",
     "hero.cta2": "I want to invest",
@@ -188,14 +226,14 @@ const I18N = {
     "hero.chip2": "Visit and see for yourself",
     "hero.chip3": "Monthly WhatsApp updates",
     "hero.start": "All projects start: January 2027",
-    "hero.tagline": "A digital connection for agricultural ventures",
+    "hero.tagline": "Invest in farms — share the harvest",
     "stats.title": "Everything in the open — the Gangchil dashboard",
     "stats.sub": "How many farmers, how many investors, how much invested — every number is visible here.",
     "stats.farmers": "Farmers",
     "stats.investors": "Investors",
     "stats.invested": "Total invested (BDT)",
     "stats.projects": "Projects",
-    "stats.note": "Sample data only; no live updates.",
+    "stats.note": "Numbers are updated regularly.",
     "how.eyebrow": "How it works",
     "how.title": "Three parties, one platform",
     "how.sub": "Gangchil sits in the middle and organises everything — the investor provides the money, the farmer does the work, Gangchil looks after it all.",
@@ -212,7 +250,7 @@ const I18N = {
     "split.investor": "Investor",
     "split.platform": "Gangchil",
     "split.note": "The investor's 25% means 25% of the project's actual profit — it is not a fixed return. Whatever profit the project makes, the investor gets 25% of it. Less profit means a smaller payout.",
-    "split.loss": "Losses, liabilities and risk allocation require a future written agreement; this demo provides no guarantee.",
+    "split.loss": "If a project makes a loss, the investor and Gangchil bear it — not the farmer.",
     "proj.eyebrow": "Our projects",
     "proj.title": "Which project will you invest in?",
     "proj.sub": "Every project is separate — pick the one you like and invest in it. The profit % is approximate, not fixed.",
@@ -237,11 +275,11 @@ const I18N = {
     "pay.bkash": "bKash",
     "pay.nagad": "Nagad",
     "pay.bank": "Bank transfer",
-    "terms.license": "This is a demo project; no registration, licence or investment acceptance is claimed.",
+    "terms.license": "Company registration and trade licence are in progress — coming soon.",
     "join.eyebrow": "Join",
     "join.title": "Investor or farmer — fill in the form",
-    "join.sub": "Submit the form to see a demo response only; no information is sent or stored.",
-    "join.tabInvestor": "As an investor (demo)",
+    "join.sub": "Just fill in the form — the Gangchil team will contact you.",
+    "join.tabInvestor": "As an investor",
     "join.tabFarmer": "As a farmer",
     "form.name": "Your name",
     "form.namePh": "Enter your name",
@@ -249,15 +287,15 @@ const I18N = {
     "form.phonePh": "e.g. 01XXXXXXXXX",
     "form.project": "Which project will you invest in",
     "form.projectPh": "Choose a project",
-    "form.amount": "Sample amount (demo only)",
-    "form.amountPh": "e.g. 50000 (sample)",
+    "form.amount": "How much will you invest",
+    "form.amountPh": "e.g. 50000",
     "form.farmType": "What kind of farm",
     "form.farmTypePh": "Choose a farm type",
     "form.land": "Land size and location",
     "form.landPh": "e.g. 2 bigha, Satkhira",
-    "form.submit": "Submit demo",
+    "form.submit": "Submit",
     "form.sending": "Sending…",
-    "form.ok": "Demo complete: no information was sent to or stored on a server.",
+    "form.ok": "Thank you! We received your details. The Gangchil team will contact you soon.",
     "form.error": "Sorry, the form cannot be submitted right now. Please contact us directly — phone: 01909-787087.",
     "form.phoneError": "Enter a valid phone number — e.g. 01XXXXXXXXX",
     "farmTypes": ["Shrimp gher", "Cow & goat farm", "Mango orchard", "Chicken farm", "Agriculture", "Vegetables", "Other"],
@@ -286,14 +324,14 @@ const I18N = {
     "proj.dDemo": "Demo details — the owner will replace these with real project details before launch.",
     "market.eyebrow": "Buy & sell",
     "market.title": "Gangchil Marketplace",
-    "market.sub": "Sample products illustrate the marketplace experience. No orders are accepted.",
-    "market.sell": "Preview listing demo",
+    "market.sub": "Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.",
+    "market.sell": "Sell a product",
     "market.buy": "I want to buy",
     "market.seller": "Seller",
     "market.quantity": "Quantity",
     "market.price": "Price",
     "market.location": "Location",
-    "market.demoNote": "All products and prices are samples, not real offers.",
+    "market.demoNote": "Demo listings — real products will appear here.",
     "market.empty": "No products listed yet — be the first to sell!",
     "buy.title": "Buy this product",
     "buy.qty": "How much do you want?",
@@ -341,40 +379,49 @@ const I18N = {
     "auth.unavailable": "Login is unavailable right now. Please try again later.",
     "auth.needLogin": "Please log in to buy.",
     "auth.needLoginSell": "Please log in to sell.",
-    "auth.farmerOnly": "Selling is for farmer accounts only. Sign up as a farmer to list products."
+    "auth.farmerOnly": "Selling is for farmer accounts only. Sign up as a farmer to list products.",
+    "inv.eyebrow": "Investor experience",
+    "inv.title": "Try a sample investment",
+    "inv.sub": "Choose a project, enter a sample amount, and see how the allocation would look. No money is taken here.",
+    "inv.project": "Choose a project",
+    "inv.budget": "Your total sample amount (BDT)",
+    "inv.progress": "Sample project progress",
+    "inv.note": "The progress steps are shown for display only; this is not a live report of a real project.",
+    "inv.selBudget": "Sample budget of the selected project",
+    "inv.yourAlloc": "Your sample amount",
+    "inv.share": "Share of the budget",
+    "inv.allocNote": "The amount is shown against the project's total sample budget.",
+    "inv.phase": "Phase",
+    "inv.currentPhase": "Sample current step",
+    "inv.nextPhase": "Next sample step",
+    "calc.title": "Transparency check — sample calculation",
+    "calc.sub": "Take a project's total sales, subtract the operating costs, and see the net profit or loss. The 60:25:15 split only applies when there is a net profit.",
+    "calc.sales": "Total sales (BDT)",
+    "calc.cost": "Total costs (BDT)",
+    "calc.net": "Net result",
+    "calc.note": "This is the split of net profit; rules about capital return, tax and other liabilities are not included here.",
+    "calc.loss": "Sample loss",
+    "calc.lossText": "Sales are below costs. There is no profit, so the 60:25:15 split does not apply. Who bears the loss must be set in the written agreement.",
+    "calc.riskTitle": "Risk and loss rules:",
+    "calc.risk": "Sales can fall, disease or pests can strike, weather can turn, market prices can drop, and transport and storage costs can rise. If there is a loss, this profit-split formula shows no profit for any party; who bears which loss must be clear in the written agreement.",
+    "market.searchPh": "Search by product name or place",
+    "market.allCat": "All categories",
+    "market.allLoc": "All locations",
+    "market.detail": "Details",
+    "market.listNote": "Product information is a sample; real orders are not accepted.",
+    "proj.planCost": "Sample budget split",
+    "proj.phases": "Phases and duration",
+    "proj.risks": "Risks",
+    "proj.sampleIO": "Sample income and costs",
+    "proj.sampleBudget": "Budget",
+    "proj.sampleSales": "Sample sales",
+    "proj.sampleCost": "Sample costs",
+    "proj.sampleNet": "Possible net",
+    "proj.sampleIOTxt": "Actual results may differ."
   }
 };
 
-
-/* ---------- প্রকল্পভিত্তিক নমুনা পরিকল্পনা ---------- */
-const PROJECT_PLANS = {
- shrimp:{phase:["ঘের প্রস্তুতি","পোনা ছাড়ার পর পরিচর্যা","হারভেস্ট ও বিক্রি"],cost:[["ঘের লিজ ও প্রস্তুতি",20],["পোনা",18],["খাবার ও পরিচর্যা",42],["শ্রমিক, ওষুধ ও পানি ব্যবস্থাপনা",20]],risk:["ভাইরাস/রোগে মৃত্যু","লবণাক্ততা ও পানির মানের পরিবর্তন","বাজারদর কমে যাওয়া"],sales:130,expense:100},
- "cow-goat":{phase:["শেড ও পশু নির্বাচন","পালন ও স্বাস্থ্য ব্যবস্থাপনা","দুধ/বাচ্চা/পশু বিক্রি"],cost:[["পশু ক্রয়",55],["শেড ও সরঞ্জাম",15],["খাদ্য",20],["চিকিৎসা ও শ্রম",10]],risk:["রোগ ও মৃত্যুঝুঁকি","খাদ্যের দাম বৃদ্ধি","বাজারদর ওঠানামা"],sales:125,expense:100},
- mango:{phase:["জমি ও চারা প্রস্তুতি","পরিচর্যা ও ফল ধারণ","ফসল সংগ্রহ ও বিক্রি"],cost:[["জমি লিজ ও প্রস্তুতি",15],["চারা",20],["সার-সেচ ও পরিচর্যা",35],["শ্রম ও পরিবহন",30]],risk:["প্রতিকূল আবহাওয়া","পোকামাকড় ও রোগ","ফলন/দাম কমে যাওয়া"],sales:125,expense:100},
- chicken:{phase:["ঘর ও বাচ্চা প্রস্তুতি","খাদ্য, টিকা ও পালন","বিক্রি ও ব্যাচ সমাপ্তি"],cost:[["ঘর ও সরঞ্জাম",20],["বাচ্চা",15],["খাদ্য",50],["টিকা, শ্রম ও অন্যান্য",15]],risk:["বার্ড ফ্লু/সংক্রামক রোগ","খাদ্যের দাম বৃদ্ধি","বাজারে অতিরিক্ত সরবরাহ"],sales:128,expense:100},
- agriculture:{phase:["জমি ও বীজ প্রস্তুতি","সেচ, সার ও পরিচর্যা","ফসল কাটা ও বিক্রি"],cost:[["জমি লিজ",15],["বীজ",10],["সার ও কীটনাশক",30],["সেচ, শ্রম ও পরিবহন",45]],risk:["বন্যা/খরা/অতিবৃষ্টি","পোকামাকড়","ফসলের বাজারদর কমে যাওয়া"],sales:122,expense:100},
- vegetables:{phase:["জমি ও বীজতলা প্রস্তুতি","চাষ ও পরিচর্যা","ধাপে ধাপে সংগ্রহ ও বিক্রি"],cost:[["জমি প্রস্তুতি",15],["বীজ ও চারা",15],["সার-সেচ ও পরিচর্যা",35],["শ্রম ও পরিবহন",35]],risk:["আবহাওয়া ও রোগবালাই","দ্রুত পচনশীলতা","দাম ওঠানামা"],sales:125,expense:100}
-};
-function money(n){return "৳"+Math.round(n||0).toLocaleString("en-IN");}
-function renderInvestorDemo(){
- const sel=document.getElementById("investor-project-select"), amount=document.getElementById("investor-budget");
- if(!sel||!amount)return;
- const old=sel.value;
- sel.innerHTML=GANGCHIL_DATA.projects.map(p=>'<option value="'+p.id+'">'+p.name.bn+' — '+p.budgetLakh+' লাখ</option>').join("");
- if(old)sel.value=old;
- const p=GANGCHIL_DATA.projects.find(x=>x.id===sel.value)||GANGCHIL_DATA.projects[0], n=Math.max(0,Number(amount.value)||0), plan=PROJECT_PLANS[p.id];
- const percent=Math.min(100,n/(p.budgetLakh*100000)*100);
- document.getElementById("investor-allocation").innerHTML='<div class="facts"><div class="fact"><small>নির্বাচিত প্রকল্পের নমুনা বাজেট</small><b>'+money(p.budgetLakh*100000)+'</b></div><div class="fact"><small>আপনার নমুনা বরাদ্দ</small><b>'+money(n)+'</b></div><div class="fact"><small>বাজেটের অংশ</small><b>'+percent.toFixed(1)+'%</b></div></div><div class="progress-track"><span style="width:'+percent+'%"></span></div><p class="demo-note">বরাদ্দটি প্রকল্পের মোট নমুনা বাজেটের তুলনায় দেখানো হয়েছে।</p>';
- document.getElementById("investor-progress").innerHTML='<ol class="progress-list">'+plan.phase.map((x,i)=>'<li class="'+(i===0?'current':'')+'"><b>পর্যায় '+(i+1)+'</b><span>'+x+'</span><small>'+(i===0?'নমুনা বর্তমান ধাপ': 'পরবর্তী নমুনা ধাপ')+'</small></li>').join("")+'</ol>';
-}
-function renderTransparency(){
- const sales=Math.max(0,Number(document.getElementById("sample-sales")?.value)||0), cost=Math.max(0,Number(document.getElementById("sample-cost")?.value)||0), net=sales-cost, el=document.getElementById("transparency-result");
- if(!el)return;
- if(net>=0)el.innerHTML='<div class="facts"><div class="fact"><small>নিট ফল</small><b>'+money(net)+'</b></div><div class="fact"><small>খামারি ৬০%</small><b>'+money(net*.60)+'</b></div><div class="fact"><small>বিনিয়োগকারী ২৫%</small><b>'+money(net*.25)+'</b></div><div class="fact"><small>গাংচিল ১৫%</small><b>'+money(net*.15)+'</b></div></div><p class="demo-note">এটি নিট লাভের বণ্টন; মূলধন ফেরত/কর/অন্যান্য দায়ের নিয়ম এখানে অন্তর্ভুক্ত নয়।</p>';
- else el.innerHTML='<div class="risk-notes"><b>নমুনা লোকসান: '+money(Math.abs(net))+'</b><p>বিক্রয় খরচের চেয়ে কম। লাভ নেই, তাই ৬০:২৫:১৫ বণ্টন প্রযোজ্য নয়। লোকসান কার দায় হবে তা লিখিত চুক্তিতে নির্ধারণ করতে হবে।</p></div>';
-}
-
-let lang = "bn";
+let lang = "en";
 try { lang = localStorage.getItem("gangchil-lang") || "en"; } catch (e) { lang = "en"; }
 
 /* বাংলা সংখ্যা */
@@ -387,6 +434,73 @@ function fmtMoney(n) {
   return n.toLocaleString("en-IN");
 }
 function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key; }
+/* ---------- প্রকল্পভিত্তিক নমুনা পরিকল্পনা (ডেমো, দ্বিভাষিক) ---------- */
+const PROJECT_PLANS = {
+  shrimp: {
+    phase: [{ bn: "ঘের প্রস্তুতি", en: "Preparing the gher" }, { bn: "পোনা ছাড়ার পর পরিচর্যা", en: "Care after releasing the fry" }, { bn: "হারভেস্ট ও বিক্রি", en: "Harvest and sale" }],
+    cost: [[{ bn: "ঘের লিজ ও প্রস্তুতি", en: "Gher lease and preparation" }, 20], [{ bn: "পোনা", en: "Fry" }, 18], [{ bn: "খাবার ও পরিচর্যা", en: "Feed and care" }, 42], [{ bn: "শ্রমিক, ওষুধ ও পানি ব্যবস্থাপনা", en: "Workers, medicine and water management" }, 20]],
+    risk: [{ bn: "ভাইরাস/রোগে মৃত্যু", en: "Death from virus or disease" }, { bn: "লবণাক্ততা ও পানির মানের পরিবর্তন", en: "Changes in salinity and water quality" }, { bn: "বাজারদর কমে যাওয়া", en: "Falling market prices" }],
+    sales: 130, expense: 100
+  },
+  "cow-goat": {
+    phase: [{ bn: "শেড ও পশু নির্বাচন", en: "Shed and animal selection" }, { bn: "পালন ও স্বাস্থ্য ব্যবস্থাপনা", en: "Rearing and health management" }, { bn: "দুধ/বাচ্চা/পশু বিক্রি", en: "Selling milk, young animals and livestock" }],
+    cost: [[{ bn: "পশু ক্রয়", en: "Buying animals" }, 55], [{ bn: "শেড ও সরঞ্জাম", en: "Shed and equipment" }, 15], [{ bn: "খাদ্য", en: "Feed" }, 20], [{ bn: "চিকিৎসা ও শ্রম", en: "Treatment and labour" }, 10]],
+    risk: [{ bn: "রোগ ও মৃত্যুঝুঁকি", en: "Disease and risk of death" }, { bn: "খাদ্যের দাম বৃদ্ধি", en: "Rising feed prices" }, { bn: "বাজারদর ওঠানামা", en: "Market price swings" }],
+    sales: 125, expense: 100
+  },
+  mango: {
+    phase: [{ bn: "জমি ও চারা প্রস্তুতি", en: "Land and sapling preparation" }, { bn: "পরিচর্যা ও ফল ধারণ", en: "Care and fruiting" }, { bn: "ফসল সংগ্রহ ও বিক্রি", en: "Harvest and sale" }],
+    cost: [[{ bn: "জমি লিজ ও প্রস্তুতি", en: "Land lease and preparation" }, 15], [{ bn: "চারা", en: "Saplings" }, 20], [{ bn: "সার-সেচ ও পরিচর্যা", en: "Fertiliser, irrigation and care" }, 35], [{ bn: "শ্রম ও পরিবহন", en: "Labour and transport" }, 30]],
+    risk: [{ bn: "প্রতিকূল আবহাওয়া", en: "Adverse weather" }, { bn: "পোকামাকড় ও রোগ", en: "Pests and disease" }, { bn: "ফলন/দাম কমে যাওয়া", en: "Lower yield or prices" }],
+    sales: 125, expense: 100
+  },
+  chicken: {
+    phase: [{ bn: "ঘর ও বাচ্চা প্রস্তুতি", en: "Shed and chick preparation" }, { bn: "খাদ্য, টিকা ও পালন", en: "Feed, vaccination and rearing" }, { bn: "বিক্রি ও ব্যাচ সমাপ্তি", en: "Sale and end of batch" }],
+    cost: [[{ bn: "ঘর ও সরঞ্জাম", en: "Shed and equipment" }, 20], [{ bn: "বাচ্চা", en: "Chicks" }, 15], [{ bn: "খাদ্য", en: "Feed" }, 50], [{ bn: "টিকা, শ্রম ও অন্যান্য", en: "Vaccination, labour and other" }, 15]],
+    risk: [{ bn: "বার্ড ফ্লু/সংক্রামক রোগ", en: "Bird flu and infectious disease" }, { bn: "খাদ্যের দাম বৃদ্ধি", en: "Rising feed prices" }, { bn: "বাজারে অতিরিক্ত সরবরাহ", en: "Oversupply in the market" }],
+    sales: 128, expense: 100
+  },
+  agriculture: {
+    phase: [{ bn: "জমি ও বীজ প্রস্তুতি", en: "Land and seed preparation" }, { bn: "সেচ, সার ও পরিচর্যা", en: "Irrigation, fertiliser and care" }, { bn: "ফসল কাটা ও বিক্রি", en: "Harvest and sale" }],
+    cost: [[{ bn: "জমি লিজ", en: "Land lease" }, 15], [{ bn: "বীজ", en: "Seeds" }, 10], [{ bn: "সার ও কীটনাশক", en: "Fertiliser and pesticide" }, 30], [{ bn: "সেচ, শ্রম ও পরিবহন", en: "Irrigation, labour and transport" }, 45]],
+    risk: [{ bn: "বন্যা/খরা/অতিবৃষ্টি", en: "Flood, drought or heavy rain" }, { bn: "পোকামাকড়", en: "Pests" }, { bn: "ফসলের বাজারদর কমে যাওয়া", en: "Falling crop prices" }],
+    sales: 122, expense: 100
+  },
+  vegetables: {
+    phase: [{ bn: "জমি ও বীজতলা প্রস্তুতি", en: "Land and seedbed preparation" }, { bn: "চাষ ও পরিচর্যা", en: "Cultivation and care" }, { bn: "ধাপে ধাপে সংগ্রহ ও বিক্রি", en: "Step-by-step harvest and sale" }],
+    cost: [[{ bn: "জমি প্রস্তুতি", en: "Land preparation" }, 15], [{ bn: "বীজ ও চারা", en: "Seeds and seedlings" }, 15], [{ bn: "সার-সেচ ও পরিচর্যা", en: "Fertiliser, irrigation and care" }, 35], [{ bn: "শ্রম ও পরিবহন", en: "Labour and transport" }, 35]],
+    risk: [{ bn: "আবহাওয়া ও রোগবালাই", en: "Weather and disease" }, { bn: "দ্রুত পচনশীলতা", en: "Quick spoilage" }, { bn: "দাম ওঠানামা", en: "Price swings" }],
+    sales: 125, expense: 100
+  }
+};
+function money(n) { return "৳" + Math.round(n || 0).toLocaleString("en-IN"); }
+function renderInvestorDemo() {
+  const sel = document.getElementById("investor-project-select");
+  const amount = document.getElementById("investor-budget");
+  if (!sel || !amount) return;
+  const old = sel.value;
+  sel.innerHTML = GANGCHIL_DATA.projects.map(p => '<option value="' + p.id + '">' + p.name[lang] + " — " + fmtNum(p.budgetLakh) + " " + t("proj.lakh") + "</option>").join("");
+  if (old) sel.value = old;
+  const p = GANGCHIL_DATA.projects.find(x => x.id === sel.value) || GANGCHIL_DATA.projects[0];
+  const n = Math.max(0, Number(amount.value) || 0);
+  const plan = PROJECT_PLANS[p.id];
+  if (!plan) return;
+  const percent = Math.min(100, n / (p.budgetLakh * 100000) * 100);
+  document.getElementById("investor-allocation").innerHTML =
+    '<div class="facts"><div class="fact"><small>' + t("inv.selBudget") + "</small><b>" + money(p.budgetLakh * 100000) + '</b></div><div class="fact"><small>' + t("inv.yourAlloc") + "</small><b>" + money(n) + '</b></div><div class="fact"><small>' + t("inv.share") + "</small><b>" + percent.toFixed(1) + '%</b></div></div><div class="progress-track"><span style="width:' + percent + '%"></span></div><p class="demo-note">' + t("inv.allocNote") + "</p>";
+  document.getElementById("investor-progress").innerHTML =
+    '<ol class="progress-list">' + plan.phase.map((x, i) => '<li class="' + (i === 0 ? "current" : "") + '"><b>' + t("inv.phase") + " " + fmtNum(i + 1) + "</b><span>" + pickLang(x) + "</span><small>" + (i === 0 ? t("inv.currentPhase") : t("inv.nextPhase")) + "</small></li>").join("") + "</ol>";
+}
+function renderTransparency() {
+  const sales = Math.max(0, Number(document.getElementById("sample-sales")?.value) || 0);
+  const cost = Math.max(0, Number(document.getElementById("sample-cost")?.value) || 0);
+  const net = sales - cost;
+  const el = document.getElementById("transparency-result");
+  if (!el) return;
+  if (net >= 0) el.innerHTML = '<div class="facts"><div class="fact"><small>' + t("calc.net") + "</small><b>" + money(net) + '</b></div><div class="fact"><small>' + t("split.farmer") + " " + fmtNum(60) + "%</small><b>" + money(net * .60) + '</b></div><div class="fact"><small>' + t("split.investor") + " " + fmtNum(25) + "%</small><b>" + money(net * .25) + '</b></div><div class="fact"><small>' + t("split.platform") + " " + fmtNum(15) + "%</small><b>" + money(net * .15) + '</b></div></div><p class="demo-note">' + t("calc.note") + "</p>";
+  else el.innerHTML = '<div class="risk-notes"><b>' + t("calc.loss") + ": " + money(Math.abs(net)) + "</b><p>" + t("calc.lossText") + "</p></div>";
+}
+
 
 /* ---------- ভাষা প্রয়োগ ---------- */
 function applyLang() {
@@ -409,9 +523,12 @@ function applyLang() {
   const langBtn = document.getElementById("lang-btn");
   if (langBtn) langBtn.textContent = lang === "en" ? "বাংলা" : "English";
   renderStats();
-  renderProjects(); renderInvestorDemo(); renderTransparency();
+  renderProjects();
   renderFormOptions();
-  renderListings(); renderInvestorDemo(); renderTransparency();
+  renderListings();
+  renderInvestorDemo();
+  renderTransparency();
+  if (openListing) openListingDetail(openListing);
   // প্রজেক্টের বিস্তারিত মোডাল খোলা থাকলে নতুন ভাষায় আবার দেখাবে
   if (openProjectId) renderProjectModal(openProjectId);
   try { localStorage.setItem("gangchil-lang", lang); } catch (e) {}
@@ -524,6 +641,7 @@ function closeModal(id) {
   m.classList.remove("open");
   m.setAttribute("aria-hidden", "true");
   if (id === "project-modal") openProjectId = null;
+  if (id === "listing-modal") openListing = null;
   if (!document.querySelector(".modal-backdrop.open")) document.body.style.overflow = "";
 }
 function closeAllModals() {
@@ -542,6 +660,17 @@ function renderProjectModal(id) {
   if (!p || !body || !p.details) return;
   const d = p.details[lang] || p.details.en;
   const ret = fmtNum(p.ret[0]) + "–" + fmtNum(p.ret[1]) + "%";
+  const plan = PROJECT_PLANS[p.id];
+  const sep = lang === "bn" ? "। " : ". ";
+  const planHtml = plan ? `
+    <h4>${t("proj.planCost")}</h4>
+    <ul class="modal-list">${plan.cost.map(x => `<li>${pickLang(x[0])} — ${fmtNum(x[1])}% (${money(p.budgetLakh * 100000 * x[1] / 100)})</li>`).join("")}</ul>
+    <h4>${t("proj.phases")}</h4>
+    <p>${fmtNum(p.months)} ${t("proj.months")} — ${plan.phase.map(x => pickLang(x)).join(" → ")}</p>
+    <h4>${t("proj.risks")}</h4>
+    <ul class="modal-list">${plan.risk.map(x => `<li>${pickLang(x)}</li>`).join("")}</ul>
+    <h4>${t("proj.sampleIO")}</h4>
+    <p>${t("proj.sampleBudget")} ${money(p.budgetLakh * 100000)}; ${t("proj.sampleSales")} ${money(p.budgetLakh * 100000 * plan.sales / 100)}; ${t("proj.sampleCost")} ${money(p.budgetLakh * 100000 * plan.expense / 100)}; ${t("proj.sampleNet")} ${money(p.budgetLakh * 100000 * (plan.sales - plan.expense) / 100)}${sep}${t("proj.sampleIOTxt")}</p>` : "";
   body.innerHTML = `
     <img class="modal-img" src="${p.img}" alt="${p.name[lang]}">
     <h3>${p.name[lang]}</h3>
@@ -556,10 +685,7 @@ function renderProjectModal(id) {
     <p>${d.what}</p>
     <h4>${t("proj.dSpend")}</h4>
     <ul class="modal-list">${d.spend.map(s => `<li>${s}</li>`).join("")}</ul>
-    <h4>বাজেটের নমুনা বণ্টন</h4><ul class="modal-list">${PROJECT_PLANS[p.id].cost.map(x=>'<li>'+x[0]+' — '+fmtNum(x[1])+'% ('+money(p.budgetLakh*100000*x[1]/100)+')</li>').join("")}</ul>
-    <h4>পর্যায় ও মেয়াদ</h4><p>${fmtNum(p.months)} মাস — ${PROJECT_PLANS[p.id].phase.join(" → ")}</p>
-    <h4>ঝুঁকি</h4><ul class="modal-list">${PROJECT_PLANS[p.id].risk.map(x=>'<li>'+x+'</li>').join("")}</ul>
-    <h4>সম্ভাব্য আয়-ব্যয়ের নমুনা</h4><p>বাজেট ${money(p.budgetLakh*100000)}; নমুনা বিক্রয় ${money(p.budgetLakh*100000*PROJECT_PLANS[p.id].sales/100)}; নমুনা খরচ ${money(p.budgetLakh*100000*PROJECT_PLANS[p.id].expense/100)}; সম্ভাব্য নিট ${money(p.budgetLakh*100000*(PROJECT_PLANS[p.id].sales-PROJECT_PLANS[p.id].expense)/100)}। প্রকৃত ফল ভিন্ন হতে পারে।</p>
+    ${planHtml}
     <h4>${t("proj.dSteps")}</h4>
     <ol class="modal-list">${d.steps.map(s => `<li>${s}</li>`).join("")}</ol>
     <h4>${t("proj.dFarmer")}</h4>
@@ -606,22 +732,32 @@ function renderListings() {
   const grid = document.getElementById("listing-grid");
   const note = document.getElementById("market-demo-note");
   if (!grid) return;
-  const list = currentListings.length ? currentListings : GANGCHIL_DATA.marketDemo.map(normalizeListing);
+  const all = currentListings.length ? currentListings : GANGCHIL_DATA.marketDemo.map(normalizeListing);
   const isDemo = !currentListings.length;
   if (note) note.style.display = isDemo ? "" : "none";
+  // ফিল্টার সিলেক্টগুলো বর্তমান ভাষায় আবার সাজানো (আগের বাছাই ধরে রেখে)
+  const cs = document.getElementById("market-category");
+  const ls = document.getElementById("market-location");
+  const catVal = cs ? cs.value : "";
+  const locVal = ls ? ls.value : "";
+  const cats = [...new Set(all.map(l => l.cat))];
+  const locs = [...new Set(all.map(l => l.loc))];
+  if (cs) cs.innerHTML = `<option value="">${t("market.allCat")}</option>` + cats.map(x => `<option value="${x}">${x}</option>`).join("");
+  if (ls) ls.innerHTML = `<option value="">${t("market.allLoc")}</option>` + locs.map(x => `<option value="${x}">${x}</option>`).join("");
+  if (cs) cs.value = cats.includes(catVal) ? catVal : "";
+  if (ls) ls.value = locs.includes(locVal) ? locVal : "";
+  const q = (document.getElementById("market-search")?.value || "").toLowerCase();
+  const cat = cs ? cs.value : "";
+  const loc = ls ? ls.value : "";
+  const list = all.filter(l => (!q || (l.title + " " + l.loc + " " + l.cat).toLowerCase().includes(q)) && (!cat || l.cat === cat) && (!loc || l.loc === loc));
   if (!list.length) {
     grid.innerHTML = `<p class="lead">${t("market.empty")}</p>`;
     return;
   }
-  const q=(document.getElementById("market-search")?.value||"").toLowerCase(), cat=document.getElementById("market-category")?.value||"", loc=document.getElementById("market-location")?.value||"";
-  const filtered=list.filter(l=>(!q||(l.title+" "+l.loc+" "+l.cat).toLowerCase().includes(q))&&(!cat||l.cat===cat)&&(!loc||l.loc===loc));
-  const cats=[...new Set(list.map(l=>l.cat))],locs=[...new Set(list.map(l=>l.loc))];
-  const cs=document.getElementById("market-category"),ls=document.getElementById("market-location");
-  if(cs&&cs.options.length<=1){cats.forEach(x=>cs.add(new Option(x,x)));}
-  if(ls&&ls.options.length<=1){locs.forEach(x=>ls.add(new Option(x,x)));}
-  grid.innerHTML = filtered.map(l => `
+  grid.innerHTML = list.map(l => `
     <article class="card listing-card">
-      <img src="${l.image || marketImage(l.cat)}" alt="${l.title}" loading="lazy"><div class="card-body">
+      <img src="${l.image || marketImage(l.cat)}" alt="${l.title}" loading="lazy">
+      <div class="card-body">
         <span class="chip listing-cat">${l.cat}</span>
         <h3>${l.title}</h3>
         <div class="listing-meta">
@@ -630,10 +766,16 @@ function renderListings() {
           <div><small>${t("market.location")}</small><b>${l.loc}</b></div>
           <div><small>${t("market.seller")}</small><b>${l.seller}</b></div>
         </div>
-        <button class="btn btn-ghost" data-detail="${l.id}">বিস্তারিত</button><button class="btn btn-green" data-buy="${l.id}">${t("market.buy")}</button>
+        <button class="btn btn-ghost" data-detail="${l.id}">${t("market.detail")}</button>
+        <button class="btn btn-green" data-buy="${l.id}">${t("market.buy")}</button>
       </div>
     </article>`).join("");
-  grid.querySelectorAll("[data-detail]").forEach(btn=>btn.addEventListener("click",()=>{const l=filtered.find(x=>String(x.id)===String(btn.dataset.detail));if(l)openListingDetail(l);}));
+  grid.querySelectorAll("[data-detail]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const l = list.find(x => String(x.id) === String(btn.dataset.detail));
+      if (l) openListingDetail(l);
+    });
+  });
   grid.querySelectorAll("[data-buy]").forEach(btn => {
     btn.addEventListener("click", () => {
       const l = list.find(x => String(x.id) === String(btn.dataset.buy));
@@ -641,8 +783,22 @@ function renderListings() {
     });
   });
 }
-function marketImage(cat){if(/চিংড়ি|Shrimp/i.test(cat))return "assets/project-shrimp-2.jpg";if(/গরু|Cattle/i.test(cat))return "assets/project-cow-goat-2.jpg";if(/মুরগি|Chicken/i.test(cat))return "assets/project-chicken-2.jpg";if(/আম|Mango/i.test(cat))return "assets/project-mango-2.jpg";if(/সবজি|Vegetable/i.test(cat))return "assets/project-vegetables.jpg";return "assets/project-agriculture.jpg";}
-function openListingDetail(l){const body=document.getElementById("listing-modal-body");if(!body)return;body.innerHTML='<img class="modal-img" src="'+(l.image||marketImage(l.cat))+'" alt="'+l.title+'"><span class="chip">'+l.cat+'</span><h3>'+l.title+'</h3><div class="listing-meta"><div><small>দাম</small><b>'+l.price+'</b></div><div><small>পরিমাণ</small><b>'+l.qty+'</b></div><div><small>অবস্থান</small><b>'+l.loc+'</b></div><div><small>বিক্রেতা</small><b>'+l.seller+'</b></div></div><p class="demo-note">পণ্যের তথ্য নমুনা; বাস্তব অর্ডার গ্রহণ করা হয় না।</p>';openModal("listing-modal");}
+function marketImage(cat) {
+  if (/চিংড়ি|Shrimp/i.test(cat)) return "assets/project-shrimp-2.jpg";
+  if (/গরু|Cattle/i.test(cat)) return "assets/project-cow-goat-2.jpg";
+  if (/মুরগি|Chicken/i.test(cat)) return "assets/project-chicken-2.jpg";
+  if (/আম|Mango/i.test(cat)) return "assets/project-mango-2.jpg";
+  if (/সবজি|Vegetable/i.test(cat)) return "assets/project-vegetables.jpg";
+  return "assets/project-agriculture.jpg";
+}
+let openListing = null;
+function openListingDetail(l) {
+  const body = document.getElementById("listing-modal-body");
+  if (!body) return;
+  openListing = l;
+  body.innerHTML = '<img class="modal-img" src="' + (l.image || marketImage(l.cat)) + '" alt="' + l.title + '"><span class="chip">' + l.cat + '</span><h3>' + l.title + '</h3><div class="listing-meta"><div><small>' + t("market.price") + "</small><b>" + l.price + "</b></div><div><small>" + t("market.quantity") + "</small><b>" + l.qty + "</b></div><div><small>" + t("market.location") + "</small><b>" + l.loc + "</b></div><div><small>" + t("market.seller") + "</small><b>" + l.seller + '</b></div></div><p class="demo-note">' + t("market.listNote") + "</p>";
+  openModal("listing-modal");
+}
 async function loadListings() {
   renderListings(); // আগে ডেমো দেখাবে, live এলে বদলে যাবে
   if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) return;
@@ -721,16 +877,24 @@ async function refreshAuth() {
 
 /* ---------- কেনা / বিক্রি (লগইন লাগবে) ---------- */
 function onBuy(listing) {
+  if (!currentUser) { openAuth("login", t("auth.needLogin")); return; }
   buyListing = listing;
   const info = document.getElementById("buy-product");
   if (info) info.textContent = listing.title + " — " + listing.price;
   const nameEl = document.getElementById("buy-name");
   const phoneEl = document.getElementById("buy-phone");
-  if (nameEl && currentUser && currentUser.name) nameEl.value = currentUser.name;
+  if (nameEl && currentUser.name) nameEl.value = currentUser.name;
   if (phoneEl) phoneEl.value = "";
   openModal("buy-modal");
 }
 function onSellClick() {
+  if (!currentUser) { openAuth("login", t("auth.needLoginSell")); return; }
+  if (currentUser.role !== "farmer") {
+    const n = document.getElementById("sell-note");
+    if (n) { n.textContent = t("auth.farmerOnly"); n.classList.add("show"); }
+    document.getElementById("marketplace").scrollIntoView?.({ behavior: "smooth" });
+    return;
+  }
   const n = document.getElementById("sell-note");
   if (n) n.classList.remove("show");
   const nameEl = document.getElementById("sell-name");
@@ -749,12 +913,12 @@ function showTab(which) {
 
 /* ---------- শুরু ---------- */
 document.addEventListener("DOMContentLoaded", () => {
- ["investor-project-select","investor-budget"].forEach(id=>document.getElementById(id)?.addEventListener("input",renderInvestorDemo));
- document.getElementById("investor-project-select")?.addEventListener("change",renderInvestorDemo);
- ["sample-sales","sample-cost"].forEach(id=>document.getElementById(id)?.addEventListener("input",renderTransparency));
- ["market-search","market-category","market-location"].forEach(id=>document.getElementById(id)?.addEventListener("input",renderListings));
   const langBtn = document.getElementById("lang-btn");
   if (langBtn) langBtn.addEventListener("click", () => { lang = lang === "en" ? "bn" : "en"; applyLang(); });
+  ["investor-project-select", "investor-budget"].forEach(id => document.getElementById(id)?.addEventListener("input", renderInvestorDemo));
+  document.getElementById("investor-project-select")?.addEventListener("change", renderInvestorDemo);
+  ["sample-sales", "sample-cost"].forEach(id => document.getElementById(id)?.addEventListener("input", renderTransparency));
+  ["market-search", "market-category", "market-location"].forEach(id => document.getElementById(id)?.addEventListener("input", renderListings));
   document.querySelectorAll(".tabs button").forEach(b => {
     b.addEventListener("click", () => showTab(b.dataset.tab));
   });
@@ -775,17 +939,47 @@ document.addEventListener("DOMContentLoaded", () => {
     const btn = form.querySelector("button[type=submit]");
     const ok = form.querySelector(".form-ok");
     const err = form.querySelector(".form-err");
+    const showErr = msg => { if (err) { err.textContent = msg; err.classList.add("show"); } };
     if (err) err.classList.remove("show");
-    if (ok) {
-      ok.textContent = lang === "bn"
-        ? "ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।"
-        : "Demo complete: no information was sent to or stored on a server.";
-      ok.classList.add("show");
+    if (ok) ok.classList.remove("show");
+    // হানিপট: "website" ঘর ভরা থাকলে স্প্যাম — নীরবে বাতিল
+    // (ধন্যবাদের বার্তা দেখিয়ে, কিন্তু কিছু পাঠানো হয় না)।
+    const hp = form.querySelector('input[name="website"]');
+    if (hp && hp.value.trim()) {
+      if (ok) ok.classList.add("show");
+      form.reset();
+      return true;
     }
-    if (btn) btn.disabled = true;
-    form.reset();
-    if (btn) btn.disabled = false;
-    return true;
+    // Supabase কনফিগ না থাকলে জমা হয়েছে বলে দেখানো যাবে না।
+    if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) {
+      showErr(t("form.error"));
+      return false;
+    }
+    const origText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = t("form.sending");
+    try {
+      const res = await fetch(SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/" + table, {
+        method: "POST",
+        headers: {
+          apikey: SUPABASE_ANON_KEY,
+          Authorization: "Bearer " + SUPABASE_ANON_KEY,
+          "Content-Type": "application/json",
+          Prefer: "return=minimal"
+        },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error("Supabase insert failed: " + res.status);
+      if (ok) ok.classList.add("show");
+      form.reset();
+      return true;
+    } catch (e) {
+      showErr(t("form.error"));
+      return false;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = origText;
+    }
   }
   function phoneGuard(form, phoneEl) {
     if (validPhone(phoneEl.value)) return true;
@@ -849,7 +1043,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const ok = loginForm.querySelector(".form-ok");
     if (err) err.classList.remove("show");
     if (ok) ok.classList.remove("show");
-    if (err) { err.textContent = lang === "bn" ? "ডেমো মোডে লগইন/সাইনআপ চালু নেই।" : "Login and sign-up are disabled in demo mode."; err.classList.add("show"); } return;
+    if (!supa) { if (err) { err.textContent = t("auth.unavailable"); err.classList.add("show"); } return; }
     const btn = loginForm.querySelector("button[type=submit]");
     const orig = btn.textContent;
     btn.disabled = true;
@@ -906,7 +1100,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const buyForm = document.getElementById("form-buy");
   if (buyForm) buyForm.addEventListener("submit", e => {
     e.preventDefault();
-    if (!buyListing) return;
+    if (!currentUser || !buyListing) { openAuth("login", t("auth.needLogin")); return; }
     const phoneEl = document.getElementById("buy-phone");
     if (!phoneGuard(buyForm, phoneEl)) return;
     submitForm(buyForm, "buy_requests", {
@@ -921,7 +1115,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const sellForm = document.getElementById("form-sell");
   if (sellForm) sellForm.addEventListener("submit", e => {
     e.preventDefault();
-
+    if (!currentUser || currentUser.role !== "farmer") { onSellClick(); return; }
     const phoneEl = document.getElementById("sell-phone");
     if (!phoneGuard(sellForm, phoneEl)) return;
     submitForm(sellForm, "listings", {
@@ -939,9 +1133,8 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // ---------- সেশন + বাজারের তালিকা ----------
-  // Authentication is intentionally disabled in this public demo build.
-  setUser(null);
-  if (false && supa && supa.auth && supa.auth.onAuthStateChange) {
+  refreshAuth();
+  if (supa && supa.auth && supa.auth.onAuthStateChange) {
     supa.auth.onAuthStateChange((_event, session) => {
       setUser(session ? session.user : null);
     });

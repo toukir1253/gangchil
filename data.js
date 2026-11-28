@@ -12,8 +12,8 @@
 // ফর্ম জমা দেওয়ার তথ্য Supabase-এ যায়। URL আর anon key বসানো
 // হলে ফর্ম কাজ করবে; খালি থাকলে ফর্ম জমা নেবে না —
 // ব্যবহারকারীকে সরাসরি যোগাযোগ করতে বলা হবে।
-const SUPABASE_URL = "";
-const SUPABASE_ANON_KEY = "";
+const SUPABASE_URL = "https://bbgeliusgmpdjaezoljh.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJiZ2VsaXVzZ21wZGphZXpvbGpoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NTg3ODcsImV4cCI6MjExMTQzNDc4N30.urQhZzSbzXx45q6bfV9Y1y_T1U_CW-sU8HdWbk3luXM";
 
 const GANGCHIL_DATA = {
   // ---------- স্বচ্ছতা ড্যাশবোর্ড ----------
