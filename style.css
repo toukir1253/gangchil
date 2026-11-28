@@ -29,7 +29,7 @@ body {
   font-family: "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--ink);
   background-color: var(--cream);
-  background-image: url("assets/bg-gher.jpg");
+  background-image: url("assets/bg-paddy.jpg");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -37,13 +37,13 @@ body {
   line-height: 1.65;
   font-size: 16px;
 }
-/* ঘেরের ছবির উপর হালকা ক্রিমের আস্তর — লেখা সব জায়গায় পরিষ্কার পড়া যায় */
+/* ধানের ছবির উপর মাঝারি ক্রিমের আস্তর — ছবিটা মোটামুটি বোঝা যাবে, লেখাও পরিষ্কার পড়া যাবে */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: rgba(250, 246, 239, 0.85);
+  background: rgba(250, 246, 239, 0.6);
   pointer-events: none;
 }
 
@@ -130,37 +130,49 @@ nav a:hover { color: var(--blue); }
 }
 .btn-ghost:hover { background: var(--green-soft); }
 
-/* ---------- হিরো ---------- */
+/* ---------- হিরো (WeGro-স্টাইল: পুরো ছবি, তার উপর সাদা লেখা) ---------- */
 .hero {
   background:
-    radial-gradient(700px 320px at 85% -10%, rgba(205, 238, 218, 0.45) 0%, transparent 60%),
-    radial-gradient(500px 260px at -5% 110%, rgba(232, 244, 236, 0.45) 0%, transparent 55%),
-    linear-gradient(180deg, rgba(242, 249, 243, 0.5) 0%, rgba(251, 250, 243, 0.5) 100%);
+    linear-gradient(180deg, rgba(0, 0, 0, 0.28) 0%, rgba(0, 0, 0, 0.10) 45%, rgba(0, 0, 0, 0.48) 100%),
+    url("assets/hero-shrimp.jpg") center center / cover no-repeat;
   padding: 52px 0 64px;
 }
 .hero-in { display: grid; gap: 32px; align-items: center; }
 @media (min-width: 820px) { .hero-in { grid-template-columns: 1.15fr 0.85fr; } }
-.hero h1 { font-size: 2.1rem; margin: 10px 0 12px; }
+.hero h1 { font-size: 2.1rem; margin: 10px 0 12px; color: #fff; }
 @media (min-width: 820px) { .hero h1 { font-size: 2.6rem; } }
-.hero p.sub { color: var(--muted); font-size: 1.1rem; margin-bottom: 22px; max-width: 520px; }
+.hero p.sub { color: rgba(255, 255, 255, 0.94); font-size: 1.1rem; margin-bottom: 22px; max-width: 520px; }
+.hero .eyebrow {
+  color: #fff; background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.hero .btn-ghost {
+  background: transparent; color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+}
+.hero .btn-ghost:hover { background: rgba(255, 255, 255, 0.16); }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
 .hero-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero .chip {
+  color: #fff; background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.35);
+}
 .chip {
   font-size: 0.9rem; font-weight: 600; color: var(--green-deep);
   background: #fff; border: 1px solid var(--line);
   padding: 5px 12px; border-radius: 999px;
 }
 .hero-logo {
-  background: #fff; border: 1px solid var(--line); border-radius: 24px;
-  padding: 26px 22px; box-shadow: var(--shadow); text-align: center;
+  background: transparent; border: 0; box-shadow: none;
+  padding: 26px 22px; text-align: center;
 }
 .hero-logo img { border-radius: 14px; width: 100%; max-width: 420px; margin: 0 auto; }
 .hero-logo .tagline {
-  margin-top: 14px; font-size: 0.95rem; color: var(--muted); font-style: italic;
+  margin-top: 14px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.88); font-style: italic;
 }
 .hero-logo .start-badge {
-  display: inline-block; margin-top: 12px; background: var(--green-soft);
-  color: var(--green-deep); font-weight: 700; font-size: 0.9rem;
+  display: inline-block; margin-top: 12px; background: rgba(255, 255, 255, 0.2);
+  color: #fff; font-weight: 700; font-size: 0.9rem;
   padding: 6px 14px; border-radius: 999px;
 }
 
@@ -213,7 +225,7 @@ nav a:hover { color: var(--blue); }
 .note-box.green { background: var(--green-soft); border-color: var(--line); color: var(--green-deep); }
 
 /* ---------- প্রজেক্ট কার্ড ---------- */
-.projects { background: rgba(244, 250, 245, 0.7); }
+.projects { background: rgba(244, 250, 245, 0.45); }
 .cards { display: grid; gap: 18px; margin-top: 8px; }
 @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 960px) { .cards { grid-template-columns: 1fr 1fr 1fr; } }
@@ -278,8 +290,8 @@ nav a:hover { color: var(--blue); }
 }
 .form-ok.show { display: block; }
 
-/* ---------- সিইও ---------- */
-.ceo { background: rgba(244, 250, 245, 0.7); }
+/* ---------- সিইও (সবুজই থাকবে — পেছনে ধানের ছবি আসবে না) ---------- */
+.ceo { background: var(--green-pale); }
 .ceo-in { display: grid; gap: 26px; align-items: center; }
 @media (min-width: 760px) { .ceo-in { grid-template-columns: 180px 1fr; } }
 .ceo img { border-radius: 8px; box-shadow: var(--shadow); width: 160px; aspect-ratio: 35 / 45; object-fit: cover; object-position: center top; margin: 0 auto; }
