@@ -6,13 +6,24 @@
    নিচের সব সংখ্যা ডেমো/শুরুর মান; আসল সংখ্যা বসিয়ে নিন।
    ============================================================ */
 
+/* ---------- Supabase (ফর্মের ডেটা) ---------- */
+// ফর্ম জমা দেওয়ার তথ্য Supabase-এ যায়। URL আর anon key বসানো
+// হলে ফর্ম কাজ করবে; খালি থাকলে ফর্ম জমা নেবে না —
+// ব্যবহারকারীকে সরাসরি যোগাযোগ করতে বলা হবে।
+const SUPABASE_URL = "https://bbgeliusgmpdjaezoljh.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJiZ2VsaXVzZ21wZGphZXpvbGpoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NTg3ODcsImV4cCI6MjExMTQzNDc4N30.urQhZzSbzXx45q6bfV9Y1y_T1U_CW-sU8HdWbk3luXM";
+
 const GANGCHIL_DATA = {
   // ---------- স্বচ্ছতা ড্যাশবোর্ড ----------
   dashboard: {
     farmers: 0,        // খামারীর সংখ্যা
     investors: 0,      // ইনভেস্টরের সংখ্যা
     totalInvested: 0,  // মোট ইনভেস্ট (টাকা)
-    projects: 6        // প্রজেক্টের সংখ্যা
+    projects: 6,       // প্রজেক্টের সংখ্যা
+    // হাতে বদলানো সংখ্যা (override): কোনো মান null না হলে
+    // সেটাই দেখাবে — Supabase-এর live সংখ্যার উপরেও জিতবে।
+    // null থাকলে Supabase-এর সংখ্যা (বা তার অভাবে উপরের সংখ্যা) দেখাবে।
+    override: { farmers: null, investors: null, totalInvested: null }
   },
 
   // ---------- ৬টি প্রজেক্ট (সবগুলো শুরু: জানুয়ারি ২০২৭) ----------

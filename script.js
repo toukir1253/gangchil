@@ -17,7 +17,7 @@ const I18N = {
     "hero.cta2": "ইনভেস্ট করতে চাই",
     "hero.chip1": "লিখিত চুক্তি ও স্ট্যাম্প",
     "hero.chip2": "সরাসরি এসে দেখতে পারবেন",
-    "hero.chip3": "সর্বনিম্ন ৫,০০০ টাকা",
+    "hero.chip3": "মাসিক WhatsApp আপডেট",
     "hero.start": "সব প্রজেক্ট শুরু: জানুয়ারি ২০২৭",
     "hero.tagline": "connecting farms / corporate trade",
     "stats.title": "সবকিছু খোলাখুলি — গাংচিল ড্যাশবোর্ড",
@@ -26,12 +26,12 @@ const I18N = {
     "stats.investors": "ইনভেস্টর",
     "stats.invested": "মোট ইনভেস্ট (টাকা)",
     "stats.projects": "প্রজেক্ট",
-    "stats.note": "সংখ্যাগুলো প্রতিদিন আপডেট করা হয়।",
+    "stats.note": "সংখ্যাগুলো নিয়মিত আপডেট করা হয়।",
     "how.eyebrow": "কীভাবে কাজ করে",
     "how.title": "তিন পক্ষ, একটাই প্ল্যাটফর্ম",
     "how.sub": "গাংচিল মাঝখানে থেকে সবকিছু সাজায় — ইনভেস্টর টাকা দেন, খামারী কাজ করেন, গাংচিল সব দেখভাল করে।",
     "how.1t": "ইনভেস্টর ইনভেস্ট করবেন",
-    "how.1d": "পছন্দের প্রজেক্ট বেছে সর্বনিম্ন ৫,০০০ টাকা থেকে ইনভেস্ট করবেন। লিখিত চুক্তি ও স্ট্যাম্প থাকবে।",
+    "how.1d": "পছন্দের প্রজেক্ট বেছে ইনভেস্ট করবেন। লিখিত চুক্তি ও স্ট্যাম্প থাকবে।",
     "how.2t": "খামারী খামার করবেন",
     "how.2d": "খামারী জমিতে কাজ করবেন — চিংড়ি, গরু, আম, মুরগি, ধান, সবজি। খামারের কাজ খামারীর হাতে।",
     "how.3t": "গাংচিল সব দেখবে",
@@ -65,6 +65,10 @@ const I18N = {
     "terms.5": "চাইলে সশরীরে এসে প্রজেক্ট দেখে যেতে পারবেন — নিজের চোখে দেখে তারপর ইনভেস্ট করবেন।",
     "terms.6": "আপডেট পাবেন প্রতি মাসে WhatsApp গ্রুপে, আর ওয়েবসাইটে প্রতিদিন।",
     "terms.pay": "লেনদেনের মাধ্যম:",
+    "pay.bkash": "বিকাশ",
+    "pay.nagad": "নগদ",
+    "pay.bank": "ব্যাংক ট্রান্সফার",
+    "terms.license": "কোম্পানি নিবন্ধন ও ট্রেড লাইসেন্স প্রক্রিয়াধীন — শীঘ্রই যুক্ত হবে।",
     "join.eyebrow": "যোগ দিন",
     "join.title": "ইনভেস্টর বা খামারী — ফর্ম পূরণ করুন",
     "join.sub": "ফর্ম পূরণ করলেই হবে — গাংচিল টিম আপনার সাথে যোগাযোগ করবে।",
@@ -83,16 +87,23 @@ const I18N = {
     "form.land": "জমির পরিমাণ ও ঠিকানা",
     "form.landPh": "যেমন: ২ বিঘা, সাতক্ষীরা",
     "form.submit": "জমা দিন",
+    "form.sending": "পাঠানো হচ্ছে…",
     "form.ok": "ধন্যবাদ! আপনার তথ্য পেয়েছি। গাংচিল টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।",
+    "form.error": "দুঃখিত, এখন ফর্ম জমা দেওয়া যাচ্ছে না। সরাসরি যোগাযোগ করুন — ফোন: 01909-787087।",
+    "form.phoneError": "সঠিক ফোন নম্বর দিন — যেমন: 01XXXXXXXXX",
     "farmTypes": ["চিংড়ির ঘের", "গরু ও ছাগলের খামার", "আম বাগান", "মুরগির ফার্ম", "কৃষি", "সবজি", "অন্যান্য"],
     "ceo.eyebrow": "আমাদের সম্পর্কে",
     "ceo.title": "গাংচিলের পেছনের মানুষ",
+    "ceo.name": "তৌকির আহমেদ",
     "ceo.role": "প্রতিষ্ঠাতা ও সিইও, গাংচিল",
     "ceo.quote": "“খামারীর পরিশ্রম আর ইনভেস্টরের আস্থা — এই দুইয়ের মাঝখানে দাঁড়িয়ে গাংচিল কাজ করে।”",
-    "ceo.text": "গাংচিলের লক্ষ্য একটাই — গ্রামের খামারীর কাছে শহরের ইনভেস্টরের টাকা পৌঁছে দেওয়া, আর দুই পক্ষের লাভ নিশ্চিত করা।",
+    "ceo.text": "গাংচিলের লক্ষ্য একটাই — গ্রামের খামারীর কাছে শহরের ইনভেস্টরের টাকা পৌঁছে দেওয়া, আর দুই পক্ষই যেন লাভের ভাগ পায় তা দেখভাল করা।",
     "ceo.contact": "যোগাযোগ:",
     "footer.about": "গাংচিল একটি কৃষি ফিনটেক প্ল্যাটফর্ম — ইনভেস্টর আর খামারীকে এক জায়গায় আনে।",
     "footer.contact": "যোগাযোগ",
+    "footer.address": "সাতক্ষীরা, বাংলাদেশ",
+    "footer.privacy": "গোপনীয়তা নীতি",
+    "footer.terms": "শর্তাবলী",
     "footer.rights": "© ২০২৬ গাংচিল — সর্বস্বত্ব সংরক্ষিত"
   },
   en: {
@@ -107,21 +118,21 @@ const I18N = {
     "hero.cta2": "I want to invest",
     "hero.chip1": "Written agreement & stamp",
     "hero.chip2": "Visit and see for yourself",
-    "hero.chip3": "From just ৳5,000",
+    "hero.chip3": "Monthly WhatsApp updates",
     "hero.start": "All projects start: January 2027",
-    "hero.tagline": "connecting farms / corporate trade",
+    "hero.tagline": "Invest in farms — share the harvest",
     "stats.title": "Everything in the open — the Gangchil dashboard",
     "stats.sub": "How many farmers, how many investors, how much invested — every number is visible here.",
     "stats.farmers": "Farmers",
     "stats.investors": "Investors",
     "stats.invested": "Total invested (BDT)",
     "stats.projects": "Projects",
-    "stats.note": "Numbers are updated every day.",
+    "stats.note": "Numbers are updated regularly.",
     "how.eyebrow": "How it works",
     "how.title": "Three parties, one platform",
     "how.sub": "Gangchil sits in the middle and organises everything — the investor provides the money, the farmer does the work, Gangchil looks after it all.",
     "how.1t": "The investor invests",
-    "how.1d": "Choose a project and invest from just ৳5,000. There is a written agreement with stamp.",
+    "how.1d": "Choose a project and invest. There is a written agreement with stamp.",
     "how.2t": "The farmer farms",
     "how.2d": "The farmer works the land — shrimp, cattle, mango, chicken, paddy, vegetables. The farming stays in the farmer's hands.",
     "how.3t": "Gangchil handles everything",
@@ -155,6 +166,10 @@ const I18N = {
     "terms.5": "You can visit in person and see the project yourself — see it with your own eyes, then invest.",
     "terms.6": "Updates every month in a WhatsApp group, and daily on this website.",
     "terms.pay": "Payment methods:",
+    "pay.bkash": "bKash",
+    "pay.nagad": "Nagad",
+    "pay.bank": "Bank transfer",
+    "terms.license": "Company registration and trade licence are in progress — coming soon.",
     "join.eyebrow": "Join",
     "join.title": "Investor or farmer — fill in the form",
     "join.sub": "Just fill in the form — the Gangchil team will contact you.",
@@ -173,16 +188,23 @@ const I18N = {
     "form.land": "Land size and location",
     "form.landPh": "e.g. 2 bigha, Satkhira",
     "form.submit": "Submit",
+    "form.sending": "Sending…",
     "form.ok": "Thank you! We received your details. The Gangchil team will contact you soon.",
+    "form.error": "Sorry, the form cannot be submitted right now. Please contact us directly — phone: 01909-787087.",
+    "form.phoneError": "Enter a valid phone number — e.g. 01XXXXXXXXX",
     "farmTypes": ["Shrimp gher", "Cow & goat farm", "Mango orchard", "Chicken farm", "Agriculture", "Vegetables", "Other"],
     "ceo.eyebrow": "About us",
     "ceo.title": "The person behind Gangchil",
+    "ceo.name": "Toukir Ahmed",
     "ceo.role": "Founder & CEO, Gangchil",
     "ceo.quote": "“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”",
-    "ceo.text": "Gangchil has one goal — to carry the city investor's money to the village farmer, and make sure both sides profit.",
+    "ceo.text": "Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.",
     "ceo.contact": "Contact:",
     "footer.about": "Gangchil is an agri-fintech platform — it brings investors and farmers together in one place.",
     "footer.contact": "Contact",
+    "footer.address": "Satkhira, Bangladesh",
+    "footer.privacy": "Privacy policy",
+    "footer.terms": "Terms",
     "footer.rights": "© 2026 Gangchil — All rights reserved"
   }
 };
@@ -210,6 +232,13 @@ function applyLang() {
   document.querySelectorAll("[data-i18n-ph]").forEach(el => {
     el.placeholder = t(el.dataset.i18nPh);
   });
+  // লাভের ভাগের % আর ধাপের নম্বর ভাষা অনুযায়ী (বাংলা সংখ্যা/ইংরেজি সংখ্যা)
+  document.querySelectorAll("[data-pct]").forEach(el => {
+    el.textContent = fmtNum(el.dataset.pct) + "%";
+  });
+  document.querySelectorAll(".step .num").forEach(el => {
+    if (el.dataset.num) el.textContent = fmtNum(el.dataset.num);
+  });
   document.querySelectorAll(".lang-toggle button").forEach(b => {
     b.classList.toggle("active", b.dataset.lang === lang);
   });
@@ -219,14 +248,35 @@ function applyLang() {
   try { localStorage.setItem("gangchil-lang", lang); } catch (e) {}
 }
 
-/* ---------- ড্যাশবোর্ড ---------- */
+/* ---------- ড্যাশবোর্ড (হাইব্রিড) ---------- */
+// অগ্রাধিকার: data.js-এর override (null নয় এমন মান) >
+// Supabase public_stats ভিউয়ের live সংখ্যা > data.js-এর সংখ্যা।
 function renderStats() {
   const d = GANGCHIL_DATA.dashboard;
   const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-  set("stat-farmers", fmtNum(d.farmers));
-  set("stat-investors", fmtNum(d.investors));
-  set("stat-invested", fmtMoney(d.totalInvested));
-  set("stat-projects", fmtNum(d.projects));
+  const ov = d.override || {};
+  const show = (farmers, investors, invested) => {
+    set("stat-farmers", fmtNum(ov.farmers ?? farmers));
+    set("stat-investors", fmtNum(ov.investors ?? investors));
+    set("stat-invested", fmtMoney(ov.totalInvested ?? invested));
+    set("stat-projects", fmtNum(d.projects));
+  };
+  show(d.farmers, d.investors, d.totalInvested);
+  if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) return;
+  fetch(SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/public_stats?select=*&limit=1", {
+    headers: { apikey: SUPABASE_ANON_KEY, Authorization: "Bearer " + SUPABASE_ANON_KEY }
+  })
+    .then(r => (r.ok ? r.json() : null))
+    .then(data => {
+      const row = Array.isArray(data) ? data[0] : data;
+      if (!row) return;
+      show(
+        row.farmers ?? row.total_farmers ?? d.farmers,
+        row.investors ?? row.total_investors ?? d.investors,
+        row.total_invested ?? row.totalInvested ?? d.totalInvested
+      );
+    })
+    .catch(() => { /* live সংখ্যা না এলে data.js-এর সংখ্যাই থাকবে */ });
 }
 
 /* ---------- প্রজেক্ট কার্ড ---------- */
@@ -246,11 +296,9 @@ function renderProjects() {
         <div class="facts">
           <div class="fact"><small>${t("proj.budget")}</small><b>${fmtNum(p.budgetLakh)} ${t("proj.lakh")}</b></div>
           <div class="fact"><small>${t("proj.duration")}</small><b>${fmtNum(p.months)} ${t("proj.months")}</b></div>
-          <div class="fact"><small>${t("proj.location")}</small><b>${lang === "bn" ? "সাতক্ষীরা" : "Satkhira"}</b></div>
-          <div class="fact"><small>${t("proj.return")}</small><b>${ret}</b></div>
         </div>
         <div class="return-pill">${ret}<small>${t("proj.returnNote")}</small></div>
-        <button class="btn btn-blue" data-invest="${p.id}">${t("proj.invest")}</button>
+        <button class="btn btn-green" data-invest="${p.id}">${t("proj.invest")}</button>
         <p class="start">${t("proj.start")}</p>
       </div>
     </article>`;
@@ -300,16 +348,93 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".tabs button").forEach(b => {
     b.addEventListener("click", () => showTab(b.dataset.tab));
   });
-  // ফর্ম জমা: স্ট্যাটিক সাইট — তথ্য কোথাও পাঠানো হয় না;
-  // শুধু ধন্যবাদের বার্তা দেখানো হয়।
-  ["form-investor", "form-farmer"].forEach(id => {
-    const f = document.getElementById(id);
-    if (!f) return;
-    f.addEventListener("submit", e => {
-      e.preventDefault();
-      const ok = f.querySelector(".form-ok");
+  // ---------- ফর্ম জমা: Supabase ----------
+  // বাংলাদেশি ফোন: 01XXXXXXXXX (১১ সংখ্যা, 01 দিয়ে শুরু),
+  // +880 প্রিফিক্সও চলবে। স্পেস/ড্যাশ উপেক্ষা করা হয়।
+  const BD_PHONE = /^(?:\+880|880|0)1[3-9]\d{8}$/;
+  function validPhone(raw) {
+    return BD_PHONE.test(String(raw || "").replace(/[\s-]/g, ""));
+  }
+  function normalisePhone(raw) {
+    let p = String(raw || "").replace(/[\s-]/g, "");
+    if (p.startsWith("+880")) p = "0" + p.slice(4);
+    else if (p.startsWith("880")) p = "0" + p.slice(3);
+    return p;
+  }
+  async function submitForm(form, table, payload) {
+    const btn = form.querySelector("button[type=submit]");
+    const ok = form.querySelector(".form-ok");
+    const err = form.querySelector(".form-err");
+    const showErr = msg => { if (err) { err.textContent = msg; err.classList.add("show"); } };
+    if (err) err.classList.remove("show");
+    if (ok) ok.classList.remove("show");
+    // হানিপট: "website" ঘর ভরা থাকলে স্প্যাম — নীরবে বাতিল
+    // (ধন্যবাদের বার্তা দেখিয়ে, কিন্তু কিছু পাঠানো হয় না)।
+    const hp = form.querySelector('input[name="website"]');
+    if (hp && hp.value.trim()) {
       if (ok) ok.classList.add("show");
-      f.querySelector("button[type=submit]").disabled = true;
+      form.reset();
+      return;
+    }
+    // Supabase কনফিগ না থাকলে জমা হয়েছে বলে দেখানো যাবে না।
+    if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) {
+      showErr(t("form.error"));
+      return;
+    }
+    const origText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = t("form.sending");
+    try {
+      const res = await fetch(SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/" + table, {
+        method: "POST",
+        headers: {
+          apikey: SUPABASE_ANON_KEY,
+          Authorization: "Bearer " + SUPABASE_ANON_KEY,
+          "Content-Type": "application/json",
+          Prefer: "return=minimal"
+        },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error("Supabase insert failed: " + res.status);
+      if (ok) ok.classList.add("show");
+      form.reset();
+    } catch (e) {
+      showErr(t("form.error"));
+    } finally {
+      btn.disabled = false;
+      btn.textContent = origText;
+    }
+  }
+  function phoneGuard(form, phoneEl) {
+    if (validPhone(phoneEl.value)) return true;
+    const err = form.querySelector(".form-err");
+    if (err) { err.textContent = t("form.phoneError"); err.classList.add("show"); }
+    phoneEl.focus();
+    return false;
+  }
+  const invForm = document.getElementById("form-investor");
+  if (invForm) invForm.addEventListener("submit", e => {
+    e.preventDefault();
+    const phoneEl = document.getElementById("inv-phone");
+    if (!phoneGuard(invForm, phoneEl)) return;
+    submitForm(invForm, "investors", {
+      name: document.getElementById("inv-name").value.trim(),
+      phone: normalisePhone(phoneEl.value),
+      project: document.getElementById("inv-project").value,
+      amount: parseInt(document.getElementById("inv-amount").value, 10) || null
+    });
+  });
+  const farmerForm = document.getElementById("form-farmer");
+  if (farmerForm) farmerForm.addEventListener("submit", e => {
+    e.preventDefault();
+    const phoneEl = document.getElementById("farmer-phone");
+    if (!phoneGuard(farmerForm, phoneEl)) return;
+    submitForm(farmerForm, "farmers", {
+      name: document.getElementById("farmer-name").value.trim(),
+      phone: normalisePhone(phoneEl.value),
+      farm_type: document.getElementById("farmer-type").value,
+      land_size: document.getElementById("farmer-land").value.trim(),
+      location: document.getElementById("farmer-land").value.trim()
     });
   });
   applyLang();
