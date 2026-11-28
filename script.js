@@ -345,7 +345,36 @@ const I18N = {
   }
 };
 
-let lang = "en";
+
+/* ---------- প্রকল্পভিত্তিক নমুনা পরিকল্পনা ---------- */
+const PROJECT_PLANS = {
+ shrimp:{phase:["ঘের প্রস্তুতি","পোনা ছাড়ার পর পরিচর্যা","হারভেস্ট ও বিক্রি"],cost:[["ঘের লিজ ও প্রস্তুতি",20],["পোনা",18],["খাবার ও পরিচর্যা",42],["শ্রমিক, ওষুধ ও পানি ব্যবস্থাপনা",20]],risk:["ভাইরাস/রোগে মৃত্যু","লবণাক্ততা ও পানির মানের পরিবর্তন","বাজারদর কমে যাওয়া"],sales:130,expense:100},
+ "cow-goat":{phase:["শেড ও পশু নির্বাচন","পালন ও স্বাস্থ্য ব্যবস্থাপনা","দুধ/বাচ্চা/পশু বিক্রি"],cost:[["পশু ক্রয়",55],["শেড ও সরঞ্জাম",15],["খাদ্য",20],["চিকিৎসা ও শ্রম",10]],risk:["রোগ ও মৃত্যুঝুঁকি","খাদ্যের দাম বৃদ্ধি","বাজারদর ওঠানামা"],sales:125,expense:100},
+ mango:{phase:["জমি ও চারা প্রস্তুতি","পরিচর্যা ও ফল ধারণ","ফসল সংগ্রহ ও বিক্রি"],cost:[["জমি লিজ ও প্রস্তুতি",15],["চারা",20],["সার-সেচ ও পরিচর্যা",35],["শ্রম ও পরিবহন",30]],risk:["প্রতিকূল আবহাওয়া","পোকামাকড় ও রোগ","ফলন/দাম কমে যাওয়া"],sales:125,expense:100},
+ chicken:{phase:["ঘর ও বাচ্চা প্রস্তুতি","খাদ্য, টিকা ও পালন","বিক্রি ও ব্যাচ সমাপ্তি"],cost:[["ঘর ও সরঞ্জাম",20],["বাচ্চা",15],["খাদ্য",50],["টিকা, শ্রম ও অন্যান্য",15]],risk:["বার্ড ফ্লু/সংক্রামক রোগ","খাদ্যের দাম বৃদ্ধি","বাজারে অতিরিক্ত সরবরাহ"],sales:128,expense:100},
+ agriculture:{phase:["জমি ও বীজ প্রস্তুতি","সেচ, সার ও পরিচর্যা","ফসল কাটা ও বিক্রি"],cost:[["জমি লিজ",15],["বীজ",10],["সার ও কীটনাশক",30],["সেচ, শ্রম ও পরিবহন",45]],risk:["বন্যা/খরা/অতিবৃষ্টি","পোকামাকড়","ফসলের বাজারদর কমে যাওয়া"],sales:122,expense:100},
+ vegetables:{phase:["জমি ও বীজতলা প্রস্তুতি","চাষ ও পরিচর্যা","ধাপে ধাপে সংগ্রহ ও বিক্রি"],cost:[["জমি প্রস্তুতি",15],["বীজ ও চারা",15],["সার-সেচ ও পরিচর্যা",35],["শ্রম ও পরিবহন",35]],risk:["আবহাওয়া ও রোগবালাই","দ্রুত পচনশীলতা","দাম ওঠানামা"],sales:125,expense:100}
+};
+function money(n){return "৳"+Math.round(n||0).toLocaleString("en-IN");}
+function renderInvestorDemo(){
+ const sel=document.getElementById("investor-project-select"), amount=document.getElementById("investor-budget");
+ if(!sel||!amount)return;
+ const old=sel.value;
+ sel.innerHTML=GANGCHIL_DATA.projects.map(p=>'<option value="'+p.id+'">'+p.name.bn+' — '+p.budgetLakh+' লাখ</option>').join("");
+ if(old)sel.value=old;
+ const p=GANGCHIL_DATA.projects.find(x=>x.id===sel.value)||GANGCHIL_DATA.projects[0], n=Math.max(0,Number(amount.value)||0), plan=PROJECT_PLANS[p.id];
+ const percent=Math.min(100,n/(p.budgetLakh*100000)*100);
+ document.getElementById("investor-allocation").innerHTML='<div class="facts"><div class="fact"><small>নির্বাচিত প্রকল্পের নমুনা বাজেট</small><b>'+money(p.budgetLakh*100000)+'</b></div><div class="fact"><small>আপনার নমুনা বরাদ্দ</small><b>'+money(n)+'</b></div><div class="fact"><small>বাজেটের অংশ</small><b>'+percent.toFixed(1)+'%</b></div></div><div class="progress-track"><span style="width:'+percent+'%"></span></div><p class="demo-note">বরাদ্দটি প্রকল্পের মোট নমুনা বাজেটের তুলনায় দেখানো হয়েছে।</p>';
+ document.getElementById("investor-progress").innerHTML='<ol class="progress-list">'+plan.phase.map((x,i)=>'<li class="'+(i===0?'current':'')+'"><b>পর্যায় '+(i+1)+'</b><span>'+x+'</span><small>'+(i===0?'নমুনা বর্তমান ধাপ': 'পরবর্তী নমুনা ধাপ')+'</small></li>').join("")+'</ol>';
+}
+function renderTransparency(){
+ const sales=Math.max(0,Number(document.getElementById("sample-sales")?.value)||0), cost=Math.max(0,Number(document.getElementById("sample-cost")?.value)||0), net=sales-cost, el=document.getElementById("transparency-result");
+ if(!el)return;
+ if(net>=0)el.innerHTML='<div class="facts"><div class="fact"><small>নিট ফল</small><b>'+money(net)+'</b></div><div class="fact"><small>খামারি ৬০%</small><b>'+money(net*.60)+'</b></div><div class="fact"><small>বিনিয়োগকারী ২৫%</small><b>'+money(net*.25)+'</b></div><div class="fact"><small>গাংচিল ১৫%</small><b>'+money(net*.15)+'</b></div></div><p class="demo-note">এটি নিট লাভের বণ্টন; মূলধন ফেরত/কর/অন্যান্য দায়ের নিয়ম এখানে অন্তর্ভুক্ত নয়।</p>';
+ else el.innerHTML='<div class="risk-notes"><b>নমুনা লোকসান: '+money(Math.abs(net))+'</b><p>বিক্রয় খরচের চেয়ে কম। লাভ নেই, তাই ৬০:২৫:১৫ বণ্টন প্রযোজ্য নয়। লোকসান কার দায় হবে তা লিখিত চুক্তিতে নির্ধারণ করতে হবে।</p></div>';
+}
+
+let lang = "bn";
 try { lang = localStorage.getItem("gangchil-lang") || "en"; } catch (e) { lang = "en"; }
 
 /* বাংলা সংখ্যা */
@@ -380,9 +409,9 @@ function applyLang() {
   const langBtn = document.getElementById("lang-btn");
   if (langBtn) langBtn.textContent = lang === "en" ? "বাংলা" : "English";
   renderStats();
-  renderProjects();
+  renderProjects(); renderInvestorDemo(); renderTransparency();
   renderFormOptions();
-  renderListings();
+  renderListings(); renderInvestorDemo(); renderTransparency();
   // প্রজেক্টের বিস্তারিত মোডাল খোলা থাকলে নতুন ভাষায় আবার দেখাবে
   if (openProjectId) renderProjectModal(openProjectId);
   try { localStorage.setItem("gangchil-lang", lang); } catch (e) {}
@@ -527,6 +556,10 @@ function renderProjectModal(id) {
     <p>${d.what}</p>
     <h4>${t("proj.dSpend")}</h4>
     <ul class="modal-list">${d.spend.map(s => `<li>${s}</li>`).join("")}</ul>
+    <h4>বাজেটের নমুনা বণ্টন</h4><ul class="modal-list">${PROJECT_PLANS[p.id].cost.map(x=>'<li>'+x[0]+' — '+fmtNum(x[1])+'% ('+money(p.budgetLakh*100000*x[1]/100)+')</li>').join("")}</ul>
+    <h4>পর্যায় ও মেয়াদ</h4><p>${fmtNum(p.months)} মাস — ${PROJECT_PLANS[p.id].phase.join(" → ")}</p>
+    <h4>ঝুঁকি</h4><ul class="modal-list">${PROJECT_PLANS[p.id].risk.map(x=>'<li>'+x+'</li>').join("")}</ul>
+    <h4>সম্ভাব্য আয়-ব্যয়ের নমুনা</h4><p>বাজেট ${money(p.budgetLakh*100000)}; নমুনা বিক্রয় ${money(p.budgetLakh*100000*PROJECT_PLANS[p.id].sales/100)}; নমুনা খরচ ${money(p.budgetLakh*100000*PROJECT_PLANS[p.id].expense/100)}; সম্ভাব্য নিট ${money(p.budgetLakh*100000*(PROJECT_PLANS[p.id].sales-PROJECT_PLANS[p.id].expense)/100)}। প্রকৃত ফল ভিন্ন হতে পারে।</p>
     <h4>${t("proj.dSteps")}</h4>
     <ol class="modal-list">${d.steps.map(s => `<li>${s}</li>`).join("")}</ol>
     <h4>${t("proj.dFarmer")}</h4>
@@ -565,7 +598,8 @@ function normalizeListing(row) {
     qty: pickLang(row.quantity || row.qty),
     price: pickLang(row.price),
     loc: pickLang(row.location || row.loc),
-    seller: pickLang(row.seller_name || row.seller)
+    seller: pickLang(row.seller_name || row.seller),
+    image: row.image_url || row.image || ""
   };
 }
 function renderListings() {
@@ -579,9 +613,15 @@ function renderListings() {
     grid.innerHTML = `<p class="lead">${t("market.empty")}</p>`;
     return;
   }
-  grid.innerHTML = list.map(l => `
+  const q=(document.getElementById("market-search")?.value||"").toLowerCase(), cat=document.getElementById("market-category")?.value||"", loc=document.getElementById("market-location")?.value||"";
+  const filtered=list.filter(l=>(!q||(l.title+" "+l.loc+" "+l.cat).toLowerCase().includes(q))&&(!cat||l.cat===cat)&&(!loc||l.loc===loc));
+  const cats=[...new Set(list.map(l=>l.cat))],locs=[...new Set(list.map(l=>l.loc))];
+  const cs=document.getElementById("market-category"),ls=document.getElementById("market-location");
+  if(cs&&cs.options.length<=1){cats.forEach(x=>cs.add(new Option(x,x)));}
+  if(ls&&ls.options.length<=1){locs.forEach(x=>ls.add(new Option(x,x)));}
+  grid.innerHTML = filtered.map(l => `
     <article class="card listing-card">
-      <div class="card-body">
+      <img src="${l.image || marketImage(l.cat)}" alt="${l.title}" loading="lazy"><div class="card-body">
         <span class="chip listing-cat">${l.cat}</span>
         <h3>${l.title}</h3>
         <div class="listing-meta">
@@ -590,9 +630,10 @@ function renderListings() {
           <div><small>${t("market.location")}</small><b>${l.loc}</b></div>
           <div><small>${t("market.seller")}</small><b>${l.seller}</b></div>
         </div>
-        <button class="btn btn-green" data-buy="${l.id}">${t("market.buy")}</button>
+        <button class="btn btn-ghost" data-detail="${l.id}">বিস্তারিত</button><button class="btn btn-green" data-buy="${l.id}">${t("market.buy")}</button>
       </div>
     </article>`).join("");
+  grid.querySelectorAll("[data-detail]").forEach(btn=>btn.addEventListener("click",()=>{const l=filtered.find(x=>String(x.id)===String(btn.dataset.detail));if(l)openListingDetail(l);}));
   grid.querySelectorAll("[data-buy]").forEach(btn => {
     btn.addEventListener("click", () => {
       const l = list.find(x => String(x.id) === String(btn.dataset.buy));
@@ -600,6 +641,8 @@ function renderListings() {
     });
   });
 }
+function marketImage(cat){if(/চিংড়ি|Shrimp/i.test(cat))return "assets/project-shrimp-2.jpg";if(/গরু|Cattle/i.test(cat))return "assets/project-cow-goat-2.jpg";if(/মুরগি|Chicken/i.test(cat))return "assets/project-chicken-2.jpg";if(/আম|Mango/i.test(cat))return "assets/project-mango-2.jpg";if(/সবজি|Vegetable/i.test(cat))return "assets/project-vegetables.jpg";return "assets/project-agriculture.jpg";}
+function openListingDetail(l){const body=document.getElementById("listing-modal-body");if(!body)return;body.innerHTML='<img class="modal-img" src="'+(l.image||marketImage(l.cat))+'" alt="'+l.title+'"><span class="chip">'+l.cat+'</span><h3>'+l.title+'</h3><div class="listing-meta"><div><small>দাম</small><b>'+l.price+'</b></div><div><small>পরিমাণ</small><b>'+l.qty+'</b></div><div><small>অবস্থান</small><b>'+l.loc+'</b></div><div><small>বিক্রেতা</small><b>'+l.seller+'</b></div></div><p class="demo-note">পণ্যের তথ্য নমুনা; বাস্তব অর্ডার গ্রহণ করা হয় না।</p>';openModal("listing-modal");}
 async function loadListings() {
   renderListings(); // আগে ডেমো দেখাবে, live এলে বদলে যাবে
   if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) return;
@@ -706,6 +749,10 @@ function showTab(which) {
 
 /* ---------- শুরু ---------- */
 document.addEventListener("DOMContentLoaded", () => {
+ ["investor-project-select","investor-budget"].forEach(id=>document.getElementById(id)?.addEventListener("input",renderInvestorDemo));
+ document.getElementById("investor-project-select")?.addEventListener("change",renderInvestorDemo);
+ ["sample-sales","sample-cost"].forEach(id=>document.getElementById(id)?.addEventListener("input",renderTransparency));
+ ["market-search","market-category","market-location"].forEach(id=>document.getElementById(id)?.addEventListener("input",renderListings));
   const langBtn = document.getElementById("lang-btn");
   if (langBtn) langBtn.addEventListener("click", () => { lang = lang === "en" ? "bn" : "en"; applyLang(); });
   document.querySelectorAll(".tabs button").forEach(b => {
