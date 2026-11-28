@@ -619,7 +619,7 @@ function renderListings() {
   const cs=document.getElementById("market-category"),ls=document.getElementById("market-location");
   if(cs&&cs.options.length<=1){cats.forEach(x=>cs.add(new Option(x,x)));}
   if(ls&&ls.options.length<=1){locs.forEach(x=>ls.add(new Option(x,x)));}
-  grid.innerHTML = filtered.map(l => 
+  grid.innerHTML = filtered.map(l => `
     <article class="card listing-card">
       <img src="${l.image || marketImage(l.cat)}" alt="${l.title}" loading="lazy"><div class="card-body">
         <span class="chip listing-cat">${l.cat}</span>
