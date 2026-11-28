@@ -556,9 +556,9 @@ function renderProjectModal(id) {
     <p>${d.what}</p>
     <h4>${t("proj.dSpend")}</h4>
     <ul class="modal-list">${d.spend.map(s => `<li>${s}</li>`).join("")}</ul>
-    <h4>বাজেটের নমুনা বণ্টন</h4><ul class="modal-list">${PROJECT_PLANS[p.id].cost.map(x=>`<li>${x[0]} — ${fmtNum(x[1])}% (${money(p.budgetLakh*100000*x[1]/100)})</li>`).join("")}</ul>
+    <h4>বাজেটের নমুনা বণ্টন</h4><ul class="modal-list">${PROJECT_PLANS[p.id].cost.map(x=>'<li>'+x[0]+' — '+fmtNum(x[1])+'% ('+money(p.budgetLakh*100000*x[1]/100)+')</li>').join("")}</ul>
     <h4>পর্যায় ও মেয়াদ</h4><p>${fmtNum(p.months)} মাস — ${PROJECT_PLANS[p.id].phase.join(" → ")}</p>
-    <h4>ঝুঁকি</h4><ul class="modal-list">${PROJECT_PLANS[p.id].risk.map(x=>`<li>${x}</li>`).join("")}</ul>
+    <h4>ঝুঁকি</h4><ul class="modal-list">${PROJECT_PLANS[p.id].risk.map(x=>'<li>'+x+'</li>').join("")}</ul>
     <h4>সম্ভাব্য আয়-ব্যয়ের নমুনা</h4><p>বাজেট ${money(p.budgetLakh*100000)}; নমুনা বিক্রয় ${money(p.budgetLakh*100000*PROJECT_PLANS[p.id].sales/100)}; নমুনা খরচ ${money(p.budgetLakh*100000*PROJECT_PLANS[p.id].expense/100)}; সম্ভাব্য নিট ${money(p.budgetLakh*100000*(PROJECT_PLANS[p.id].sales-PROJECT_PLANS[p.id].expense)/100)}। প্রকৃত ফল ভিন্ন হতে পারে।</p>
     <h4>${t("proj.dSteps")}</h4>
     <ol class="modal-list">${d.steps.map(s => `<li>${s}</li>`).join("")}</ol>
