@@ -10,16 +10,6 @@ const I18N = {
     "nav.how": "কীভাবে কাজ করে",
     "nav.profit": "লাভের ভাগ",
     "nav.join": "যোগ দিন",
-    "journey.eyebrow": "শুরু থেকে শেষ পর্যন্ত",
-    "journey.title": "গাংচিলে আপনার যাত্রা যেভাবে হবে",
-    "journey.sub": "আগ্রহ প্রকাশ থেকে প্রকল্পের হিসাব পাওয়া পর্যন্ত প্রতিটি ধাপ পরিষ্কারভাবে সাজানো।",
-    "journey.1t": "আগ্রহ জানান", "journey.1d": "ইনভেস্টর বা খামারী হিসেবে ফর্ম পূরণ করে যোগাযোগের অনুরোধ পাঠান।",
-    "journey.2t": "আলোচনা ও যাচাই", "journey.2d": "প্রকল্প, জমি, বাজেট, কাজের পরিকল্পনা ও ঝুঁকি সরাসরি আলোচনা করে যাচাই করুন।",
-    "journey.3t": "চুক্তি ও প্রস্তুতি", "journey.3d": "সব পক্ষ সম্মত হলে লিখিত চুক্তি, দায়িত্ব, হিসাবের নিয়ম ও সময়সূচি চূড়ান্ত হবে।",
-    "journey.4t": "কাজ ও আপডেট", "journey.4d": "প্রকল্পের অগ্রগতি, খরচ, ছবি ও প্রয়োজনীয় নথির আপডেট নির্ধারিত বিরতিতে দেওয়া হবে।",
-    "journey.5t": "বিক্রি ও চূড়ান্ত হিসাব", "journey.5d": "উৎপাদিত পণ্য বিক্রির পর আয়-ব্যয়ের হিসাব মিলিয়ে চুক্তি অনুযায়ী ফলাফল জানানো হবে।",
-    "journey.investor": "ইনভেস্টর হিসেবে শুরু করুন", "journey.farmer": "খামারী হিসেবে শুরু করুন",
-    "journey.demo": "ডেমো: এখানে কোনো টাকা লেনদেন বা বাস্তব বিনিয়োগ হয় না। ফর্মের জমা দেওয়াও শুধু পরীক্ষামূলক।",
     "hero.eyebrow": "প্রজেক্ট আলফা — কৃষি ফিনটেক প্ল্যাটফর্ম",
     "hero.title": "খামার আর ইনভেস্ট — এক প্ল্যাটফর্মে",
     "hero.sub": "আপনি ইনভেস্ট করবেন, খামারী খামার করবেন, আর সবকিছু দেখভাল করবে গাংচিল। খামারের লাভে সবার ভাগ।",
@@ -121,16 +111,6 @@ const I18N = {
     "nav.how": "How it works",
     "nav.profit": "Profit share",
     "nav.join": "Join",
-    "journey.eyebrow": "From start to finish",
-    "journey.title": "Your journey with Gangchil",
-    "journey.sub": "A clear path from first enquiry to the project's final accounts.",
-    "journey.1t": "Register your interest", "journey.1d": "Submit the form as an investor or farmer to request a conversation.",
-    "journey.2t": "Discuss and verify", "journey.2d": "Review the project, land, budget, work plan and risks before deciding.",
-    "journey.3t": "Agreement and preparation", "journey.3d": "If everyone agrees, finalise the written agreement, responsibilities, accounting rules and schedule.",
-    "journey.4t": "Operations and updates", "journey.4d": "Receive periodic progress, expense, photo and document updates.",
-    "journey.5t": "Sales and final accounts", "journey.5d": "After produce is sold, income and expenses are reconciled and the outcome is shared under the agreement.",
-    "journey.investor": "Start as an investor", "journey.farmer": "Start as a farmer",
-    "journey.demo": "Demo only: no money is transferred and no real investment takes place. Form submissions are simulated.",
     "hero.eyebrow": "Project Alpha — Agri-Fintech Platform",
     "hero.title": "Farms and investment — on one platform",
     "hero.sub": "You invest, the farmer farms, and Gangchil takes care of everything. Everyone shares the farm's profit.",
@@ -243,6 +223,20 @@ function fmtMoney(n) {
 }
 function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.bn[key] || key; }
 
+/* ---------- স্টিকি হিরো + অ্যাঙ্কর অফসেট ---------- */
+// হেডার আর হিরোর আসল উচ্চতা মেপে CSS ভেরিয়েবলে বসানো হয়:
+// --header-h = হিরোর sticky top (হেডারের ঠিক নিচে আটকে থাকে),
+// --hero-h = অ্যাঙ্কর জাম্পের scroll-margin (হেডার + হিরো)।
+// ভাষা বদলালে লেখার দৈর্ঘ্য বদলে হিরোর উচ্চতা বদলায়, তাই
+// applyLang()-এর পরেও আবার মাপা হয়।
+function updateStickyOffsets() {
+  const root = document.documentElement;
+  const header = document.querySelector("header");
+  const hero = document.querySelector(".hero");
+  if (header) root.style.setProperty("--header-h", header.offsetHeight + "px");
+  if (hero) root.style.setProperty("--hero-h", hero.offsetHeight + "px");
+}
+
 /* ---------- ভাষা প্রয়োগ ---------- */
 function applyLang() {
   document.documentElement.lang = lang === "bn" ? "bn" : "en";
@@ -265,6 +259,7 @@ function applyLang() {
   renderStats();
   renderProjects();
   renderFormOptions();
+  updateStickyOffsets();
   try { localStorage.setItem("gangchil-lang", lang); } catch (e) {}
 }
 
@@ -299,35 +294,6 @@ function renderStats() {
     .catch(() => { /* live সংখ্যা না এলে data.js-এর সংখ্যাই থাকবে */ });
 }
 
-/* ---------- প্রজেক্ট পরিকল্পনার বাস্তব ধাপ (সবই নমুনা) ---------- */
-const PROJECT_GUIDES = {
-  shrimp: {
-    bn: { work:"ঘের প্রস্তুতি → পানির মান পরীক্ষা → পোনা ছাড় → নিয়মিত খাবার ও পানি ব্যবস্থাপনা → নমুনা পরীক্ষা → আহরণ ও বিক্রি", income:"বাগদা/অন্যান্য চিংড়ি বিক্রি; আকার, বেঁচে থাকার হার ও বাজারদরের ওপর আয় নির্ভরশীল।", risk:"ভাইরাস/রোগ, লবণাক্ততা ও পানির মান, আবহাওয়া, পোনার মান এবং বাজারদর।", control:"নিয়মিত পানি পরীক্ষা, নির্ভরযোগ্য হ্যাচারি, জীবাণু নিরাপত্তা, দৈনিক মৃত্যুহার ও খাবারের রেকর্ড।" },
-    en: { work:"Gher preparation → water testing → stocking PL → feed and water management → sampling → harvest and sale", income:"Bagda/other shrimp sales; revenue depends on size, survival rate and market price.", risk:"Disease, salinity and water quality, weather, PL quality and market prices.", control:"Routine water tests, reliable hatchery, biosecurity, and daily mortality/feed records." }
-  },
-  "cow-goat": {
-    bn: { work:"শেড ও বর্জ্য ব্যবস্থাপনা → পশু নির্বাচন ও স্বাস্থ্য পরীক্ষা → খাদ্য/টিকা → ওজন ও স্বাস্থ্য রেকর্ড → দুধ/বাচ্চা/পশু বিক্রি", income:"দুধ, বাচ্চা ও পশু বিক্রি; উৎপাদনক্ষমতা ও স্থানীয় বাজারদরের ওপর নির্ভরশীল।", risk:"রোগ, খাদ্যের দাম, প্রজনন সমস্যা ও বিক্রির দামে ওঠানামা।", control:"ভেটেরিনারি পরামর্শ, টিকা-ডিওয়ার্মিং সূচি, পৃথক অসুস্থ পশুর জায়গা ও খরচের খাতা।" },
-    en: { work:"Prepare shed and waste handling → select and examine livestock → feed/vaccination → health and weight records → sell milk/offspring/animals", income:"Milk, offspring and livestock sales; depends on productivity and local prices.", risk:"Disease, feed costs, breeding issues and sale-price volatility.", control:"Veterinary oversight, vaccination/deworming schedule, isolation space and expense logs." }
-  },
-  mango: {
-    bn: { work:"জমি ও গাছ যাচাই → ছাঁটাই/সার → সেচ ও রোগ-পোকা পর্যবেক্ষণ → ফল বাছাই → গ্রেডিং, প্যাকিং ও বিক্রি", income:"হিমসাগরসহ মৌসুমি আম বিক্রি; ফলন, আবহাওয়া, মান ও মৌসুমের দামের ওপর নির্ভরশীল।", risk:"ঝড়/শিলাবৃষ্টি, রোগ-পোকা, ফল ঝরা, পরিবহন ও মৌসুমি দরপতন।", control:"বাগান পরিদর্শন, সমন্বিত বালাই ব্যবস্থাপনা, আগাম ক্রেতা যোগাযোগ ও নিরাপদ প্যাকিং।" },
-    en: { work:"Inspect land and trees → pruning/fertilising → irrigation and pest monitoring → harvest → grade, pack and sell", income:"Seasonal Himsagar and other mango sales; depends on yield, weather, quality and seasonal prices.", risk:"Storms/hail, pests, fruit drop, transport and seasonal price falls.", control:"Orchard inspections, integrated pest management, buyer planning and safe packing." }
-  },
-  chicken: {
-    bn: { work:"শেড জীবাণুমুক্ত → বাচ্চা/পুলেট সংগ্রহ → খাদ্য-পানি ও তাপমাত্রা → টিকা ও ওজন → ডিম/ব্রয়লার বিক্রি", income:"ডিম বা ব্রয়লার বিক্রি; মডেল অনুযায়ী উৎপাদনচক্র ও বাজারদর বদলাবে।", risk:"বার্ড ফ্লু/অন্যান্য রোগ, খাদ্যের দাম, তাপমাত্রা ও বাজারদর।", control:"বায়োসিকিউরিটি, টিকা, মৃত পাখির নিরাপদ নিষ্পত্তি এবং দৈনিক উৎপাদন-খরচ রেকর্ড।" },
-    en: { work:"Disinfect shed → source chicks/pullets → manage feed, water and temperature → vaccinate and weigh → sell eggs/broilers", income:"Egg or broiler sales; cycle and prices depend on the chosen model.", risk:"Avian and other diseases, feed costs, heat and market prices.", control:"Biosecurity, vaccination, safe mortality disposal and daily production/cost records." }
-  },
-  agriculture: {
-    bn: { work:"মৌসুম ও ফসল নির্বাচন → জমি প্রস্তুতি → বীজ/সার → সেচ ও আগাছা নিয়ন্ত্রণ → ফসল কাটা → সংরক্ষণ ও বিক্রি", income:"ধান/গম/পাট/ভুট্টার বিক্রি; ফসল ও মৌসুমভেদে আয়-ব্যয় আলাদা।", risk:"বন্যা/খরা, পোকা, ইনপুটের দাম ও ফসল কাটার সময় বাজারদর।", control:"মাটি ও মৌসুম অনুযায়ী ফসল, ধাপে ধাপে খরচ, আবহাওয়া পর্যবেক্ষণ ও ক্রেতা পরিকল্পনা।" },
-    en: { work:"Choose crop and season → prepare land → seed/fertiliser → irrigation and weed control → harvest → store and sell", income:"Paddy/wheat/jute/maize sales; economics vary by crop and season.", risk:"Flood/drought, pests, input costs and harvest-time prices.", control:"Crop selection by soil/season, staged spending, weather monitoring and buyer planning." }
-  },
-  vegetables: {
-    bn: { work:"মৌসুমি সবজি নির্বাচন → বীজতলা/চারা → জমি ও মাচা প্রস্তুতি → সেচ/পোকা নিয়ন্ত্রণ → ধাপে ধাপে সংগ্রহ ও বাজারজাত", income:"মৌসুমি সবজি বিক্রি; দ্রুত পচনশীল হওয়ায় সংগ্রহ ও বাজারজাতের সময় গুরুত্বপূর্ণ।", risk:"পোকা/রোগ, অতিবৃষ্টি, দ্রুত পচন ও দৈনিক বাজারদরের ওঠানামা।", control:"পর্যায়ক্রমে রোপণ, নিরাপদ বালাই ব্যবস্থাপনা, দ্রুত পরিবহন ও বিকল্প ক্রেতা।" },
-    en: { work:"Select seasonal vegetables → raise seedlings → prepare beds/trellises → irrigate and manage pests → harvest in batches and market", income:"Seasonal vegetable sales; timing matters because produce is perishable.", risk:"Pests/disease, heavy rain, spoilage and daily price volatility.", control:"Staggered planting, safe pest management, quick transport and backup buyers." }
-  }
-};
-function guideText(id, key) { return (PROJECT_GUIDES[id] && PROJECT_GUIDES[id][lang] && PROJECT_GUIDES[id][lang][key]) || ""; }
-
 /* ---------- প্রজেক্ট কার্ড ---------- */
 function renderProjects() {
   const grid = document.getElementById("project-grid");
@@ -347,15 +313,6 @@ function renderProjects() {
           <div class="fact"><small>${t("proj.duration")}</small><b>${fmtNum(p.months)} ${t("proj.months")}</b></div>
         </div>
         <div class="return-pill">${ret}<small>${t("proj.returnNote")}</small></div>
-        <div class="project-guide">
-          <span class="sample-tag">${lang === "bn" ? "পরিকল্পনার নমুনা" : "Planning example"}</span>
-          <p><b>${lang === "bn" ? "কাজের ধাপ" : "Work stages"}:</b> ${guideText(p.id,"work")}</p>
-          <p><b>${lang === "bn" ? "আয়ের উৎস" : "Income source"}:</b> ${guideText(p.id,"income")}</p>
-          <details><summary>${lang === "bn" ? "ঝুঁকি ও নিয়ন্ত্রণ দেখুন" : "View risks and controls"}</summary>
-            <p><b>${lang === "bn" ? "সম্ভাব্য ঝুঁকি" : "Key risks"}:</b> ${guideText(p.id,"risk")}</p>
-            <p><b>${lang === "bn" ? "ব্যবস্থাপনা" : "Risk management"}:</b> ${guideText(p.id,"control")}</p>
-          </details>
-        </div>
         <button class="btn btn-green" data-invest="${p.id}">${t("proj.invest")}</button>
         <p class="start">${t("proj.start")}</p>
       </div>
@@ -398,9 +355,6 @@ function showTab(which) {
   document.getElementById("form-farmer").classList.toggle("hidden", which !== "farmer");
 }
 
-/* Demo mode: form submission is simulated locally; no personal data is sent. */
-const DEMO_MODE = true;
-
 /* ---------- শুরু ---------- */
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".lang-toggle button").forEach(b => {
@@ -437,17 +391,7 @@ document.addEventListener("DOMContentLoaded", () => {
       form.reset();
       return;
     }
-    // ডেমো মোডে সফলতা শুধু এই ব্রাউজারে দেখানো হয়; কোনো ডেটা সার্ভারে যায় না।
-    if (DEMO_MODE) {
-      const origText = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = t("form.sending"); }
-      await new Promise(resolve => setTimeout(resolve, 450));
-      if (ok) ok.classList.add("show");
-      form.reset();
-      if (btn) { btn.disabled = false; btn.textContent = origText; }
-      return;
-    }
-    // বাস্তব মোডে Supabase কনফিগ না থাকলে জমা হয়েছে বলে দেখানো যাবে না।
+    // Supabase কনফিগ না থাকলে জমা হয়েছে বলে দেখানো যাবে না।
     if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) {
       showErr(t("form.error"));
       return;
@@ -509,4 +453,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
   applyLang();
+  // উইন্ডোর আকার বা ফন্ট লোডে হিরোর উচ্চতা বদলালে অফসেট আবার মাপা হয়
+  window.addEventListener("resize", updateStickyOffsets);
+  window.addEventListener("load", updateStickyOffsets);
 });
