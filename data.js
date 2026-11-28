@@ -32,7 +32,7 @@ const GANGCHIL_DATA = {
   //       প্রজেক্টের আসল লাভের উপর নির্ভর করে।
   projects: [
     {
-      id: "shrimp", img: "assets/project-shrimp.jpg",
+      id: "shrimp", img: "assets/project-shrimp-2.jpg",
       budgetLakh: 20, months: 6, ret: [20, 30],
       name: { bn: "চিংড়ির ঘের", en: "Shrimp Gher" },
       desc: {
@@ -41,7 +41,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "cow-goat", img: "assets/project-cow-goat.jpg",
+      id: "cow-goat", img: "assets/project-cow-goat-2.jpg",
       budgetLakh: 15, months: 12, ret: [20, 25],
       name: { bn: "গরু ও ছাগলের খামার", en: "Cow & Goat Farm" },
       desc: {
@@ -50,7 +50,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "mango", img: "assets/project-mango.jpg",
+      id: "mango", img: "assets/project-mango-2.jpg",
       budgetLakh: 10, months: 12, ret: [18, 25],
       name: { bn: "আম বাগান", en: "Mango Orchard" },
       desc: {
@@ -59,7 +59,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "chicken", img: "assets/project-chicken.jpg",
+      id: "chicken", img: "assets/project-chicken-2.jpg",
       budgetLakh: 8, months: 6, ret: [20, 30],
       name: { bn: "মুরগির ফার্ম", en: "Chicken Farm" },
       desc: {
