@@ -10,43 +10,43 @@ const I18N = {
     "nav.how": "কীভাবে কাজ করে",
     "nav.profit": "লাভের ভাগ",
     "nav.join": "যোগ দিন",
-    "hero.eyebrow": "প্রজেক্ট আলফা — কৃষি ফিনটেক প্ল্যাটফর্ম",
-    "hero.title": "খামার আর ইনভেস্ট — এক প্ল্যাটফর্মে",
-    "hero.sub": "আপনি ইনভেস্ট করবেন, খামারী খামার করবেন, আর সবকিছু দেখভাল করবে গাংচিল। খামারের লাভে সবার ভাগ।",
+    "hero.eyebrow": "কৃষি প্ল্যাটফর্ম — ইন্টারঅ্যাকটিভ ডেমো",
+    "hero.title": "কৃষি উদ্যোগ ও ডিজিটাল সংযোগ — এক প্ল্যাটফর্মে",
+    "hero.sub": "কৃষক, উৎপাদন ও বাজারকে এক প্ল্যাটফর্মে আনার একটি পরীক্ষামূলক ধারণা।",
     "hero.cta1": "প্রজেক্ট দেখুন",
-    "hero.cta2": "ইনভেস্ট করতে চাই",
-    "hero.chip1": "লিখিত চুক্তি ও স্ট্যাম্প",
-    "hero.chip2": "সরাসরি এসে দেখতে পারবেন",
-    "hero.chip3": "মাসিক WhatsApp আপডেট",
-    "hero.start": "সব প্রজেক্ট শুরু: জানুয়ারি ২০২৭",
-    "hero.tagline": "connecting farms / corporate trade",
+    "hero.cta2": "ডেমো সম্পর্কে জানুন",
+    "hero.chip1": "নমুনা প্রকল্পের তথ্য",
+    "hero.chip2": "ধারণাভিত্তিক প্রদর্শনী",
+    "hero.chip3": "নমুনা অগ্রগতি",
+    "hero.start": "প্রকল্পের তথ্যগুলো নমুনা",
+    "hero.tagline": "কৃষি উদ্যোগের জন্য একটি ডিজিটাল সংযোগ",
     "stats.title": "সবকিছু খোলাখুলি — গাংচিল ড্যাশবোর্ড",
-    "stats.sub": "কতজন খামারী, কতজন ইনভেস্টর, মোট কত ইনভেস্ট — সব সংখ্যা এখানেই দেখা যায়।",
+    "stats.sub": "ড্যাশবোর্ডে প্রদর্শিত সব সংখ্যা নমুনা; কোনো বাস্তব বিনিয়োগ বা ব্যবহারকারীর তথ্য নয়।",
     "stats.farmers": "খামারী",
     "stats.investors": "ইনভেস্টর",
     "stats.invested": "মোট ইনভেস্ট (টাকা)",
     "stats.projects": "প্রজেক্ট",
-    "stats.note": "সংখ্যাগুলো নিয়মিত আপডেট করা হয়।",
+    "stats.note": "নমুনা ডেটা; লাইভ আপডেট নয়।",
     "how.eyebrow": "কীভাবে কাজ করে",
     "how.title": "তিন পক্ষ, একটাই প্ল্যাটফর্ম",
     "how.sub": "গাংচিল মাঝখানে থেকে সবকিছু সাজায় — ইনভেস্টর টাকা দেন, খামারী কাজ করেন, গাংচিল সব দেখভাল করে।",
-    "how.1t": "ইনভেস্টর ইনভেস্ট করবেন",
-    "how.1d": "পছন্দের প্রজেক্ট বেছে ইনভেস্ট করবেন। লিখিত চুক্তি ও স্ট্যাম্প থাকবে।",
+    "how.1t": "অংশগ্রহণকারী প্রকল্প বেছে নেবেন",
+    "how.1d": "ডেমোতে প্রকল্পের বিবরণ ও নমুনা বাজেট দেখবেন।",
     "how.2t": "খামারী খামার করবেন",
     "how.2d": "খামারী জমিতে কাজ করবেন — চিংড়ি, গরু, আম, মুরগি, ধান, সবজি। খামারের কাজ খামারীর হাতে।",
     "how.3t": "গাংচিল সব দেখবে",
-    "how.3d": "প্ল্যাটফর্ম টাকা খামারীর কাছে পৌঁছে দেবে, হিসাব রাখবে, আপডেট দেবে, আর লাভ ভাগ করে দেবে।",
+    "how.3d": "ভবিষ্যৎ প্ল্যাটফর্মে হিসাব ও অগ্রগতি দেখানোর ধারণা এখানে তুলে ধরা হয়েছে।",
     "split.eyebrow": "লাভের ভাগ",
-    "split.title": "লাভ হলে ভাগ হবে এভাবে",
+    "split.title": "লাভ বণ্টনের একটি নমুনা কাঠামো",
     "split.sub": "প্রজেক্টের লাভ তিন ভাগে ভাগ হয় — সবচেয়ে বড় ভাগ খামারীর।",
     "split.farmer": "খামারী",
     "split.investor": "ইনভেস্টর",
     "split.platform": "গাংচিল",
-    "split.note": "ইনভেস্টরের ২৫% মানে প্রজেক্টের আসল লাভের ২৫% — এটা নির্দিষ্ট কোনো রিটার্ন নয়। প্রজেক্টে যত লাভ হবে, তার ২৫% ইনভেস্টর পাবেন। লাভ কম হলে পাওনাও কম হবে।",
-    "split.loss": "প্রজেক্টে লস হলে ইনভেস্টর আর গাংচিল বহন করবে — খামারী নয়।",
+    "split.note": "উদাহরণ: নিট লাভ ১,০০,০০০ টাকা হলে ৬০:২৫:১৫ অনুপাতে যথাক্রমে ৬০,০০০, ২৫,০০০ ও ১৫,০০০ টাকা। এটি কেবল গণনার নমুনা, আয়ের প্রতিশ্রুতি নয়।",
+    "split.loss": "লোকসান, দায় ও ঝুঁকি ভবিষ্যতের লিখিত চুক্তিতে নির্ধারণ করতে হবে; এই ডেমো কোনো নিশ্চয়তা দেয় না।",
     "proj.eyebrow": "আমাদের প্রজেক্ট",
-    "proj.title": "কোন প্রজেক্টে ইনভেস্ট করবেন?",
-    "proj.sub": "প্রতিটা প্রজেক্ট আলাদা — পছন্দের প্রজেক্ট বেছে ইনভেস্ট করবেন। লাভের % আনুমানিক, নির্দিষ্ট নয়।",
+    "proj.title": "কোন প্রকল্পের ধারণাটি দেখতে চান?",
+    "proj.sub": "প্রকল্পের বিবরণ, বাজেট ও সম্ভাব্য ফলাফলের সব তথ্য প্রদর্শনীর জন্য; যাচাইকৃত প্রস্তাব নয়।",
     "proj.budget": "বাজেট",
     "proj.duration": "মেয়াদ",
     "proj.location": "জায়গা",
@@ -54,25 +54,25 @@ const I18N = {
     "proj.returnNote": "আনুমানিক — নির্দিষ্ট নয়",
     "proj.months": "মাস",
     "proj.lakh": "লাখ টাকা",
-    "proj.invest": "এই প্রজেক্টে ইনভেস্ট করতে চাই",
+    "proj.invest": "প্রকল্পের বিস্তারিত দেখুন",
     "proj.start": "শুরু: জানুয়ারি ২০২৭",
     "terms.eyebrow": "ইনভেস্টের নিয়ম",
-    "terms.title": "ইনভেস্ট করার আগে জেনে নিন",
-    "terms.1": "সর্বনিম্ন ইনভেস্ট ৫,০০০ টাকা — সর্বোচ্চ কোনো সীমা নেই।",
-    "terms.2": "প্রতিটা প্রজেক্টে আলাদা করে ইনভেস্ট করবেন — পছন্দের প্রজেক্ট বেছে নিন।",
-    "terms.3": "প্রজেক্ট শেষ হলে লাভ পাবেন — ৪ মাসের প্রজেক্ট হলে ৪ মাসে, ১২ মাসের হলে ১২ মাসে।",
-    "terms.4": "লিখিত চুক্তি, কাগজপত্র ও স্ট্যাম্প থাকবে — সবকিছু কাগজে-কলমে।",
-    "terms.5": "চাইলে সশরীরে এসে প্রজেক্ট দেখে যেতে পারবেন — নিজের চোখে দেখে তারপর ইনভেস্ট করবেন।",
-    "terms.6": "আপডেট পাবেন প্রতি মাসে WhatsApp গ্রুপে, আর ওয়েবসাইটে প্রতিদিন।",
-    "terms.pay": "লেনদেনের মাধ্যম:",
+    "terms.title": "ডেমো ব্যবহারের আগে জেনে নিন",
+    "terms.1": "এই ডেমোতে কোনো বিনিয়োগ গ্রহণ করা হয় না।",
+    "terms.2": "প্রকল্পের বাজেট ও বিবরণ নমুনা তথ্য।",
+    "terms.3": "লাভ, লোকসান বা মেয়াদের কোনো নিশ্চয়তা দেওয়া হচ্ছে না।",
+    "terms.4": "কোনো চুক্তি বা আর্থিক দায় এই ডেমো থেকে তৈরি হয় না।",
+    "terms.5": "ছবি ও প্রকল্পের বিবরণ নমুনা; বাস্তব পরিদর্শনের নিশ্চয়তা নয়।",
+    "terms.6": "লাইভ আপডেট বা WhatsApp সেবা এই সংস্করণে চালু নেই।",
+    "terms.pay": "ভবিষ্যৎ পেমেন্ট ব্যবস্থা (চালু নয়):",
     "pay.bkash": "বিকাশ",
     "pay.nagad": "নগদ",
     "pay.bank": "ব্যাংক ট্রান্সফার",
-    "terms.license": "কোম্পানি নিবন্ধন ও ট্রেড লাইসেন্স প্রক্রিয়াধীন — শীঘ্রই যুক্ত হবে।",
+    "terms.license": "এটি ডেমো প্রকল্প; কোনো নিবন্ধন, লাইসেন্স বা বিনিয়োগ-গ্রহণের দাবি করা হচ্ছে না।",
     "join.eyebrow": "যোগ দিন",
-    "join.title": "ইনভেস্টর বা খামারী — ফর্ম পূরণ করুন",
-    "join.sub": "ফর্ম পূরণ করলেই হবে — গাংচিল টিম আপনার সাথে যোগাযোগ করবে।",
-    "join.tabInvestor": "ইনভেস্টর হিসেবে",
+    "join.title": "ইন্টারঅ্যাকটিভ ডেমো ফর্ম",
+    "join.sub": "ফর্ম জমা দিয়ে শুধু স্ক্রিনে ডেমো প্রতিক্রিয়া দেখুন; কোনো তথ্য পাঠানো বা সংরক্ষণ করা হয় না।",
+    "join.tabInvestor": "বিনিয়োগকারী হিসেবে (ডেমো)",
     "join.tabFarmer": "খামারী হিসেবে",
     "form.name": "আপনার নাম",
     "form.namePh": "নাম লিখুন",
@@ -80,15 +80,15 @@ const I18N = {
     "form.phonePh": "যেমন: 01XXXXXXXXX",
     "form.project": "কোন প্রজেক্টে ইনভেস্ট করবেন",
     "form.projectPh": "প্রজেক্ট বেছে নিন",
-    "form.amount": "কত টাকা ইনভেস্ট করবেন",
-    "form.amountPh": "যেমন: ৫০০০০",
+    "form.amount": "নমুনা বিনিয়োগের পরিমাণ (শুধু ডেমো)",
+    "form.amountPh": "যেমন: ৫০০০০ (নমুনা)",
     "form.farmType": "কীসের খামার",
     "form.farmTypePh": "খামারের ধরন বেছে নিন",
     "form.land": "জমির পরিমাণ ও ঠিকানা",
     "form.landPh": "যেমন: ২ বিঘা, সাতক্ষীরা",
-    "form.submit": "জমা দিন",
+    "form.submit": "ডেমো জমা দিন",
     "form.sending": "পাঠানো হচ্ছে…",
-    "form.ok": "ধন্যবাদ! আপনার তথ্য পেয়েছি। গাংচিল টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।",
+    "form.ok": "ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।",
     "form.error": "দুঃখিত, এখন ফর্ম জমা দেওয়া যাচ্ছে না। সরাসরি যোগাযোগ করুন — ফোন: 01909-787087।",
     "form.phoneError": "সঠিক ফোন নম্বর দিন — যেমন: 01XXXXXXXXX",
     "farmTypes": ["চিংড়ির ঘের", "গরু ও ছাগলের খামার", "আম বাগান", "মুরগির ফার্ম", "কৃষি", "সবজি", "অন্যান্য"],
@@ -117,14 +117,14 @@ const I18N = {
     "proj.dDemo": "ডেমো বিবরণ — লঞ্চের আগে মালিক আসল বিবরণ বসাবেন।",
     "market.eyebrow": "বেচা-কেনা",
     "market.title": "গাংচিল বাজার",
-    "market.sub": "খামারীরা এখানে তাদের পণ্য রাখেন — চিংড়ি, মুরগি, গরু, আম। কিনতে চাইলে আবেদন করুন।",
-    "market.sell": "বিক্রি করতে চাই",
+    "market.sub": "নমুনা পণ্য ও বাজারের অভিজ্ঞতা দেখানোর জন্য এই অংশটি তৈরি। কোনো অর্ডার নেওয়া হয় না।",
+    "market.sell": "পণ্য তালিকার ডেমো দেখুন",
     "market.buy": "কিনতে চাই",
     "market.seller": "বিক্রেতা",
     "market.quantity": "পরিমাণ",
     "market.price": "দাম",
     "market.location": "জায়গা",
-    "market.demoNote": "ডেমো তালিকা — আসল পণ্যের তালিকা এখানে দেখা যাবে।",
+    "market.demoNote": "সব পণ্য ও দাম নমুনা; বাস্তব বিক্রয় নয়।",
     "market.empty": "এখনো কোনো পণ্য নেই — প্রথমে আপনিই বিক্রি করুন!",
     "buy.title": "এই পণ্যটি কিনতে চাই",
     "buy.qty": "কতটুকু নিতে চান",
@@ -180,7 +180,7 @@ const I18N = {
     "nav.profit": "Profit share",
     "nav.join": "Join",
     "hero.eyebrow": "Project Alpha — Agri-Fintech Platform",
-    "hero.title": "Farms and investment — on one platform",
+    "hero.title": "Agriculture and digital collaboration — on one platform",
     "hero.sub": "You invest, the farmer farms, and Gangchil takes care of everything. Everyone shares the farm's profit.",
     "hero.cta1": "See the projects",
     "hero.cta2": "I want to invest",
@@ -188,14 +188,14 @@ const I18N = {
     "hero.chip2": "Visit and see for yourself",
     "hero.chip3": "Monthly WhatsApp updates",
     "hero.start": "All projects start: January 2027",
-    "hero.tagline": "Invest in farms — share the harvest",
+    "hero.tagline": "A digital connection for agricultural ventures",
     "stats.title": "Everything in the open — the Gangchil dashboard",
     "stats.sub": "How many farmers, how many investors, how much invested — every number is visible here.",
     "stats.farmers": "Farmers",
     "stats.investors": "Investors",
     "stats.invested": "Total invested (BDT)",
     "stats.projects": "Projects",
-    "stats.note": "Numbers are updated regularly.",
+    "stats.note": "Sample data only; no live updates.",
     "how.eyebrow": "How it works",
     "how.title": "Three parties, one platform",
     "how.sub": "Gangchil sits in the middle and organises everything — the investor provides the money, the farmer does the work, Gangchil looks after it all.",
@@ -212,7 +212,7 @@ const I18N = {
     "split.investor": "Investor",
     "split.platform": "Gangchil",
     "split.note": "The investor's 25% means 25% of the project's actual profit — it is not a fixed return. Whatever profit the project makes, the investor gets 25% of it. Less profit means a smaller payout.",
-    "split.loss": "If a project makes a loss, the investor and Gangchil bear it — not the farmer.",
+    "split.loss": "Losses, liabilities and risk allocation require a future written agreement; this demo provides no guarantee.",
     "proj.eyebrow": "Our projects",
     "proj.title": "Which project will you invest in?",
     "proj.sub": "Every project is separate — pick the one you like and invest in it. The profit % is approximate, not fixed.",
@@ -237,11 +237,11 @@ const I18N = {
     "pay.bkash": "bKash",
     "pay.nagad": "Nagad",
     "pay.bank": "Bank transfer",
-    "terms.license": "Company registration and trade licence are in progress — coming soon.",
+    "terms.license": "This is a demo project; no registration, licence or investment acceptance is claimed.",
     "join.eyebrow": "Join",
     "join.title": "Investor or farmer — fill in the form",
-    "join.sub": "Just fill in the form — the Gangchil team will contact you.",
-    "join.tabInvestor": "As an investor",
+    "join.sub": "Submit the form to see a demo response only; no information is sent or stored.",
+    "join.tabInvestor": "As an investor (demo)",
     "join.tabFarmer": "As a farmer",
     "form.name": "Your name",
     "form.namePh": "Enter your name",
@@ -249,15 +249,15 @@ const I18N = {
     "form.phonePh": "e.g. 01XXXXXXXXX",
     "form.project": "Which project will you invest in",
     "form.projectPh": "Choose a project",
-    "form.amount": "How much will you invest",
-    "form.amountPh": "e.g. 50000",
+    "form.amount": "Sample amount (demo only)",
+    "form.amountPh": "e.g. 50000 (sample)",
     "form.farmType": "What kind of farm",
     "form.farmTypePh": "Choose a farm type",
     "form.land": "Land size and location",
     "form.landPh": "e.g. 2 bigha, Satkhira",
-    "form.submit": "Submit",
+    "form.submit": "Submit demo",
     "form.sending": "Sending…",
-    "form.ok": "Thank you! We received your details. The Gangchil team will contact you soon.",
+    "form.ok": "Demo complete: no information was sent to or stored on a server.",
     "form.error": "Sorry, the form cannot be submitted right now. Please contact us directly — phone: 01909-787087.",
     "form.phoneError": "Enter a valid phone number — e.g. 01XXXXXXXXX",
     "farmTypes": ["Shrimp gher", "Cow & goat farm", "Mango orchard", "Chicken farm", "Agriculture", "Vegetables", "Other"],
@@ -286,14 +286,14 @@ const I18N = {
     "proj.dDemo": "Demo details — the owner will replace these with real project details before launch.",
     "market.eyebrow": "Buy & sell",
     "market.title": "Gangchil Marketplace",
-    "market.sub": "Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.",
-    "market.sell": "Sell a product",
+    "market.sub": "Sample products illustrate the marketplace experience. No orders are accepted.",
+    "market.sell": "Preview listing demo",
     "market.buy": "I want to buy",
     "market.seller": "Seller",
     "market.quantity": "Quantity",
     "market.price": "Price",
     "market.location": "Location",
-    "market.demoNote": "Demo listings — real products will appear here.",
+    "market.demoNote": "All products and prices are samples, not real offers.",
     "market.empty": "No products listed yet — be the first to sell!",
     "buy.title": "Buy this product",
     "buy.qty": "How much do you want?",
@@ -678,24 +678,16 @@ async function refreshAuth() {
 
 /* ---------- কেনা / বিক্রি (লগইন লাগবে) ---------- */
 function onBuy(listing) {
-  if (!currentUser) { openAuth("login", t("auth.needLogin")); return; }
   buyListing = listing;
   const info = document.getElementById("buy-product");
   if (info) info.textContent = listing.title + " — " + listing.price;
   const nameEl = document.getElementById("buy-name");
   const phoneEl = document.getElementById("buy-phone");
-  if (nameEl && currentUser.name) nameEl.value = currentUser.name;
+  if (nameEl && currentUser && currentUser.name) nameEl.value = currentUser.name;
   if (phoneEl) phoneEl.value = "";
   openModal("buy-modal");
 }
 function onSellClick() {
-  if (!currentUser) { openAuth("login", t("auth.needLoginSell")); return; }
-  if (currentUser.role !== "farmer") {
-    const n = document.getElementById("sell-note");
-    if (n) { n.textContent = t("auth.farmerOnly"); n.classList.add("show"); }
-    document.getElementById("marketplace").scrollIntoView?.({ behavior: "smooth" });
-    return;
-  }
   const n = document.getElementById("sell-note");
   if (n) n.classList.remove("show");
   const nameEl = document.getElementById("sell-name");
@@ -736,47 +728,17 @@ document.addEventListener("DOMContentLoaded", () => {
     const btn = form.querySelector("button[type=submit]");
     const ok = form.querySelector(".form-ok");
     const err = form.querySelector(".form-err");
-    const showErr = msg => { if (err) { err.textContent = msg; err.classList.add("show"); } };
     if (err) err.classList.remove("show");
-    if (ok) ok.classList.remove("show");
-    // হানিপট: "website" ঘর ভরা থাকলে স্প্যাম — নীরবে বাতিল
-    // (ধন্যবাদের বার্তা দেখিয়ে, কিন্তু কিছু পাঠানো হয় না)।
-    const hp = form.querySelector('input[name="website"]');
-    if (hp && hp.value.trim()) {
-      if (ok) ok.classList.add("show");
-      form.reset();
-      return true;
+    if (ok) {
+      ok.textContent = lang === "bn"
+        ? "ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।"
+        : "Demo complete: no information was sent to or stored on a server.";
+      ok.classList.add("show");
     }
-    // Supabase কনফিগ না থাকলে জমা হয়েছে বলে দেখানো যাবে না।
-    if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) {
-      showErr(t("form.error"));
-      return false;
-    }
-    const origText = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = t("form.sending");
-    try {
-      const res = await fetch(SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/" + table, {
-        method: "POST",
-        headers: {
-          apikey: SUPABASE_ANON_KEY,
-          Authorization: "Bearer " + SUPABASE_ANON_KEY,
-          "Content-Type": "application/json",
-          Prefer: "return=minimal"
-        },
-        body: JSON.stringify(payload)
-      });
-      if (!res.ok) throw new Error("Supabase insert failed: " + res.status);
-      if (ok) ok.classList.add("show");
-      form.reset();
-      return true;
-    } catch (e) {
-      showErr(t("form.error"));
-      return false;
-    } finally {
-      btn.disabled = false;
-      btn.textContent = origText;
-    }
+    if (btn) btn.disabled = true;
+    form.reset();
+    if (btn) btn.disabled = false;
+    return true;
   }
   function phoneGuard(form, phoneEl) {
     if (validPhone(phoneEl.value)) return true;
@@ -840,7 +802,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const ok = loginForm.querySelector(".form-ok");
     if (err) err.classList.remove("show");
     if (ok) ok.classList.remove("show");
-    if (!supa) { if (err) { err.textContent = t("auth.unavailable"); err.classList.add("show"); } return; }
+    if (err) { err.textContent = lang === "bn" ? "ডেমো মোডে লগইন/সাইনআপ চালু নেই।" : "Login and sign-up are disabled in demo mode."; err.classList.add("show"); } return;
     const btn = loginForm.querySelector("button[type=submit]");
     const orig = btn.textContent;
     btn.disabled = true;
@@ -897,7 +859,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const buyForm = document.getElementById("form-buy");
   if (buyForm) buyForm.addEventListener("submit", e => {
     e.preventDefault();
-    if (!currentUser || !buyListing) { openAuth("login", t("auth.needLogin")); return; }
+    if (!buyListing) return;
     const phoneEl = document.getElementById("buy-phone");
     if (!phoneGuard(buyForm, phoneEl)) return;
     submitForm(buyForm, "buy_requests", {
@@ -912,7 +874,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const sellForm = document.getElementById("form-sell");
   if (sellForm) sellForm.addEventListener("submit", e => {
     e.preventDefault();
-    if (!currentUser || currentUser.role !== "farmer") { onSellClick(); return; }
+
     const phoneEl = document.getElementById("sell-phone");
     if (!phoneGuard(sellForm, phoneEl)) return;
     submitForm(sellForm, "listings", {
@@ -930,8 +892,9 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // ---------- সেশন + বাজারের তালিকা ----------
-  refreshAuth();
-  if (supa && supa.auth && supa.auth.onAuthStateChange) {
+  // Authentication is intentionally disabled in this public demo build.
+  setUser(null);
+  if (false && supa && supa.auth && supa.auth.onAuthStateChange) {
     supa.auth.onAuthStateChange((_event, session) => {
       setUser(session ? session.user : null);
     });

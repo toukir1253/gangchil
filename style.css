@@ -406,3 +406,9 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .role-pick label > span small { color: var(--muted); font-size: 0.9rem; }
 .role-pick input:checked + span { border-color: var(--green); background: var(--green-soft); }
 .role-pick input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+/* Demo status ribbon */
+.demo-ribbon{position:relative;z-index:40;padding:10px 4%;text-align:center;background:#fff7df;border-bottom:1px solid #ead49a;color:#654b12;font-size:.94rem;line-height:1.55}
+.demo-ribbon strong{font-weight:700;color:#7a4d00}
+.auth-area{display:none!important}
+@media(max-width:759px){.demo-ribbon{font-size:.84rem;padding:9px 3%}.header-in{gap:7px}.brand{font-size:1.1rem}.hero{padding:38px 0 48px}}

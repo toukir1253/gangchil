@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gangchil — Farms and investment, one platform</title>
+<title>গাংচিল — কৃষি ও খামার ব্যবস্থাপনার ডেমো প্ল্যাটফর্ম</title>
 <meta name="description" content="Gangchil — an agri-fintech platform. You invest, the farmer farms, and Gangchil takes care of everything. Shrimp gher, cow & goat, mango orchard, chicken, agriculture, vegetables — Satkhira.">
 <meta property="og:title" content="Gangchil — Farms and investment, one platform">
 <meta property="og:description" content="Gangchil — an agri-fintech platform. You invest, the farmer farms, and Gangchil takes care of everything.">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -49,13 +49,15 @@
   </div>
 </header>
 
+<div class="demo-ribbon" role="status"><strong>ডেমো সংস্করণ</strong> — এটি পরীক্ষামূলক প্রদর্শনী। এখানে কোনো বাস্তব বিনিয়োগ, অর্থ লেনদেন, অর্ডার বা আবেদন গ্রহণ করা হয় না।</div>
+
 <main id="top">
 
 <!-- ============ Hero ============ -->
 <section class="hero">
   <div class="wrap hero-in">
     <div>
-      <span class="eyebrow" data-i18n="hero.eyebrow">Project Alpha — Agri-Fintech Platform</span>
+      <span class="eyebrow" data-i18n="hero.eyebrow">Agriculture Platform — Interactive Demo</span>
       <h1 data-i18n="hero.title">Farms and investment — on one platform</h1>
       <p class="sub" data-i18n="hero.sub">You invest, the farmer farms, and Gangchil takes care of everything. Everyone shares the farm's profit.</p>
       <div class="hero-cta">
@@ -63,14 +65,14 @@
         <a class="btn btn-ghost" href="#join" data-i18n="hero.cta2">I want to invest</a>
       </div>
       <div class="hero-chips">
-        <span class="chip" data-i18n="hero.chip1">Written agreement &amp; stamp</span>
-        <span class="chip" data-i18n="hero.chip2">Visit and see for yourself</span>
-        <span class="chip" data-i18n="hero.chip3">Monthly WhatsApp updates</span>
+        <span class="chip" data-i18n="hero.chip1">ডেমো তথ্য ও নমুনা হিসাব</span>
+        <span class="chip" data-i18n="hero.chip2">প্রকল্পের নমুনা বিবরণ</span>
+        <span class="chip" data-i18n="hero.chip3">নমুনা অগ্রগতি</span>
       </div>
     </div>
     <div class="hero-logo">
       <p class="tagline" data-i18n="hero.tagline">Invest in farms — share the harvest</p>
-      <span class="start-badge" data-i18n="hero.start">All projects start: January 2027</span>
+      <span class="start-badge" data-i18n="hero.start">প্রকল্পের তথ্যগুলো নমুনা</span>
     </div>
   </div>
 </section>
@@ -80,8 +82,8 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow" data-i18n="proj.eyebrow">Our projects</span>
-      <h2 data-i18n="proj.title">Which project will you invest in?</h2>
-      <p class="lead" data-i18n="proj.sub">Every project is separate — pick the one you like and invest in it. The profit % is approximate, not fixed.</p>
+      <h2 data-i18n="proj.title">কোন প্রকল্পের ধারণাটি দেখতে চান?</h2>
+      <p class="lead" data-i18n="proj.sub">নিচের প্রকল্পগুলো প্রদর্শনীর জন্য। বাজেট ও সম্ভাব্য ফলাফলের তথ্য যাচাইকৃত প্রস্তাব নয়।</p>
     </div>
     <div class="cards" id="project-grid"><!-- filled from data.js --></div>
   </div>
@@ -93,9 +95,9 @@
     <div class="center">
       <span class="eyebrow" data-i18n="market.eyebrow">Buy &amp; sell</span>
       <h2 data-i18n="market.title">Gangchil Marketplace</h2>
-      <p class="lead" data-i18n="market.sub">Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.</p>
-      <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">Sell a product</button>
-      <p class="demo-note" id="market-demo-note" data-i18n="market.demoNote">Demo listings — real products will appear here.</p>
+      <p class="lead" data-i18n="market.sub">নমুনা পণ্য ও বাজারের অভিজ্ঞতা দেখানোর জন্য এই অংশটি তৈরি। কোনো অর্ডার নেওয়া হয় না।</p>
+      <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">পণ্য তালিকার ডেমো দেখুন</button>
+      <p class="demo-note" id="market-demo-note" data-i18n="market.demoNote">সব পণ্য ও দাম নমুনা; বাস্তব বিক্রয় নয়।</p>
       <p class="form-err" id="sell-note" role="alert"></p>
     </div>
     <div class="cards" id="listing-grid"><!-- filled from Supabase, demo fallback from data.js --></div>
@@ -135,7 +137,7 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow" data-i18n="split.eyebrow">Profit share</span>
-      <h2 data-i18n="split.title">When there is profit, it is shared like this</h2>
+      <h2 data-i18n="split.title">লাভ বণ্টনের একটি নমুনা কাঠামো</h2>
       <p class="lead" data-i18n="split.sub">A project's profit is split three ways — the biggest share goes to the farmer.</p>
     </div>
     <div class="split-wrap">
@@ -158,15 +160,15 @@
 <!-- ============ Transparency dashboard ============ -->
 <section class="stats-band">
   <div class="wrap center">
-    <h2 data-i18n="stats.title">Everything in the open — the Gangchil dashboard</h2>
-    <p class="lead" data-i18n="stats.sub">How many farmers, how many investors, how much invested — every number is visible here.</p>
+    <h2 data-i18n="stats.title">স্বচ্ছতা ড্যাশবোর্ড — নমুনা তথ্য</h2>
+    <p class="lead" data-i18n="stats.sub">এখানে প্রদর্শিত সংখ্যা ডেমো; কোনো বাস্তব গ্রাহক বা বিনিয়োগের পরিসংখ্যান নয়।</p>
     <div class="stats-grid">
       <div class="stat"><b id="stat-farmers">0</b><span data-i18n="stats.farmers">Farmers</span></div>
       <div class="stat"><b id="stat-investors">0</b><span data-i18n="stats.investors">Investors</span></div>
       <div class="stat"><b id="stat-invested">0</b><span data-i18n="stats.invested">Total invested (BDT)</span></div>
       <div class="stat"><b id="stat-projects">6</b><span data-i18n="stats.projects">Projects</span></div>
     </div>
-    <p class="stats-note" data-i18n="stats.note">Numbers are updated regularly.</p>
+    <p class="stats-note" data-i18n="stats.note">নমুনা ডেটা; লাইভ আপডেট নয়।</p>
   </div>
 </section>
 
@@ -175,7 +177,7 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow" data-i18n="terms.eyebrow">Investment terms</span>
-      <h2 data-i18n="terms.title">Know this before you invest</h2>
+      <h2 data-i18n="terms.title">ডেমো ব্যবহারের আগে জেনে নিন</h2>
     </div>
     <div class="terms-list">
       <div class="term"><span class="tick">✓</span><p data-i18n="terms.1">Minimum investment is ৳5,000 — there is no maximum.</p></div>
@@ -191,7 +193,7 @@
       <span class="chip" data-i18n="pay.nagad">Nagad</span>
       <span class="chip" data-i18n="pay.bank">Bank transfer</span>
     </div>
-    <p class="license-note" data-i18n="terms.license">Company registration and trade licence are in progress — coming soon.</p>
+    <p class="license-note" data-i18n="terms.license">এটি ডেমো প্রকল্প। কোনো নিবন্ধন, লাইসেন্স বা বিনিয়োগ-গ্রহণের দাবি করা হচ্ছে না।</p>
   </div>
 </section>
 
@@ -200,8 +202,8 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow" data-i18n="join.eyebrow">Join</span>
-      <h2 data-i18n="join.title">Investor or farmer — fill in the form</h2>
-      <p class="lead" data-i18n="join.sub">Just fill in the form — the Gangchil team will contact you.</p>
+      <h2 data-i18n="join.title">ইন্টারঅ্যাকটিভ ডেমো ফর্ম</h2>
+      <p class="lead" data-i18n="join.sub">ফর্ম জমা দিয়ে শুধু স্ক্রিনে ডেমো প্রতিক্রিয়া দেখুন। কোনো তথ্য পাঠানো বা সংরক্ষণ করা হয় না।</p>
     </div>
     <div class="join-card">
       <div class="tabs">
@@ -225,10 +227,10 @@
         </div>
         <div class="field">
           <label for="inv-amount" data-i18n="form.amount">How much will you invest</label>
-          <input id="inv-amount" type="number" min="5000" required data-i18n-ph="form.amountPh" placeholder="e.g. 50000">
+          <input id="inv-amount" type="number" min="0" required data-i18n-ph="form.amountPh" placeholder="e.g. 50000">
         </div>
         <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
-        <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
+        <div class="form-ok" data-i18n="form.ok">ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।</div>
         <div class="form-err" role="alert"></div>
       </form>
 
@@ -251,7 +253,7 @@
           <input id="farmer-land" type="text" required data-i18n-ph="form.landPh" placeholder="e.g. 2 bigha, Satkhira">
         </div>
         <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
-        <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
+        <div class="form-ok" data-i18n="form.ok">ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।</div>
         <div class="form-err" role="alert"></div>
       </form>
     </div>
@@ -329,7 +331,7 @@
         <input id="login-password" type="password" required minlength="6" data-i18n-ph="auth.passwordPh" placeholder="Enter your password">
       </div>
       <button class="btn btn-green" type="submit" style="width:100%" data-i18n="auth.login">Login</button>
-      <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
+      <div class="form-ok" data-i18n="form.ok">ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয়নি।</div>
       <div class="form-err" role="alert"></div>
     </form>
     <form id="form-signup" class="modal-form hidden">
@@ -437,8 +439,7 @@
   </div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="data.js?v=3"></script>
-<script src="script.js?v=4"></script>
+<script src="data.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
