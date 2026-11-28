@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>গাংচিল — খামার আর ইনভেস্ট, এক প্ল্যাটফর্মে</title>
-<meta name="description" content="গাংচিল — কৃষি ফিনটেক প্ল্যাটফর্ম। আপনি ইনভেস্ট করবেন, খামারী খামার করবেন, আর সবকিছু দেখভাল করবে গাংচিল। চিংড়ির ঘের, গরু-ছাগল, আম বাগান, মুরগি, কৃষি, সবজি — সাতক্ষীরা।">
-<meta property="og:title" content="গাংচিল — খামার আর ইনভেস্ট, এক প্ল্যাটফর্মে">
-<meta property="og:description" content="গাংচিল — কৃষি ফিনটেক প্ল্যাটফর্ম। আপনি ইনভেস্ট করবেন, খামারী খামার করবেন, আর সবকিছু দেখভাল করবে গাংচিল।">
+<title>Gangchil — Farms and investment, one platform</title>
+<meta name="description" content="Gangchil — an agri-fintech platform. You invest, the farmer farms, and Gangchil takes care of everything. Shrimp gher, cow & goat, mango orchard, chicken, agriculture, vegetables — Satkhira.">
+<meta property="og:title" content="Gangchil — Farms and investment, one platform">
+<meta property="og:description" content="Gangchil — an agri-fintech platform. You invest, the farmer farms, and Gangchil takes care of everything.">
 <meta property="og:image" content="https://toukir1253.github.io/gangchil/assets/logo-full.jpg">
 <meta property="og:url" content="https://toukir1253.github.io/gangchil/">
 <meta property="og:type" content="website">
@@ -15,236 +15,261 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
-<!-- ============ হেডার ============ -->
+<!-- ============ Header ============ -->
 <header>
   <div class="header-in">
     <a class="brand" href="#top">
       <img src="assets/logo-icon.jpg" alt="Gangchil">
-      <span>গাংচিল</span>
+      <span data-i18n="brand.name">Gangchil</span>
     </a>
     <nav>
-      <a href="#projects" data-i18n="nav.projects">প্রজেক্ট</a>
-      <a href="#how" data-i18n="nav.how">কীভাবে কাজ করে</a>
-      <a href="#profit" data-i18n="nav.profit">লাভের ভাগ</a>
-      <a href="#join" data-i18n="nav.join">যোগ দিন</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#marketplace" data-i18n="nav.market">Marketplace</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#profit" data-i18n="nav.profit">Profit share</a>
+      <a href="#join" data-i18n="nav.join">Join</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Language">
-      <button type="button" data-lang="bn" class="active">বাংলা</button>
-      <button type="button" data-lang="en">English</button>
+      <button type="button" id="lang-btn">বাংলা</button>
+    </div>
+    <div class="auth-area">
+      <span id="auth-logged-out">
+        <button type="button" class="btn btn-ghost auth-btn" id="login-btn" data-i18n="auth.login">Login</button>
+        <button type="button" class="btn btn-green auth-btn" id="signup-btn" data-i18n="auth.signup">Sign up</button>
+      </span>
+      <span id="auth-logged-in" style="display:none">
+        <span class="user-chip" id="user-chip"></span>
+        <button type="button" class="btn btn-ghost auth-btn" id="logout-btn" data-i18n="auth.logout">Logout</button>
+      </span>
     </div>
   </div>
 </header>
 
 <main id="top">
 
-<!-- ============ হিরো ============ -->
+<!-- ============ Hero ============ -->
 <section class="hero">
   <div class="wrap hero-in">
     <div>
-      <span class="eyebrow" data-i18n="hero.eyebrow">প্রজেক্ট আলফা — কৃষি ফিনটেক প্ল্যাটফর্ম</span>
-      <h1 data-i18n="hero.title">খামার আর ইনভেস্ট — এক প্ল্যাটফর্মে</h1>
-      <p class="sub" data-i18n="hero.sub">আপনি ইনভেস্ট করবেন, খামারী খামার করবেন, আর সবকিছু দেখভাল করবে গাংচিল। খামারের লাভে সবার ভাগ।</p>
+      <span class="eyebrow" data-i18n="hero.eyebrow">Project Alpha — Agri-Fintech Platform</span>
+      <h1 data-i18n="hero.title">Farms and investment — on one platform</h1>
+      <p class="sub" data-i18n="hero.sub">You invest, the farmer farms, and Gangchil takes care of everything. Everyone shares the farm's profit.</p>
       <div class="hero-cta">
-        <a class="btn btn-green" href="#projects" data-i18n="hero.cta1">প্রজেক্ট দেখুন</a>
-        <a class="btn btn-ghost" href="#join" data-i18n="hero.cta2">ইনভেস্ট করতে চাই</a>
+        <a class="btn btn-green" href="#projects" data-i18n="hero.cta1">See the projects</a>
+        <a class="btn btn-ghost" href="#join" data-i18n="hero.cta2">I want to invest</a>
       </div>
       <div class="hero-chips">
-        <span class="chip" data-i18n="hero.chip1">লিখিত চুক্তি ও স্ট্যাম্প</span>
-        <span class="chip" data-i18n="hero.chip2">সরাসরি এসে দেখতে পারবেন</span>
-        <span class="chip" data-i18n="hero.chip3">মাসিক WhatsApp আপডেট</span>
+        <span class="chip" data-i18n="hero.chip1">Written agreement &amp; stamp</span>
+        <span class="chip" data-i18n="hero.chip2">Visit and see for yourself</span>
+        <span class="chip" data-i18n="hero.chip3">Monthly WhatsApp updates</span>
       </div>
     </div>
     <div class="hero-logo">
-      <p class="tagline" data-i18n="hero.tagline">connecting farms / corporate trade</p>
-      <span class="start-badge" data-i18n="hero.start">সব প্রজেক্ট শুরু: জানুয়ারি ২০২৭</span>
+      <p class="tagline" data-i18n="hero.tagline">Invest in farms — share the harvest</p>
+      <span class="start-badge" data-i18n="hero.start">All projects start: January 2027</span>
     </div>
   </div>
 </section>
 
-<!-- ============ প্রজেক্ট ============ -->
+<!-- ============ Projects ============ -->
 <section id="projects" class="projects">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow" data-i18n="proj.eyebrow">আমাদের প্রজেক্ট</span>
-      <h2 data-i18n="proj.title">কোন প্রজেক্টে ইনভেস্ট করবেন?</h2>
-      <p class="lead" data-i18n="proj.sub">প্রতিটা প্রজেক্ট আলাদা — পছন্দের প্রজেক্ট বেছে ইনভেস্ট করবেন। লাভের % আনুমানিক, নির্দিষ্ট নয়।</p>
+      <span class="eyebrow" data-i18n="proj.eyebrow">Our projects</span>
+      <h2 data-i18n="proj.title">Which project will you invest in?</h2>
+      <p class="lead" data-i18n="proj.sub">Every project is separate — pick the one you like and invest in it. The profit % is approximate, not fixed.</p>
     </div>
-    <div class="cards" id="project-grid"><!-- data.js থেকে ভরা হয় --></div>
+    <div class="cards" id="project-grid"><!-- filled from data.js --></div>
   </div>
 </section>
 
-<!-- ============ কীভাবে কাজ করে ============ -->
+<!-- ============ Marketplace ============ -->
+<section id="marketplace" class="market">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="market.eyebrow">Buy &amp; sell</span>
+      <h2 data-i18n="market.title">Gangchil Marketplace</h2>
+      <p class="lead" data-i18n="market.sub">Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.</p>
+      <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">Sell a product</button>
+      <p class="demo-note" id="market-demo-note" data-i18n="market.demoNote">Demo listings — real products will appear here.</p>
+      <p class="form-err" id="sell-note" role="alert"></p>
+    </div>
+    <div class="cards" id="listing-grid"><!-- filled from Supabase, demo fallback from data.js --></div>
+  </div>
+</section>
+
+<!-- ============ How it works ============ -->
 <section id="how">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow" data-i18n="how.eyebrow">কীভাবে কাজ করে</span>
-      <h2 data-i18n="how.title">তিন পক্ষ, একটাই প্ল্যাটফর্ম</h2>
-      <p class="lead" data-i18n="how.sub">গাংচিল মাঝখানে থেকে সবকিছু সাজায় — ইনভেস্টর টাকা দেন, খামারী কাজ করেন, গাংচিল সব দেখভাল করে।</p>
+      <span class="eyebrow" data-i18n="how.eyebrow">How it works</span>
+      <h2 data-i18n="how.title">Three parties, one platform</h2>
+      <p class="lead" data-i18n="how.sub">Gangchil sits in the middle and organises everything — the investor provides the money, the farmer does the work, Gangchil looks after it all.</p>
     </div>
     <div class="steps">
       <div class="step">
-        <div class="num" data-num="1">১</div>
-        <h3 data-i18n="how.1t">ইনভেস্টর ইনভেস্ট করবেন</h3>
-        <p data-i18n="how.1d">পছন্দের প্রজেক্ট বেছে ইনভেস্ট করবেন। লিখিত চুক্তি ও স্ট্যাম্প থাকবে।</p>
+        <div class="num" data-num="1">1</div>
+        <h3 data-i18n="how.1t">The investor invests</h3>
+        <p data-i18n="how.1d">Choose a project and invest. There is a written agreement with stamp.</p>
       </div>
       <div class="step">
-        <div class="num" data-num="2">২</div>
-        <h3 data-i18n="how.2t">খামারী খামার করবেন</h3>
-        <p data-i18n="how.2d">খামারী জমিতে কাজ করবেন — চিংড়ি, গরু, আম, মুরগি, ধান, সবজি। খামারের কাজ খামারীর হাতে।</p>
+        <div class="num" data-num="2">2</div>
+        <h3 data-i18n="how.2t">The farmer farms</h3>
+        <p data-i18n="how.2d">The farmer works the land — shrimp, cattle, mango, chicken, paddy, vegetables. The farming stays in the farmer's hands.</p>
       </div>
       <div class="step">
-        <div class="num" data-num="3">৩</div>
-        <h3 data-i18n="how.3t">গাংচিল সব দেখবে</h3>
-        <p data-i18n="how.3d">প্ল্যাটফর্ম টাকা খামারীর কাছে পৌঁছে দেবে, হিসাব রাখবে, আপডেট দেবে, আর লাভ ভাগ করে দেবে।</p>
+        <div class="num" data-num="3">3</div>
+        <h3 data-i18n="how.3t">Gangchil handles everything</h3>
+        <p data-i18n="how.3d">The platform delivers the money to the farmer, keeps the accounts, sends updates, and shares out the profit.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ লাভের ভাগ ============ -->
+<!-- ============ Profit share ============ -->
 <section id="profit" style="background: rgba(244,250,245,0.45);">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow" data-i18n="split.eyebrow">লাভের ভাগ</span>
-      <h2 data-i18n="split.title">লাভ হলে ভাগ হবে এভাবে</h2>
-      <p class="lead" data-i18n="split.sub">প্রজেক্টের লাভ তিন ভাগে ভাগ হয় — সবচেয়ে বড় ভাগ খামারীর।</p>
+      <span class="eyebrow" data-i18n="split.eyebrow">Profit share</span>
+      <h2 data-i18n="split.title">When there is profit, it is shared like this</h2>
+      <p class="lead" data-i18n="split.sub">A project's profit is split three ways — the biggest share goes to the farmer.</p>
     </div>
     <div class="split-wrap">
       <div class="split-bar" role="img" aria-label="Farmer 60%, Investor 25%, Gangchil 15%">
-        <div class="split-farmer" data-pct="60">৬০%</div>
-        <div class="split-investor" data-pct="25">২৫%</div>
-        <div class="split-platform" data-pct="15">১৫%</div>
+        <div class="split-farmer" data-pct="60">60%</div>
+        <div class="split-investor" data-pct="25">25%</div>
+        <div class="split-platform" data-pct="15">15%</div>
       </div>
       <div class="split-legend">
-        <div><span class="dot dot-green"></span> <b data-i18n="split.farmer">খামারী</b> — <span data-pct="60">৬০%</span></div>
-        <div><span class="dot dot-blue"></span> <b data-i18n="split.investor">ইনভেস্টর</b> — <span data-pct="25">২৫%</span></div>
-        <div><span class="dot dot-gold"></span> <b data-i18n="split.platform">গাংচিল</b> — <span data-pct="15">১৫%</span></div>
+        <div><span class="dot dot-green"></span> <b data-i18n="split.farmer">Farmer</b> — <span data-pct="60">60%</span></div>
+        <div><span class="dot dot-blue"></span> <b data-i18n="split.investor">Investor</b> — <span data-pct="25">25%</span></div>
+        <div><span class="dot dot-gold"></span> <b data-i18n="split.platform">Gangchil</b> — <span data-pct="15">15%</span></div>
       </div>
-      <div class="note-box" data-i18n="split.note">ইনভেস্টরের ২৫% মানে প্রজেক্টের আসল লাভের ২৫% — এটা নির্দিষ্ট কোনো রিটার্ন নয়। প্রজেক্টে যত লাভ হবে, তার ২৫% ইনভেস্টর পাবেন। লাভ কম হলে পাওনাও কম হবে।</div>
-      <div class="note-box green" data-i18n="split.loss">প্রজেক্টে লস হলে ইনভেস্টর আর গাংচিল বহন করবে — খামারী নয়।</div>
+      <div class="note-box" data-i18n="split.note">The investor's 25% means 25% of the project's actual profit — it is not a fixed return. Whatever profit the project makes, the investor gets 25% of it. Less profit means a smaller payout.</div>
+      <div class="note-box green" data-i18n="split.loss">If a project makes a loss, the investor and Gangchil bear it — not the farmer.</div>
     </div>
   </div>
 </section>
 
-<!-- ============ স্বচ্ছতা ড্যাশবোর্ড ============ -->
+<!-- ============ Transparency dashboard ============ -->
 <section class="stats-band">
   <div class="wrap center">
-    <h2 data-i18n="stats.title">সবকিছু খোলাখুলি — গাংচিল ড্যাশবোর্ড</h2>
-    <p class="lead" data-i18n="stats.sub">কতজন খামারী, কতজন ইনভেস্টর, মোট কত ইনভেস্ট — সব সংখ্যা এখানেই দেখা যায়।</p>
+    <h2 data-i18n="stats.title">Everything in the open — the Gangchil dashboard</h2>
+    <p class="lead" data-i18n="stats.sub">How many farmers, how many investors, how much invested — every number is visible here.</p>
     <div class="stats-grid">
-      <div class="stat"><b id="stat-farmers">০</b><span data-i18n="stats.farmers">খামারী</span></div>
-      <div class="stat"><b id="stat-investors">০</b><span data-i18n="stats.investors">ইনভেস্টর</span></div>
-      <div class="stat"><b id="stat-invested">০</b><span data-i18n="stats.invested">মোট ইনভেস্ট (টাকা)</span></div>
-      <div class="stat"><b id="stat-projects">৬</b><span data-i18n="stats.projects">প্রজেক্ট</span></div>
+      <div class="stat"><b id="stat-farmers">0</b><span data-i18n="stats.farmers">Farmers</span></div>
+      <div class="stat"><b id="stat-investors">0</b><span data-i18n="stats.investors">Investors</span></div>
+      <div class="stat"><b id="stat-invested">0</b><span data-i18n="stats.invested">Total invested (BDT)</span></div>
+      <div class="stat"><b id="stat-projects">6</b><span data-i18n="stats.projects">Projects</span></div>
     </div>
-    <p class="stats-note" data-i18n="stats.note">সংখ্যাগুলো নিয়মিত আপডেট করা হয়।</p>
+    <p class="stats-note" data-i18n="stats.note">Numbers are updated regularly.</p>
   </div>
 </section>
 
-<!-- ============ নিয়ম ============ -->
+<!-- ============ Terms ============ -->
 <section id="terms">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow" data-i18n="terms.eyebrow">ইনভেস্টের নিয়ম</span>
-      <h2 data-i18n="terms.title">ইনভেস্ট করার আগে জেনে নিন</h2>
+      <span class="eyebrow" data-i18n="terms.eyebrow">Investment terms</span>
+      <h2 data-i18n="terms.title">Know this before you invest</h2>
     </div>
     <div class="terms-list">
-      <div class="term"><span class="tick">✓</span><p data-i18n="terms.1">সর্বনিম্ন ইনভেস্ট ৫,০০০ টাকা — সর্বোচ্চ কোনো সীমা নেই।</p></div>
-      <div class="term"><span class="tick">✓</span><p data-i18n="terms.2">প্রতিটা প্রজেক্টে আলাদা করে ইনভেস্ট করবেন — পছন্দের প্রজেক্ট বেছে নিন।</p></div>
-      <div class="term"><span class="tick">✓</span><p data-i18n="terms.3">প্রজেক্ট শেষ হলে লাভ পাবেন — ৪ মাসের প্রজেক্ট হলে ৪ মাসে, ১২ মাসের হলে ১২ মাসে।</p></div>
-      <div class="term"><span class="tick">✓</span><p data-i18n="terms.4">লিখিত চুক্তি, কাগজপত্র ও স্ট্যাম্প থাকবে — সবকিছু কাগজে-কলমে।</p></div>
-      <div class="term"><span class="tick">✓</span><p data-i18n="terms.5">চাইলে সশরীরে এসে প্রজেক্ট দেখে যেতে পারবেন — নিজের চোখে দেখে তারপর ইনভেস্ট করবেন।</p></div>
-      <div class="term"><span class="tick">✓</span><p data-i18n="terms.6">আপডেট পাবেন প্রতি মাসে WhatsApp গ্রুপে, আর ওয়েবসাইটে প্রতিদিন।</p></div>
+      <div class="term"><span class="tick">✓</span><p data-i18n="terms.1">Minimum investment is ৳5,000 — there is no maximum.</p></div>
+      <div class="term"><span class="tick">✓</span><p data-i18n="terms.2">Invest in each project separately — choose the project you like.</p></div>
+      <div class="term"><span class="tick">✓</span><p data-i18n="terms.3">Profit is paid when the project completes — a 4-month project pays in 4 months, a 12-month one in 12.</p></div>
+      <div class="term"><span class="tick">✓</span><p data-i18n="terms.4">Written agreement, paperwork and stamp — everything on paper.</p></div>
+      <div class="term"><span class="tick">✓</span><p data-i18n="terms.5">You can visit in person and see the project yourself — see it with your own eyes, then invest.</p></div>
+      <div class="term"><span class="tick">✓</span><p data-i18n="terms.6">Updates every month in a WhatsApp group, and daily on this website.</p></div>
     </div>
     <div class="pay-chips">
-      <span class="chip" data-i18n="terms.pay">লেনদেনের মাধ্যম:</span>
-      <span class="chip" data-i18n="pay.bkash">বিকাশ</span>
-      <span class="chip" data-i18n="pay.nagad">নগদ</span>
-      <span class="chip" data-i18n="pay.bank">ব্যাংক ট্রান্সফার</span>
+      <span class="chip" data-i18n="terms.pay">Payment methods:</span>
+      <span class="chip" data-i18n="pay.bkash">bKash</span>
+      <span class="chip" data-i18n="pay.nagad">Nagad</span>
+      <span class="chip" data-i18n="pay.bank">Bank transfer</span>
     </div>
-    <p class="license-note" data-i18n="terms.license">কোম্পানি নিবন্ধন ও ট্রেড লাইসেন্স প্রক্রিয়াধীন — শীঘ্রই যুক্ত হবে।</p>
+    <p class="license-note" data-i18n="terms.license">Company registration and trade licence are in progress — coming soon.</p>
   </div>
 </section>
 
-<!-- ============ যোগ দিন (ফর্ম) ============ -->
+<!-- ============ Join (forms) ============ -->
 <section id="join" style="background: rgba(244,250,245,0.45);">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow" data-i18n="join.eyebrow">যোগ দিন</span>
-      <h2 data-i18n="join.title">ইনভেস্টর বা খামারী — ফর্ম পূরণ করুন</h2>
-      <p class="lead" data-i18n="join.sub">ফর্ম পূরণ করলেই হবে — গাংচিল টিম আপনার সাথে যোগাযোগ করবে।</p>
+      <span class="eyebrow" data-i18n="join.eyebrow">Join</span>
+      <h2 data-i18n="join.title">Investor or farmer — fill in the form</h2>
+      <p class="lead" data-i18n="join.sub">Just fill in the form — the Gangchil team will contact you.</p>
     </div>
     <div class="join-card">
       <div class="tabs">
-        <button type="button" data-tab="investor" class="active" data-i18n="join.tabInvestor">ইনভেস্টর হিসেবে</button>
-        <button type="button" data-tab="farmer" data-i18n="join.tabFarmer">খামারী হিসেবে</button>
+        <button type="button" data-tab="investor" class="active" data-i18n="join.tabInvestor">As an investor</button>
+        <button type="button" data-tab="farmer" data-i18n="join.tabFarmer">As a farmer</button>
       </div>
 
       <form class="join-form" id="form-investor">
         <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field">
-          <label for="inv-name" data-i18n="form.name">আপনার নাম</label>
-          <input id="inv-name" type="text" required data-i18n-ph="form.namePh" placeholder="নাম লিখুন">
+          <label for="inv-name" data-i18n="form.name">Your name</label>
+          <input id="inv-name" type="text" required data-i18n-ph="form.namePh" placeholder="Enter your name">
         </div>
         <div class="field">
-          <label for="inv-phone" data-i18n="form.phone">ফোন নম্বর</label>
-          <input id="inv-phone" type="tel" required data-i18n-ph="form.phonePh" placeholder="যেমন: 01XXXXXXXXX">
+          <label for="inv-phone" data-i18n="form.phone">Phone number</label>
+          <input id="inv-phone" type="tel" required data-i18n-ph="form.phonePh" placeholder="e.g. 01XXXXXXXXX">
         </div>
         <div class="field">
-          <label for="inv-project" data-i18n="form.project">কোন প্রজেক্টে ইনভেস্ট করবেন</label>
+          <label for="inv-project" data-i18n="form.project">Which project will you invest in</label>
           <select id="inv-project" required></select>
         </div>
         <div class="field">
-          <label for="inv-amount" data-i18n="form.amount">কত টাকা ইনভেস্ট করবেন</label>
-          <input id="inv-amount" type="number" min="5000" required data-i18n-ph="form.amountPh" placeholder="যেমন: ৫০০০০">
+          <label for="inv-amount" data-i18n="form.amount">How much will you invest</label>
+          <input id="inv-amount" type="number" min="5000" required data-i18n-ph="form.amountPh" placeholder="e.g. 50000">
         </div>
-        <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">জমা দিন</button>
-        <div class="form-ok" data-i18n="form.ok">ধন্যবাদ! আপনার তথ্য পেয়েছি। গাংচিল টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।</div>
+        <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+        <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
         <div class="form-err" role="alert"></div>
       </form>
 
       <form class="join-form hidden" id="form-farmer">
         <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field">
-          <label for="farmer-name" data-i18n="form.name">আপনার নাম</label>
-          <input id="farmer-name" type="text" required data-i18n-ph="form.namePh" placeholder="নাম লিখুন">
+          <label for="farmer-name" data-i18n="form.name">Your name</label>
+          <input id="farmer-name" type="text" required data-i18n-ph="form.namePh" placeholder="Enter your name">
         </div>
         <div class="field">
-          <label for="farmer-phone" data-i18n="form.phone">ফোন নম্বর</label>
-          <input id="farmer-phone" type="tel" required data-i18n-ph="form.phonePh" placeholder="যেমন: 01XXXXXXXXX">
+          <label for="farmer-phone" data-i18n="form.phone">Phone number</label>
+          <input id="farmer-phone" type="tel" required data-i18n-ph="form.phonePh" placeholder="e.g. 01XXXXXXXXX">
         </div>
         <div class="field">
-          <label for="farmer-type" data-i18n="form.farmType">কীসের খামার</label>
+          <label for="farmer-type" data-i18n="form.farmType">What kind of farm</label>
           <select id="farmer-type" required></select>
         </div>
         <div class="field">
-          <label for="farmer-land" data-i18n="form.land">জমির পরিমাণ ও ঠিকানা</label>
-          <input id="farmer-land" type="text" required data-i18n-ph="form.landPh" placeholder="যেমন: ২ বিঘা, সাতক্ষীরা">
+          <label for="farmer-land" data-i18n="form.land">Land size and location</label>
+          <input id="farmer-land" type="text" required data-i18n-ph="form.landPh" placeholder="e.g. 2 bigha, Satkhira">
         </div>
-        <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">জমা দিন</button>
-        <div class="form-ok" data-i18n="form.ok">ধন্যবাদ! আপনার তথ্য পেয়েছি। গাংচিল টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।</div>
+        <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+        <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
         <div class="form-err" role="alert"></div>
       </form>
     </div>
   </div>
 </section>
 
-<!-- ============ সিইও ============ -->
+<!-- ============ CEO ============ -->
 <section class="ceo">
   <div class="wrap">
     <div class="ceo-in">
       <img src="assets/ceo-suit.jpg" alt="Toukir Ahmed — Founder & CEO, Gangchil">
       <div>
-        <span class="eyebrow" data-i18n="ceo.eyebrow">আমাদের সম্পর্কে</span>
-        <h2 data-i18n="ceo.title">গাংচিলের পেছনের মানুষ</h2>
-        <h3 style="margin-top:10px;" data-i18n="ceo.name">তৌকির আহমেদ</h3>
-        <p style="color: var(--muted);" data-i18n="ceo.role">প্রতিষ্ঠাতা ও সিইও, গাংচিল</p>
-        <blockquote data-i18n="ceo.quote">“খামারীর পরিশ্রম আর ইনভেস্টরের আস্থা — এই দুইয়ের মাঝখানে দাঁড়িয়ে গাংচিল কাজ করে।”</blockquote>
-        <p data-i18n="ceo.text">গাংচিলের লক্ষ্য একটাই — গ্রামের খামারীর কাছে শহরের ইনভেস্টরের টাকা পৌঁছে দেওয়া, আর দুই পক্ষই যেন লাভের ভাগ পায় তা দেখভাল করা।</p>
+        <span class="eyebrow" data-i18n="ceo.eyebrow">About us</span>
+        <h2 data-i18n="ceo.title">The person behind Gangchil</h2>
+        <h3 style="margin-top:10px;" data-i18n="ceo.name">Toukir Ahmed</h3>
+        <p style="color: var(--muted);" data-i18n="ceo.role">Founder &amp; CEO, Gangchil</p>
+        <blockquote data-i18n="ceo.quote">“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”</blockquote>
+        <p data-i18n="ceo.text">Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.</p>
         <div class="contact">
           <a href="tel:+8801909787087">📞 01909-787087</a>
           <a href="mailto:abut00432@gmail.com">✉️ abut00432@gmail.com</a>
@@ -256,28 +281,164 @@
 
 </main>
 
-<!-- ============ ফুটার ============ -->
+<!-- ============ Footer ============ -->
 <footer>
   <div class="wrap">
     <div class="footer-in">
       <div>
         <img src="assets/logo-full.png" alt="Gangchil">
-        <p style="margin-top:12px; font-style: italic;" data-i18n="hero.tagline">connecting farms / corporate trade</p>
-        <p style="margin-top:8px;" data-i18n="footer.about">গাংচিল একটি কৃষি ফিনটেক প্ল্যাটফর্ম — ইনভেস্টর আর খামারীকে এক জায়গায় আনে।</p>
+        <p style="margin-top:12px; font-style: italic;" data-i18n="hero.tagline">Invest in farms — share the harvest</p>
+        <p style="margin-top:8px;" data-i18n="footer.about">Gangchil is an agri-fintech platform — it brings investors and farmers together in one place.</p>
       </div>
       <div>
-        <h3 style="color:#fff; margin-bottom:10px;" data-i18n="footer.contact">যোগাযোগ</h3>
+        <h3 style="color:#fff; margin-bottom:10px;" data-i18n="footer.contact">Contact</h3>
         <p>📞 <a href="tel:+8801909787087">01909-787087</a></p>
         <p>✉️ <a href="mailto:abut00432@gmail.com">abut00432@gmail.com</a></p>
-        <p style="margin-top:10px;" data-i18n="footer.address">📍 সাতক্ষীরা, বাংলাদেশ</p>
+        <p style="margin-top:10px;" data-i18n="footer.address">📍 Satkhira, Bangladesh</p>
       </div>
     </div>
-    <p class="copy" data-i18n="footer.rights">© ২০২৬ গাংচিল — সর্বস্বত্ব সংরক্ষিত</p>
-    <p class="footer-links"><a href="privacy.html" data-i18n="footer.privacy">গোপনীয়তা নীতি</a> · <a href="terms.html" data-i18n="footer.terms">শর্তাবলী</a></p>
+    <p class="copy" data-i18n="footer.rights">© 2026 Gangchil — All rights reserved</p>
+    <p class="footer-links"><a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a> · <a href="terms.html" data-i18n="footer.terms">Terms</a></p>
   </div>
 </footer>
 
-<script src="data.js?v=2"></script>
-<script src="script.js?v=3"></script>
+<!-- ============ Project details modal ============ -->
+<div class="modal-backdrop" id="project-modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button type="button" class="modal-close" data-close="project-modal" aria-label="Close">×</button>
+    <div id="project-modal-body"></div>
+  </div>
+</div>
+
+<!-- ============ Login / Sign up modal ============ -->
+<div class="modal-backdrop" id="auth-modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button type="button" class="modal-close" data-close="auth-modal" aria-label="Close">×</button>
+    <div class="tabs">
+      <button type="button" data-authtab="login" class="active" data-i18n="auth.tabLogin">Login</button>
+      <button type="button" data-authtab="signup" data-i18n="auth.tabSignup">Sign up</button>
+    </div>
+    <p class="form-err" id="auth-note" role="alert"></p>
+    <form id="form-login" class="modal-form">
+      <div class="field">
+        <label for="login-email" data-i18n="auth.email">Email</label>
+        <input id="login-email" type="email" required data-i18n-ph="auth.emailPh" placeholder="Enter your email">
+      </div>
+      <div class="field">
+        <label for="login-password" data-i18n="auth.password">Password</label>
+        <input id="login-password" type="password" required minlength="6" data-i18n-ph="auth.passwordPh" placeholder="Enter your password">
+      </div>
+      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="auth.login">Login</button>
+      <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
+      <div class="form-err" role="alert"></div>
+    </form>
+    <form id="form-signup" class="modal-form hidden">
+      <div class="field">
+        <label for="signup-name" data-i18n="auth.name">Your name</label>
+        <input id="signup-name" type="text" required data-i18n-ph="auth.namePh" placeholder="Enter your name">
+      </div>
+      <div class="field">
+        <label for="signup-email" data-i18n="auth.email">Email</label>
+        <input id="signup-email" type="email" required data-i18n-ph="auth.emailPh" placeholder="Enter your email">
+      </div>
+      <div class="field">
+        <label for="signup-password" data-i18n="auth.password">Password</label>
+        <input id="signup-password" type="password" required minlength="6" data-i18n-ph="auth.passwordPh" placeholder="Enter your password">
+      </div>
+      <div class="field">
+        <label data-i18n="auth.role">I am a…</label>
+        <div class="role-pick">
+          <label><input type="radio" name="role" value="member" checked><span><b data-i18n="auth.roleMember">Member</b><small data-i18n="auth.roleMemberD">I want to buy products</small></span></label>
+          <label><input type="radio" name="role" value="investor"><span><b data-i18n="auth.roleInvestor">Investor</b><small data-i18n="auth.roleInvestorD">I want to invest in projects</small></span></label>
+          <label><input type="radio" name="role" value="farmer"><span><b data-i18n="auth.roleFarmer">Farmer</b><small data-i18n="auth.roleFarmerD">I want to sell products and farm</small></span></label>
+        </div>
+      </div>
+      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="auth.signup">Sign up</button>
+      <div class="form-ok" role="alert"></div>
+      <div class="form-err" role="alert"></div>
+    </form>
+  </div>
+</div>
+
+<!-- ============ Buy modal ============ -->
+<div class="modal-backdrop" id="buy-modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button type="button" class="modal-close" data-close="buy-modal" aria-label="Close">×</button>
+    <h3 data-i18n="buy.title">Buy this product</h3>
+    <p class="buy-product" id="buy-product"></p>
+    <form id="form-buy" class="modal-form">
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="field">
+        <label for="buy-name" data-i18n="form.name">Your name</label>
+        <input id="buy-name" type="text" required data-i18n-ph="form.namePh" placeholder="Enter your name">
+      </div>
+      <div class="field">
+        <label for="buy-phone" data-i18n="form.phone">Phone number</label>
+        <input id="buy-phone" type="tel" required data-i18n-ph="form.phonePh" placeholder="e.g. 01XXXXXXXXX">
+      </div>
+      <div class="field">
+        <label for="buy-qty" data-i18n="buy.qty">How much do you want?</label>
+        <input id="buy-qty" type="text" required data-i18n-ph="buy.qtyPh" placeholder="e.g. 10 kg">
+      </div>
+      <div class="field">
+        <label for="buy-msg" data-i18n="buy.msg">Message (optional)</label>
+        <input id="buy-msg" type="text" data-i18n-ph="buy.msgPh" placeholder="Write anything for the seller">
+      </div>
+      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+      <div class="form-ok" data-i18n="buy.ok">Your buy request has been sent. The seller will contact you.</div>
+      <div class="form-err" role="alert"></div>
+    </form>
+  </div>
+</div>
+
+<!-- ============ Sell modal ============ -->
+<div class="modal-backdrop" id="sell-modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button type="button" class="modal-close" data-close="sell-modal" aria-label="Close">×</button>
+    <h3 data-i18n="sell.title">List a product for sale</h3>
+    <form id="form-sell" class="modal-form">
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="field">
+        <label for="sell-name" data-i18n="form.name">Your name</label>
+        <input id="sell-name" type="text" required data-i18n-ph="form.namePh" placeholder="Enter your name">
+      </div>
+      <div class="field">
+        <label for="sell-phone" data-i18n="form.phone">Phone number</label>
+        <input id="sell-phone" type="tel" required data-i18n-ph="form.phonePh" placeholder="e.g. 01XXXXXXXXX">
+      </div>
+      <div class="field">
+        <label for="sell-title" data-i18n="sell.ptitle">Product name</label>
+        <input id="sell-title" type="text" required data-i18n-ph="sell.ptitlePh" placeholder="e.g. Fresh shrimp">
+      </div>
+      <div class="field">
+        <label for="sell-cat" data-i18n="sell.cat">Category</label>
+        <select id="sell-cat" required></select>
+      </div>
+      <div class="field">
+        <label for="sell-qty" data-i18n="sell.qty">Quantity</label>
+        <input id="sell-qty" type="text" required data-i18n-ph="sell.qtyPh" placeholder="e.g. 50 kg">
+      </div>
+      <div class="field">
+        <label for="sell-price" data-i18n="sell.price">Price</label>
+        <input id="sell-price" type="text" required data-i18n-ph="sell.pricePh" placeholder="e.g. ৳950/kg">
+      </div>
+      <div class="field">
+        <label for="sell-loc" data-i18n="sell.loc">Location</label>
+        <input id="sell-loc" type="text" required data-i18n-ph="sell.locPh" placeholder="e.g. Satkhira">
+      </div>
+      <div class="field">
+        <label for="sell-desc" data-i18n="sell.desc">Description</label>
+        <input id="sell-desc" type="text" data-i18n-ph="sell.descPh" placeholder="Describe the product briefly">
+      </div>
+      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+      <div class="form-ok" data-i18n="sell.ok">Your product has been listed. Buyers will contact you.</div>
+      <div class="form-err" role="alert"></div>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="data.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>

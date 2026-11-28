@@ -104,7 +104,75 @@ const I18N = {
     "footer.address": "সাতক্ষীরা, বাংলাদেশ",
     "footer.privacy": "গোপনীয়তা নীতি",
     "footer.terms": "শর্তাবলী",
-    "footer.rights": "© ২০২৬ গাংচিল — সর্বস্বত্ব সংরক্ষিত"
+    "footer.rights": "© ২০২৬ গাংচিল — সর্বস্বত্ব সংরক্ষিত",
+    "brand.name": "গাংচিল",
+    "nav.market": "বাজার",
+    "modal.close": "বন্ধ করুন",
+    "proj.details": "বিস্তারিত দেখুন",
+    "proj.dWhat": "এই প্রজেক্ট সম্পর্কে",
+    "proj.dSpend": "টাকা কীভাবে খরচ হবে",
+    "proj.dSteps": "ধাপ",
+    "proj.dFarmer": "খামারী",
+    "proj.dSplit": "লাভের ভাগ: খামারী ৬০%, ইনভেস্টর ২৫%, গাংচিল ১৫% — প্রজেক্টের আসল লাভের উপর, নির্দিষ্ট কোনো রিটার্ন নয়।",
+    "proj.dDemo": "ডেমো বিবরণ — লঞ্চের আগে মালিক আসল বিবরণ বসাবেন।",
+    "market.eyebrow": "বেচা-কেনা",
+    "market.title": "গাংচিল বাজার",
+    "market.sub": "খামারীরা এখানে তাদের পণ্য রাখেন — চিংড়ি, মুরগি, গরু, আম। কিনতে চাইলে আবেদন করুন।",
+    "market.sell": "বিক্রি করতে চাই",
+    "market.buy": "কিনতে চাই",
+    "market.seller": "বিক্রেতা",
+    "market.quantity": "পরিমাণ",
+    "market.price": "দাম",
+    "market.location": "জায়গা",
+    "market.demoNote": "ডেমো তালিকা — আসল পণ্যের তালিকা এখানে দেখা যাবে।",
+    "market.empty": "এখনো কোনো পণ্য নেই — প্রথমে আপনিই বিক্রি করুন!",
+    "buy.title": "এই পণ্যটি কিনতে চাই",
+    "buy.qty": "কতটুকু নিতে চান",
+    "buy.qtyPh": "যেমন: ১০ কেজি",
+    "buy.msg": "বার্তা (ঐচ্ছিক)",
+    "buy.msgPh": "বিক্রেতাকে কিছু বলতে চাইলে লিখুন",
+    "buy.ok": "আপনার কেনার আবেদন পাঠানো হয়েছে। বিক্রেতা আপনার সাথে যোগাযোগ করবেন।",
+    "sell.title": "বিক্রির জন্য পণ্য দিন",
+    "sell.ptitle": "পণ্যের নাম",
+    "sell.ptitlePh": "যেমন: টাটকা চিংড়ি",
+    "sell.cat": "ধরন",
+    "sell.qty": "পরিমাণ",
+    "sell.qtyPh": "যেমন: ৫০ কেজি",
+    "sell.price": "দাম",
+    "sell.pricePh": "যেমন: ৯৫০ টাকা/কেজি",
+    "sell.loc": "জায়গা",
+    "sell.locPh": "যেমন: সাতক্ষীরা",
+    "sell.desc": "বিবরণ",
+    "sell.descPh": "পণ্য সম্পর্কে সংক্ষেপে লিখুন",
+    "sell.ok": "আপনার পণ্য তালিকায় যোগ হয়েছে। ক্রেতারা আপনার সাথে যোগাযোগ করবেন।",
+    "marketCats": ["চিংড়ি", "গরু-ছাগল", "মুরগি", "আম", "সবজি", "ধান", "অন্যান্য"],
+    "auth.login": "লগইন",
+    "auth.signup": "সাইন আপ",
+    "auth.logout": "লগআউট",
+    "auth.tabLogin": "লগইন",
+    "auth.tabSignup": "সাইন আপ",
+    "auth.email": "ইমেইল",
+    "auth.emailPh": "আপনার ইমেইল লিখুন",
+    "auth.password": "পাসওয়ার্ড",
+    "auth.passwordPh": "পাসওয়ার্ড লিখুন",
+    "auth.name": "আপনার নাম",
+    "auth.namePh": "নাম লিখুন",
+    "auth.role": "আমি…",
+    "auth.roleMember": "মেম্বার",
+    "auth.roleMemberD": "পণ্য কিনতে চাই",
+    "auth.roleInvestor": "ইনভেস্টর",
+    "auth.roleInvestorD": "প্রজেক্টে ইনভেস্ট করতে চাই",
+    "auth.roleFarmer": "খামারী",
+    "auth.roleFarmerD": "পণ্য বিক্রি ও খামার করতে চাই",
+    "auth.checkEmail": "অ্যাকাউন্ট তৈরি হয়েছে! ইমেইল চেক করে কনফার্ম করুন, তারপর লগইন করুন।",
+    "auth.errInvalid": "ভুল ইমেইল বা পাসওয়ার্ড। আবার চেষ্টা করুন।",
+    "auth.errExists": "এই ইমেইলে ইতিমধ্যে অ্যাকাউন্ট আছে। লগইন করুন।",
+    "auth.errShortPw": "পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে।",
+    "auth.errGeneric": "কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।",
+    "auth.unavailable": "লগইন এখন করা যাচ্ছে না। পরে আবার চেষ্টা করুন।",
+    "auth.needLogin": "কিনতে হলে লগইন করুন।",
+    "auth.needLoginSell": "বিক্রি করতে হলে লগইন করুন।",
+    "auth.farmerOnly": "বিক্রি শুধু খামারী অ্যাকাউন্টের জন্য। পণ্য দিতে খামারী হিসাবে সাইন আপ করুন।"
   },
   en: {
     "nav.projects": "Projects",
@@ -205,12 +273,80 @@ const I18N = {
     "footer.address": "Satkhira, Bangladesh",
     "footer.privacy": "Privacy policy",
     "footer.terms": "Terms",
-    "footer.rights": "© 2026 Gangchil — All rights reserved"
+    "footer.rights": "© 2026 Gangchil — All rights reserved",
+    "brand.name": "Gangchil",
+    "nav.market": "Marketplace",
+    "modal.close": "Close",
+    "proj.details": "View details",
+    "proj.dWhat": "About this project",
+    "proj.dSpend": "How the money is spent",
+    "proj.dSteps": "Steps",
+    "proj.dFarmer": "Farmer",
+    "proj.dSplit": "Profit share: farmer 60%, investor 25%, Gangchil 15% — of the project's actual profit, not a fixed return.",
+    "proj.dDemo": "Demo details — the owner will replace these with real project details before launch.",
+    "market.eyebrow": "Buy & sell",
+    "market.title": "Gangchil Marketplace",
+    "market.sub": "Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.",
+    "market.sell": "Sell a product",
+    "market.buy": "I want to buy",
+    "market.seller": "Seller",
+    "market.quantity": "Quantity",
+    "market.price": "Price",
+    "market.location": "Location",
+    "market.demoNote": "Demo listings — real products will appear here.",
+    "market.empty": "No products listed yet — be the first to sell!",
+    "buy.title": "Buy this product",
+    "buy.qty": "How much do you want?",
+    "buy.qtyPh": "e.g. 10 kg",
+    "buy.msg": "Message (optional)",
+    "buy.msgPh": "Write anything for the seller",
+    "buy.ok": "Your buy request has been sent. The seller will contact you.",
+    "sell.title": "List a product for sale",
+    "sell.ptitle": "Product name",
+    "sell.ptitlePh": "e.g. Fresh shrimp",
+    "sell.cat": "Category",
+    "sell.qty": "Quantity",
+    "sell.qtyPh": "e.g. 50 kg",
+    "sell.price": "Price",
+    "sell.pricePh": "e.g. ৳950/kg",
+    "sell.loc": "Location",
+    "sell.locPh": "e.g. Satkhira",
+    "sell.desc": "Description",
+    "sell.descPh": "Describe the product briefly",
+    "sell.ok": "Your product has been listed. Buyers will contact you.",
+    "marketCats": ["Shrimp", "Cattle & goat", "Chicken", "Mango", "Vegetables", "Paddy", "Other"],
+    "auth.login": "Login",
+    "auth.signup": "Sign up",
+    "auth.logout": "Logout",
+    "auth.tabLogin": "Login",
+    "auth.tabSignup": "Sign up",
+    "auth.email": "Email",
+    "auth.emailPh": "Enter your email",
+    "auth.password": "Password",
+    "auth.passwordPh": "Enter your password",
+    "auth.name": "Your name",
+    "auth.namePh": "Enter your name",
+    "auth.role": "I am a…",
+    "auth.roleMember": "Member",
+    "auth.roleMemberD": "I want to buy products",
+    "auth.roleInvestor": "Investor",
+    "auth.roleInvestorD": "I want to invest in projects",
+    "auth.roleFarmer": "Farmer",
+    "auth.roleFarmerD": "I want to sell products and farm",
+    "auth.checkEmail": "Account created! Please check your email to confirm, then log in.",
+    "auth.errInvalid": "Wrong email or password. Please try again.",
+    "auth.errExists": "This email already has an account. Please log in.",
+    "auth.errShortPw": "Password must be at least 6 characters.",
+    "auth.errGeneric": "Something went wrong. Please try again.",
+    "auth.unavailable": "Login is unavailable right now. Please try again later.",
+    "auth.needLogin": "Please log in to buy.",
+    "auth.needLoginSell": "Please log in to sell.",
+    "auth.farmerOnly": "Selling is for farmer accounts only. Sign up as a farmer to list products."
   }
 };
 
-let lang = "bn";
-try { lang = localStorage.getItem("gangchil-lang") || "bn"; } catch (e) { lang = "bn"; }
+let lang = "en";
+try { lang = localStorage.getItem("gangchil-lang") || "en"; } catch (e) { lang = "en"; }
 
 /* বাংলা সংখ্যা */
 function bnDigits(s) {
@@ -221,7 +357,7 @@ function fmtMoney(n) {
   if (lang === "bn") return bnDigits(n.toLocaleString("en-IN"));
   return n.toLocaleString("en-IN");
 }
-function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.bn[key] || key; }
+function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key; }
 
 /* ---------- ভাষা প্রয়োগ ---------- */
 function applyLang() {
@@ -239,12 +375,16 @@ function applyLang() {
   document.querySelectorAll(".step .num").forEach(el => {
     if (el.dataset.num) el.textContent = fmtNum(el.dataset.num);
   });
-  document.querySelectorAll(".lang-toggle button").forEach(b => {
-    b.classList.toggle("active", b.dataset.lang === lang);
-  });
+  // ভাষা বদলের বোতামে সবসময় অন্য ভাষার নাম দেখাবে
+  // (ইংরেজি মোডে "বাংলা", বাংলা মোডে "English")
+  const langBtn = document.getElementById("lang-btn");
+  if (langBtn) langBtn.textContent = lang === "en" ? "বাংলা" : "English";
   renderStats();
   renderProjects();
   renderFormOptions();
+  renderListings();
+  // প্রজেক্টের বিস্তারিত মোডাল খোলা থাকলে নতুন ভাষায় আবার দেখাবে
+  if (openProjectId) renderProjectModal(openProjectId);
   try { localStorage.setItem("gangchil-lang", lang); } catch (e) {}
 }
 
@@ -298,11 +438,15 @@ function renderProjects() {
           <div class="fact"><small>${t("proj.duration")}</small><b>${fmtNum(p.months)} ${t("proj.months")}</b></div>
         </div>
         <div class="return-pill">${ret}<small>${t("proj.returnNote")}</small></div>
+        <button class="btn btn-ghost" data-details="${p.id}">${t("proj.details")}</button>
         <button class="btn btn-green" data-invest="${p.id}">${t("proj.invest")}</button>
         <p class="start">${t("proj.start")}</p>
       </div>
     </article>`;
   }).join("");
+  grid.querySelectorAll("[data-details]").forEach(btn => {
+    btn.addEventListener("click", () => openProjectModal(btn.dataset.details));
+  });
   grid.querySelectorAll("[data-invest]").forEach(btn => {
     btn.addEventListener("click", () => {
       showTab("investor");
@@ -329,6 +473,234 @@ function renderFormOptions() {
       I18N[lang].farmTypes.map(ft => `<option value="${ft}">${ft}</option>`).join("");
     if (cur) fsel.value = cur;
   }
+  const scat = document.getElementById("sell-cat");
+  if (scat) {
+    const cur = scat.value;
+    scat.innerHTML = I18N[lang].marketCats.map(c => `<option value="${c}">${c}</option>`).join("");
+    if (cur) scat.value = cur;
+  }
+}
+
+/* ---------- মোডাল (সাধারণ) ---------- */
+function openModal(id) {
+  const m = document.getElementById(id);
+  if (!m) return;
+  m.classList.add("open");
+  m.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+function closeModal(id) {
+  const m = document.getElementById(id);
+  if (!m) return;
+  m.classList.remove("open");
+  m.setAttribute("aria-hidden", "true");
+  if (id === "project-modal") openProjectId = null;
+  if (!document.querySelector(".modal-backdrop.open")) document.body.style.overflow = "";
+}
+function closeAllModals() {
+  document.querySelectorAll(".modal-backdrop.open").forEach(m => {
+    m.classList.remove("open");
+    m.setAttribute("aria-hidden", "true");
+  });
+  document.body.style.overflow = "";
+}
+
+/* ---------- প্রজেক্টের বিস্তারিত মোডাল ---------- */
+let openProjectId = null;
+function renderProjectModal(id) {
+  const p = GANGCHIL_DATA.projects.find(x => x.id === id);
+  const body = document.getElementById("project-modal-body");
+  if (!p || !body || !p.details) return;
+  const d = p.details[lang] || p.details.en;
+  const ret = fmtNum(p.ret[0]) + "–" + fmtNum(p.ret[1]) + "%";
+  body.innerHTML = `
+    <img class="modal-img" src="${p.img}" alt="${p.name[lang]}">
+    <h3>${p.name[lang]}</h3>
+    <p class="desc">${p.desc[lang]}</p>
+    <p><span class="demo-badge">${t("proj.dDemo")}</span></p>
+    <div class="facts">
+      <div class="fact"><small>${t("proj.budget")}</small><b>${fmtNum(p.budgetLakh)} ${t("proj.lakh")}</b></div>
+      <div class="fact"><small>${t("proj.duration")}</small><b>${fmtNum(p.months)} ${t("proj.months")}</b></div>
+      <div class="fact"><small>${t("proj.return")}</small><b>${ret}</b></div>
+    </div>
+    <h4>${t("proj.dWhat")}</h4>
+    <p>${d.what}</p>
+    <h4>${t("proj.dSpend")}</h4>
+    <ul class="modal-list">${d.spend.map(s => `<li>${s}</li>`).join("")}</ul>
+    <h4>${t("proj.dSteps")}</h4>
+    <ol class="modal-list">${d.steps.map(s => `<li>${s}</li>`).join("")}</ol>
+    <h4>${t("proj.dFarmer")}</h4>
+    <p>${d.farmer}</p>
+    <div class="note-box">${t("proj.dSplit")}</div>
+    <button class="btn btn-green" style="width:100%; margin-top:16px;" data-invest="${p.id}">${t("proj.invest")}</button>`;
+  body.querySelector("[data-invest]").addEventListener("click", () => {
+    closeAllModals();
+    showTab("investor");
+    const sel = document.getElementById("inv-project");
+    if (sel) sel.value = p.id;
+    document.getElementById("join").scrollIntoView?.({ behavior: "smooth" });
+  });
+}
+function openProjectModal(id) {
+  openProjectId = id;
+  renderProjectModal(id);
+  openModal("project-modal");
+}
+
+/* ---------- বাজার (মার্কেটপ্লেস) ---------- */
+// live তালিকা আগে দেখাবে; না থাকলে/না এলে data.js-এর ডেমো তালিকা।
+let currentListings = [];
+let buyListing = null;
+function pickLang(v) {
+  if (v == null) return "";
+  if (typeof v === "string") return v;
+  return v[lang] || v.en || v.bn || "";
+}
+function normalizeListing(row) {
+  // Supabase সারি (সব স্ট্রিং) বা data.js ডেমো (bn/en অবজেক্ট) — দুটোই চলবে
+  return {
+    id: row.id,
+    title: pickLang(row.title),
+    cat: pickLang(row.category || row.cat),
+    qty: pickLang(row.quantity || row.qty),
+    price: pickLang(row.price),
+    loc: pickLang(row.location || row.loc),
+    seller: pickLang(row.seller_name || row.seller)
+  };
+}
+function renderListings() {
+  const grid = document.getElementById("listing-grid");
+  const note = document.getElementById("market-demo-note");
+  if (!grid) return;
+  const list = currentListings.length ? currentListings : GANGCHIL_DATA.marketDemo.map(normalizeListing);
+  const isDemo = !currentListings.length;
+  if (note) note.style.display = isDemo ? "" : "none";
+  if (!list.length) {
+    grid.innerHTML = `<p class="lead">${t("market.empty")}</p>`;
+    return;
+  }
+  grid.innerHTML = list.map(l => `
+    <article class="card listing-card">
+      <div class="card-body">
+        <span class="chip listing-cat">${l.cat}</span>
+        <h3>${l.title}</h3>
+        <div class="listing-meta">
+          <div><small>${t("market.quantity")}</small><b>${l.qty}</b></div>
+          <div><small>${t("market.price")}</small><b>${l.price}</b></div>
+          <div><small>${t("market.location")}</small><b>${l.loc}</b></div>
+          <div><small>${t("market.seller")}</small><b>${l.seller}</b></div>
+        </div>
+        <button class="btn btn-green" data-buy="${l.id}">${t("market.buy")}</button>
+      </div>
+    </article>`).join("");
+  grid.querySelectorAll("[data-buy]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const l = list.find(x => String(x.id) === String(btn.dataset.buy));
+      if (l) onBuy(l);
+    });
+  });
+}
+async function loadListings() {
+  renderListings(); // আগে ডেমো দেখাবে, live এলে বদলে যাবে
+  if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) return;
+  try {
+    const res = await fetch(SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/listings?select=*&order=created_at.desc", {
+      headers: { apikey: SUPABASE_ANON_KEY, Authorization: "Bearer " + SUPABASE_ANON_KEY }
+    });
+    if (!res.ok) return;
+    const rows = await res.json();
+    if (Array.isArray(rows) && rows.length) {
+      currentListings = rows.map(normalizeListing);
+      renderListings();
+    }
+  } catch (e) { /* live তালিকা না এলে ডেমোই থাকবে */ }
+}
+
+/* ---------- লগইন / সাইন আপ (Supabase Auth) ---------- */
+const supa = (typeof window !== "undefined" && window.supabase && typeof SUPABASE_URL !== "undefined" && SUPABASE_URL && SUPABASE_ANON_KEY)
+  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+  : null;
+let currentUser = null; // { id, email, name, role }
+function roleLabel(role) {
+  if (role === "investor") return t("auth.roleInvestor");
+  if (role === "farmer") return t("auth.roleFarmer");
+  return t("auth.roleMember");
+}
+function setUser(u) {
+  currentUser = u ? {
+    id: u.id,
+    email: u.email,
+    name: (u.user_metadata && u.user_metadata.name) || "",
+    role: (u.user_metadata && u.user_metadata.role) || "member"
+  } : null;
+  renderAuthArea();
+}
+function renderAuthArea() {
+  const out = document.getElementById("auth-logged-out");
+  const inn = document.getElementById("auth-logged-in");
+  const chip = document.getElementById("user-chip");
+  if (!out || !inn) return;
+  out.style.display = currentUser ? "none" : "";
+  inn.style.display = currentUser ? "" : "none";
+  if (currentUser && chip) {
+    chip.textContent = (currentUser.name || currentUser.email) + " · " + roleLabel(currentUser.role);
+  }
+}
+function showAuthTab(which) {
+  document.querySelectorAll("[data-authtab]").forEach(b => {
+    b.classList.toggle("active", b.dataset.authtab === which);
+  });
+  const lf = document.getElementById("form-login");
+  const sf = document.getElementById("form-signup");
+  if (lf) lf.classList.toggle("hidden", which !== "login");
+  if (sf) sf.classList.toggle("hidden", which !== "signup");
+}
+function openAuth(tab, note) {
+  showAuthTab(tab || "login");
+  const n = document.getElementById("auth-note");
+  if (n) { n.textContent = note || ""; n.classList.toggle("show", !!note); }
+  openModal("auth-modal");
+}
+function authErrorMsg(err) {
+  const msg = String((err && err.message) || "");
+  if (/invalid login credentials/i.test(msg)) return t("auth.errInvalid");
+  if (/user already registered/i.test(msg)) return t("auth.errExists");
+  if (/password should be at least 6/i.test(msg)) return t("auth.errShortPw");
+  return t("auth.errGeneric");
+}
+async function refreshAuth() {
+  if (!supa) return;
+  try {
+    const { data } = await supa.auth.getSession();
+    setUser(data && data.session ? data.session.user : null);
+  } catch (e) { /* সেশন না মিললে লগআউট অবস্থাই থাকবে */ }
+}
+
+/* ---------- কেনা / বিক্রি (লগইন লাগবে) ---------- */
+function onBuy(listing) {
+  if (!currentUser) { openAuth("login", t("auth.needLogin")); return; }
+  buyListing = listing;
+  const info = document.getElementById("buy-product");
+  if (info) info.textContent = listing.title + " — " + listing.price;
+  const nameEl = document.getElementById("buy-name");
+  const phoneEl = document.getElementById("buy-phone");
+  if (nameEl && currentUser.name) nameEl.value = currentUser.name;
+  if (phoneEl) phoneEl.value = "";
+  openModal("buy-modal");
+}
+function onSellClick() {
+  if (!currentUser) { openAuth("login", t("auth.needLoginSell")); return; }
+  if (currentUser.role !== "farmer") {
+    const n = document.getElementById("sell-note");
+    if (n) { n.textContent = t("auth.farmerOnly"); n.classList.add("show"); }
+    document.getElementById("marketplace").scrollIntoView?.({ behavior: "smooth" });
+    return;
+  }
+  const n = document.getElementById("sell-note");
+  if (n) n.classList.remove("show");
+  const nameEl = document.getElementById("sell-name");
+  if (nameEl && currentUser.name) nameEl.value = currentUser.name;
+  openModal("sell-modal");
 }
 
 /* ---------- ট্যাব ---------- */
@@ -342,9 +714,8 @@ function showTab(which) {
 
 /* ---------- শুরু ---------- */
 document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll(".lang-toggle button").forEach(b => {
-    b.addEventListener("click", () => { lang = b.dataset.lang; applyLang(); });
-  });
+  const langBtn = document.getElementById("lang-btn");
+  if (langBtn) langBtn.addEventListener("click", () => { lang = lang === "en" ? "bn" : "en"; applyLang(); });
   document.querySelectorAll(".tabs button").forEach(b => {
     b.addEventListener("click", () => showTab(b.dataset.tab));
   });
@@ -374,12 +745,12 @@ document.addEventListener("DOMContentLoaded", () => {
     if (hp && hp.value.trim()) {
       if (ok) ok.classList.add("show");
       form.reset();
-      return;
+      return true;
     }
     // Supabase কনফিগ না থাকলে জমা হয়েছে বলে দেখানো যাবে না।
     if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) {
       showErr(t("form.error"));
-      return;
+      return false;
     }
     const origText = btn.textContent;
     btn.disabled = true;
@@ -398,8 +769,10 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!res.ok) throw new Error("Supabase insert failed: " + res.status);
       if (ok) ok.classList.add("show");
       form.reset();
+      return true;
     } catch (e) {
       showErr(t("form.error"));
+      return false;
     } finally {
       btn.disabled = false;
       btn.textContent = origText;
@@ -437,5 +810,132 @@ document.addEventListener("DOMContentLoaded", () => {
       location: document.getElementById("farmer-land").value.trim()
     });
   });
+
+  // ---------- মোডাল বন্ধ করা ----------
+  document.querySelectorAll("[data-close]").forEach(b => {
+    b.addEventListener("click", () => closeModal(b.dataset.close));
+  });
+  document.querySelectorAll(".modal-backdrop").forEach(bd => {
+    bd.addEventListener("click", e => { if (e.target === bd) closeModal(bd.id); });
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeAllModals(); });
+
+  // ---------- লগইন / সাইন আপ ----------
+  document.querySelectorAll("[data-authtab]").forEach(b => {
+    b.addEventListener("click", () => showAuthTab(b.dataset.authtab));
+  });
+  const loginBtn = document.getElementById("login-btn");
+  if (loginBtn) loginBtn.addEventListener("click", () => openAuth("login"));
+  const signupBtn = document.getElementById("signup-btn");
+  if (signupBtn) signupBtn.addEventListener("click", () => openAuth("signup"));
+  const logoutBtn = document.getElementById("logout-btn");
+  if (logoutBtn) logoutBtn.addEventListener("click", async () => {
+    if (supa) { try { await supa.auth.signOut(); } catch (e) {} }
+    setUser(null);
+  });
+  const loginForm = document.getElementById("form-login");
+  if (loginForm) loginForm.addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = loginForm.querySelector(".form-err");
+    const ok = loginForm.querySelector(".form-ok");
+    if (err) err.classList.remove("show");
+    if (ok) ok.classList.remove("show");
+    if (!supa) { if (err) { err.textContent = t("auth.unavailable"); err.classList.add("show"); } return; }
+    const btn = loginForm.querySelector("button[type=submit]");
+    const orig = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = t("form.sending");
+    try {
+      const { data, error } = await supa.auth.signInWithPassword({
+        email: document.getElementById("login-email").value.trim(),
+        password: document.getElementById("login-password").value
+      });
+      if (error) throw error;
+      setUser(data.user);
+      loginForm.reset();
+      closeAllModals();
+    } catch (er) {
+      if (err) { err.textContent = authErrorMsg(er); err.classList.add("show"); }
+    } finally { btn.disabled = false; btn.textContent = orig; }
+  });
+  const signupForm = document.getElementById("form-signup");
+  if (signupForm) signupForm.addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = signupForm.querySelector(".form-err");
+    const ok = signupForm.querySelector(".form-ok");
+    if (err) err.classList.remove("show");
+    if (ok) ok.classList.remove("show");
+    if (!supa) { if (err) { err.textContent = t("auth.unavailable"); err.classList.add("show"); } return; }
+    const role = (signupForm.querySelector('input[name="role"]:checked') || {}).value || "member";
+    const btn = signupForm.querySelector("button[type=submit]");
+    const orig = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = t("form.sending");
+    try {
+      const { data, error } = await supa.auth.signUp({
+        email: document.getElementById("signup-email").value.trim(),
+        password: document.getElementById("signup-password").value,
+        options: { data: { name: document.getElementById("signup-name").value.trim(), role } }
+      });
+      if (error) throw error;
+      if (data && data.session) {
+        setUser(data.user);
+        signupForm.reset();
+        closeAllModals();
+      } else {
+        if (ok) { ok.textContent = t("auth.checkEmail"); ok.classList.add("show"); }
+        signupForm.reset();
+      }
+    } catch (er) {
+      if (err) { err.textContent = authErrorMsg(er); err.classList.add("show"); }
+    } finally { btn.disabled = false; btn.textContent = orig; }
+  });
+
+  // ---------- বাজার: বিক্রি + কেনার ফর্ম ----------
+  const sellBtn = document.getElementById("sell-btn");
+  if (sellBtn) sellBtn.addEventListener("click", onSellClick);
+  const buyForm = document.getElementById("form-buy");
+  if (buyForm) buyForm.addEventListener("submit", e => {
+    e.preventDefault();
+    if (!currentUser || !buyListing) { openAuth("login", t("auth.needLogin")); return; }
+    const phoneEl = document.getElementById("buy-phone");
+    if (!phoneGuard(buyForm, phoneEl)) return;
+    submitForm(buyForm, "buy_requests", {
+      listing_id: buyListing.id,
+      buyer_name: document.getElementById("buy-name").value.trim(),
+      buyer_phone: normalisePhone(phoneEl.value),
+      buyer_role: currentUser.role,
+      quantity: document.getElementById("buy-qty").value.trim(),
+      message: document.getElementById("buy-msg").value.trim()
+    });
+  });
+  const sellForm = document.getElementById("form-sell");
+  if (sellForm) sellForm.addEventListener("submit", e => {
+    e.preventDefault();
+    if (!currentUser || currentUser.role !== "farmer") { onSellClick(); return; }
+    const phoneEl = document.getElementById("sell-phone");
+    if (!phoneGuard(sellForm, phoneEl)) return;
+    submitForm(sellForm, "listings", {
+      seller_name: document.getElementById("sell-name").value.trim(),
+      seller_phone: normalisePhone(phoneEl.value),
+      seller_role: "farmer",
+      title: document.getElementById("sell-title").value.trim(),
+      category: document.getElementById("sell-cat").value,
+      quantity: document.getElementById("sell-qty").value.trim(),
+      price: document.getElementById("sell-price").value.trim(),
+      location: document.getElementById("sell-loc").value.trim(),
+      description: document.getElementById("sell-desc").value.trim(),
+      status: "active"
+    }).then(ok => { if (ok) setTimeout(loadListings, 800); });
+  });
+
+  // ---------- সেশন + বাজারের তালিকা ----------
+  refreshAuth();
+  if (supa && supa.auth && supa.auth.onAuthStateChange) {
+    supa.auth.onAuthStateChange((_event, session) => {
+      setUser(session ? session.user : null);
+    });
+  }
+  loadListings();
   applyLang();
 });

@@ -337,3 +337,72 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .doc p { margin-bottom: 12px; }
 .doc-list { margin: 0 0 18px 22px; }
 .doc-list li { margin-bottom: 8px; }
+
+/* ---------- লগইন / সাইন আপ (হেডার) ---------- */
+.auth-area { display: flex; align-items: center; gap: 8px; }
+.auth-area > span { display: flex; align-items: center; gap: 8px; }
+.auth-btn { padding: 8px 14px; font-size: 0.9rem; min-height: 44px; display: inline-flex; align-items: center; }
+.user-chip {
+  font-size: 0.9rem; font-weight: 700; color: var(--green-deep);
+  background: var(--green-soft); border: 1px solid var(--line);
+  border-radius: 999px; padding: 8px 14px; white-space: nowrap;
+  max-width: 180px; overflow: hidden; text-overflow: ellipsis;
+}
+
+/* ---------- বাজার ---------- */
+.market { background: rgba(244, 250, 245, 0.45); }
+.demo-note { margin-top: 14px; font-size: 0.9rem; color: var(--muted); }
+#sell-note { max-width: 640px; margin-left: auto; margin-right: auto; text-align: left; }
+.listing-cat { margin-bottom: 8px; }
+.listing-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 14px; }
+.listing-meta small { display: block; font-size: 0.9rem; color: var(--muted); }
+.listing-meta b { font-size: 0.97rem; color: var(--green-deep); }
+.listing-card .btn { margin-top: auto; }
+.demo-badge {
+  display: inline-block; background: #fff8e6; border: 1px solid #f0dcae;
+  color: #5d4a12; font-size: 0.85rem; font-weight: 600;
+  padding: 4px 10px; border-radius: 999px; margin: 8px 0 12px;
+}
+
+/* ---------- মোডাল ---------- */
+.modal-backdrop {
+  display: none; position: fixed; inset: 0; z-index: 100;
+  background: rgba(0, 0, 0, 0.55);
+  align-items: flex-start; justify-content: center;
+  padding: 24px 12px; overflow-y: auto;
+}
+.modal-backdrop.open { display: flex; }
+.modal {
+  position: relative; background: #fff; border-radius: 20px;
+  width: min(560px, 100%); padding: 26px 20px 22px; margin: auto 0;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.25);
+}
+.modal h3 { margin-bottom: 8px; }
+.modal h4 { margin: 18px 0 6px; color: var(--green-deep); }
+.modal p { margin-bottom: 10px; }
+.modal-close {
+  position: absolute; top: 10px; right: 12px; z-index: 2;
+  width: 44px; height: 44px; border: 0; border-radius: 50%;
+  background: var(--green-pale); color: var(--green-deep);
+  font-size: 1.5rem; line-height: 1; cursor: pointer;
+}
+.modal-img { width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 14px; }
+.modal-list { margin: 0 0 6px 22px; }
+.modal-list li { margin-bottom: 6px; }
+.modal-form { margin-top: 14px; }
+.modal-form.hidden { display: none; }
+.buy-product { font-weight: 600; color: var(--green-deep); }
+.modal .tabs { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin-bottom: 18px; }
+
+/* ---------- সাইন আপে ভূমিকা বেছে নেওয়া ---------- */
+.role-pick { display: flex; flex-direction: column; gap: 8px; }
+.role-pick label { display: block; cursor: pointer; }
+.role-pick input { position: absolute; opacity: 0; pointer-events: none; }
+.role-pick label > span {
+  display: block; border: 1.5px solid var(--line); border-radius: 12px;
+  padding: 10px 14px; background: #fff;
+}
+.role-pick label > span b { display: block; color: var(--green-deep); }
+.role-pick label > span small { color: var(--muted); font-size: 0.9rem; }
+.role-pick input:checked + span { border-color: var(--green); background: var(--green-soft); }
+.role-pick input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
