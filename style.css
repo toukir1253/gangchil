@@ -28,9 +28,23 @@ html { scroll-behavior: smooth; }
 body {
   font-family: "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--ink);
-  background: var(--cream);
+  background-color: var(--cream);
+  background-image: url("assets/bg-gher.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
   line-height: 1.65;
   font-size: 16px;
+}
+/* ঘেরের ছবির উপর হালকা ক্রিমের আস্তর — লেখা সব জায়গায় পরিষ্কার পড়া যায় */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(250, 246, 239, 0.85);
+  pointer-events: none;
 }
 
 img { max-width: 100%; display: block; }
@@ -119,9 +133,9 @@ nav a:hover { color: var(--blue); }
 /* ---------- হিরো ---------- */
 .hero {
   background:
-    radial-gradient(700px 320px at 85% -10%, #cdeeda 0%, transparent 60%),
-    radial-gradient(500px 260px at -5% 110%, #d8ecff 0%, transparent 55%),
-    linear-gradient(180deg, #f2f9f3 0%, var(--cream) 100%);
+    radial-gradient(700px 320px at 85% -10%, rgba(205, 238, 218, 0.45) 0%, transparent 60%),
+    radial-gradient(500px 260px at -5% 110%, rgba(232, 244, 236, 0.45) 0%, transparent 55%),
+    linear-gradient(180deg, rgba(242, 249, 243, 0.5) 0%, rgba(251, 250, 243, 0.5) 100%);
   padding: 52px 0 64px;
 }
 .hero-in { display: grid; gap: 32px; align-items: center; }
@@ -199,7 +213,7 @@ nav a:hover { color: var(--blue); }
 .note-box.green { background: var(--green-soft); border-color: var(--line); color: var(--green-deep); }
 
 /* ---------- প্রজেক্ট কার্ড ---------- */
-.projects { background: var(--green-pale); }
+.projects { background: rgba(244, 250, 245, 0.7); }
 .cards { display: grid; gap: 18px; margin-top: 8px; }
 @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 960px) { .cards { grid-template-columns: 1fr 1fr 1fr; } }
@@ -265,7 +279,7 @@ nav a:hover { color: var(--blue); }
 .form-ok.show { display: block; }
 
 /* ---------- সিইও ---------- */
-.ceo { background: var(--green-pale); }
+.ceo { background: rgba(244, 250, 245, 0.7); }
 .ceo-in { display: grid; gap: 26px; align-items: center; }
 @media (min-width: 760px) { .ceo-in { grid-template-columns: 340px 1fr; } }
 .ceo img { border-radius: 22px; box-shadow: var(--shadow); width: 100%; max-width: 340px; margin: 0 auto; }
@@ -311,22 +325,3 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .doc p { margin-bottom: 12px; }
 .doc-list { margin: 0 0 18px 22px; }
 .doc-list li { margin-bottom: 8px; }
-
-
-/* ---------- উন্নত ইউজার জার্নি ---------- */
-.journey { background: #fff; }
-.journey-track { display: grid; gap: 14px; counter-reset: journey; }
-@media (min-width: 700px) { .journey-track { grid-template-columns: repeat(5, 1fr); } }
-.journey-step { background: var(--green-pale); border: 1px solid var(--line); border-radius: 16px; padding: 18px 15px; }
-.journey-step > span { display: inline-flex; width: 38px; height: 38px; align-items: center; justify-content: center; border-radius: 50%; background: var(--green); color: #fff; font-weight: 700; margin-bottom: 12px; }
-.journey-step h3 { font-size: 1.05rem; margin-bottom: 7px; }
-.journey-step p { color: var(--muted); font-size: .94rem; }
-.journey-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
-.demo-disclaimer { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 16px; }
-.project-guide { border: 1px solid var(--line); background: #fbfdfb; border-radius: 12px; padding: 12px; margin: 4px 0 14px; }
-.project-guide p { font-size: .9rem; color: var(--muted); margin: 8px 0; }
-.project-guide p b { color: var(--green-deep); }
-.sample-tag { display: inline-block; border-radius: 999px; padding: 3px 9px; background: #fff3d6; color: #76510d; font-size: .78rem; font-weight: 700; }
-.project-guide details { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 8px; }
-.project-guide summary { color: var(--blue); font-weight: 600; cursor: pointer; min-height: 38px; display: flex; align-items: center; }
-.project-guide summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
