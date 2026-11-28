@@ -223,20 +223,6 @@ function fmtMoney(n) {
 }
 function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.bn[key] || key; }
 
-/* ---------- স্টিকি হিরো + অ্যাঙ্কর অফসেট ---------- */
-// হেডার আর হিরোর আসল উচ্চতা মেপে CSS ভেরিয়েবলে বসানো হয়:
-// --header-h = হিরোর sticky top (হেডারের ঠিক নিচে আটকে থাকে),
-// --hero-h = অ্যাঙ্কর জাম্পের scroll-margin (হেডার + হিরো)।
-// ভাষা বদলালে লেখার দৈর্ঘ্য বদলে হিরোর উচ্চতা বদলায়, তাই
-// applyLang()-এর পরেও আবার মাপা হয়।
-function updateStickyOffsets() {
-  const root = document.documentElement;
-  const header = document.querySelector("header");
-  const hero = document.querySelector(".hero");
-  if (header) root.style.setProperty("--header-h", header.offsetHeight + "px");
-  if (hero) root.style.setProperty("--hero-h", hero.offsetHeight + "px");
-}
-
 /* ---------- ভাষা প্রয়োগ ---------- */
 function applyLang() {
   document.documentElement.lang = lang === "bn" ? "bn" : "en";
@@ -259,7 +245,6 @@ function applyLang() {
   renderStats();
   renderProjects();
   renderFormOptions();
-  updateStickyOffsets();
   try { localStorage.setItem("gangchil-lang", lang); } catch (e) {}
 }
 
@@ -453,7 +438,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
   applyLang();
-  // উইন্ডোর আকার বা ফন্ট লোডে হিরোর উচ্চতা বদলালে অফসেট আবার মাপা হয়
-  window.addEventListener("resize", updateStickyOffsets);
-  window.addEventListener("load", updateStickyOffsets);
 });
