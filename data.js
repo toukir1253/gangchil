@@ -1,0 +1,78 @@
+/* ============================================================
+   গাংচিল — সাইটের সব সংখ্যা এক জায়গায়
+   ------------------------------------------------------------
+   মালিক/পার্টনাররা শুধু এই ফাইলটা বদলালেই পুরো সাইট
+   আপডেট হয়ে যাবে — আর কোথাও হাত দিতে হবে না।
+   নিচের সব সংখ্যা ডেমো/শুরুর মান; আসল সংখ্যা বসিয়ে নিন।
+   ============================================================ */
+
+const GANGCHIL_DATA = {
+  // ---------- স্বচ্ছতা ড্যাশবোর্ড ----------
+  dashboard: {
+    farmers: 0,        // খামারীর সংখ্যা
+    investors: 0,      // ইনভেস্টরের সংখ্যা
+    totalInvested: 0,  // মোট ইনভেস্ট (টাকা)
+    projects: 6        // প্রজেক্টের সংখ্যা
+  },
+
+  // ---------- ৬টি প্রজেক্ট (সবগুলো শুরু: জানুয়ারি ২০২৭) ----------
+  // budgetLakh = বাজেট (লাখ টাকা), months = মেয়াদ (মাস),
+  // ret = আনুমানিক লাভের রেঞ্জ (%) — এটা নির্দিষ্ট রিটার্ন নয়,
+  //       প্রজেক্টের আসল লাভের উপর নির্ভর করে।
+  projects: [
+    {
+      id: "shrimp", img: "assets/project-shrimp.jpg",
+      budgetLakh: 20, months: 6, ret: [20, 30],
+      name: { bn: "চিংড়ির ঘের", en: "Shrimp Gher" },
+      desc: {
+        bn: "সাতক্ষীরার ঘেরে চিংড়ি চাষ — গাংচিলের প্রথম প্রজেক্ট।",
+        en: "Shrimp farming in Satkhira ghers — Gangchil's first project."
+      }
+    },
+    {
+      id: "cow-goat", img: "assets/project-cow-goat.jpg",
+      budgetLakh: 15, months: 12, ret: [20, 25],
+      name: { bn: "গরু ও ছাগলের খামার", en: "Cow & Goat Farm" },
+      desc: {
+        bn: "গরু ও ছাগল পালন — দুধ, মাংস আর বাচ্চা বিক্রির আয়।",
+        en: "Cattle and goat rearing — income from milk, meat and livestock sales."
+      }
+    },
+    {
+      id: "mango", img: "assets/project-mango.jpg",
+      budgetLakh: 10, months: 12, ret: [18, 25],
+      name: { bn: "আম বাগান", en: "Mango Orchard" },
+      desc: {
+        bn: "সাতক্ষীরার হিমসাগর ও অন্যান্য জনপ্রিয় আমের বাগান।",
+        en: "Himsagar and other popular mangoes from Satkhira."
+      }
+    },
+    {
+      id: "chicken", img: "assets/project-chicken.jpg",
+      budgetLakh: 8, months: 6, ret: [20, 30],
+      name: { bn: "মুরগির ফার্ম", en: "Chicken Farm" },
+      desc: {
+        bn: "ডিম ও মাংসের মুরগি পালন — নিয়মিত আয়ের খামার।",
+        en: "Layer and broiler farming — a steady-income farm."
+      }
+    },
+    {
+      id: "agriculture", img: "assets/project-agriculture.jpg",
+      budgetLakh: 5, months: 6, ret: [18, 25],
+      name: { bn: "কৃষি", en: "Agriculture" },
+      desc: {
+        bn: "ধান, গম, পাট ও ভুট্টা চাষ — মৌসুমি ফসলের প্রজেক্ট।",
+        en: "Paddy, wheat, jute and maize — seasonal crop projects."
+      }
+    },
+    {
+      id: "vegetables", img: "assets/project-vegetables.jpg",
+      budgetLakh: 3, months: 4, ret: [20, 30],
+      name: { bn: "সবজি", en: "Vegetables" },
+      desc: {
+        bn: "মৌসুমি সবজি চাষ — অল্প সময়ে ফলন, দ্রুত লাভ।",
+        en: "Seasonal vegetable farming — quick harvest, fast returns."
+      }
+    }
+  ]
+};
