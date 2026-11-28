@@ -747,11 +747,12 @@ document.addEventListener("DOMContentLoaded", () => {
       form.reset();
       return true;
     }
-    // Supabase কনফিগ না থাকলে জমা হয়েছে বলে দেখানো যাবে না।
-    if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) {
-      showErr(t("form.error"));
-      return false;
-    }
+    // ডেমো মোডে কোনো তথ্য সার্ভারে পাঠানো বা সংরক্ষণ করা হয় না।
+    if (btn) btn.disabled = true;
+    if (ok) { ok.textContent = lang === "bn" ? "ডেমো সফল: কোনো তথ্য পাঠানো বা সংরক্ষণ করা হয়নি।" : "Demo complete: no information was sent or stored."; ok.classList.add("show"); }
+    form.reset();
+    if (btn) btn.disabled = false;
+    return true;
     const origText = btn.textContent;
     btn.disabled = true;
     btn.textContent = t("form.sending");
@@ -840,7 +841,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const ok = loginForm.querySelector(".form-ok");
     if (err) err.classList.remove("show");
     if (ok) ok.classList.remove("show");
-    if (!supa) { if (err) { err.textContent = t("auth.unavailable"); err.classList.add("show"); } return; }
+    if (err) { err.textContent = lang === "bn" ? "ডেমো মোডে লগইন/সাইনআপ চালু নেই।" : "Login and sign-up are disabled in demo mode."; err.classList.add("show"); } return;
     const btn = loginForm.querySelector("button[type=submit]");
     const orig = btn.textContent;
     btn.disabled = true;
@@ -897,7 +898,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const buyForm = document.getElementById("form-buy");
   if (buyForm) buyForm.addEventListener("submit", e => {
     e.preventDefault();
-    if (!currentUser || !buyListing) { openAuth("login", t("auth.needLogin")); return; }
+    if (!buyListing) return;
     const phoneEl = document.getElementById("buy-phone");
     if (!phoneGuard(buyForm, phoneEl)) return;
     submitForm(buyForm, "buy_requests", {
@@ -912,7 +913,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const sellForm = document.getElementById("form-sell");
   if (sellForm) sellForm.addEventListener("submit", e => {
     e.preventDefault();
-    if (!currentUser || currentUser.role !== "farmer") { onSellClick(); return; }
+
     const phoneEl = document.getElementById("sell-phone");
     if (!phoneGuard(sellForm, phoneEl)) return;
     submitForm(sellForm, "listings", {
@@ -930,8 +931,9 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // ---------- সেশন + বাজারের তালিকা ----------
-  refreshAuth();
-  if (supa && supa.auth && supa.auth.onAuthStateChange) {
+  // Authentication is intentionally disabled in this public demo build.
+  setUser(null);
+  if (false && supa && supa.auth && supa.auth.onAuthStateChange) {
     supa.auth.onAuthStateChange((_event, session) => {
       setUser(session ? session.user : null);
     });
