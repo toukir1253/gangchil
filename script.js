@@ -678,24 +678,16 @@ async function refreshAuth() {
 
 /* ---------- কেনা / বিক্রি (লগইন লাগবে) ---------- */
 function onBuy(listing) {
-  if (!currentUser) { openAuth("login", t("auth.needLogin")); return; }
   buyListing = listing;
   const info = document.getElementById("buy-product");
   if (info) info.textContent = listing.title + " — " + listing.price;
   const nameEl = document.getElementById("buy-name");
   const phoneEl = document.getElementById("buy-phone");
-  if (nameEl && currentUser.name) nameEl.value = currentUser.name;
+  if (nameEl && currentUser && currentUser.name) nameEl.value = currentUser.name;
   if (phoneEl) phoneEl.value = "";
   openModal("buy-modal");
 }
 function onSellClick() {
-  if (!currentUser) { openAuth("login", t("auth.needLoginSell")); return; }
-  if (currentUser.role !== "farmer") {
-    const n = document.getElementById("sell-note");
-    if (n) { n.textContent = t("auth.farmerOnly"); n.classList.add("show"); }
-    document.getElementById("marketplace").scrollIntoView?.({ behavior: "smooth" });
-    return;
-  }
   const n = document.getElementById("sell-note");
   if (n) n.classList.remove("show");
   const nameEl = document.getElementById("sell-name");
