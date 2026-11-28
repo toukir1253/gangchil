@@ -281,8 +281,8 @@ nav a:hover { color: var(--blue); }
 /* ---------- সিইও ---------- */
 .ceo { background: rgba(244, 250, 245, 0.7); }
 .ceo-in { display: grid; gap: 26px; align-items: center; }
-@media (min-width: 760px) { .ceo-in { grid-template-columns: 340px 1fr; } }
-.ceo img { border-radius: 22px; box-shadow: var(--shadow); width: 100%; max-width: 340px; margin: 0 auto; }
+@media (min-width: 760px) { .ceo-in { grid-template-columns: 180px 1fr; } }
+.ceo img { border-radius: 8px; box-shadow: var(--shadow); width: 160px; aspect-ratio: 35 / 45; object-fit: cover; object-position: center top; margin: 0 auto; }
 .ceo blockquote { font-size: 1.15rem; color: var(--green-deep); font-weight: 600; margin: 12px 0 16px; }
 .ceo .contact { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .ceo .contact a {
