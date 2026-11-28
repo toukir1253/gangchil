@@ -412,3 +412,24 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .demo-ribbon strong{font-weight:700;color:#7a4d00}
 .auth-area{display:none!important}
 @media(max-width:759px){.demo-ribbon{font-size:.84rem;padding:9px 3%}.header-in{gap:7px}.brand{font-size:1.1rem}.hero{padding:38px 0 48px}}
+
+/* Investor journey, project plan, marketplace filtering and transparency demo */
+.investor-demo{background:rgba(244,250,245,.65)}
+.investor-panel,.transparency-calculator{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);max-width:850px;margin:0 auto}
+.investor-panel h3,.transparency-calculator h3{margin:18px 0 10px}
+.progress-track{height:12px;border-radius:99px;background:#e7eee8;overflow:hidden;margin:12px 0}
+.progress-track span{display:block;height:100%;background:var(--green);border-radius:99px}
+.progress-list{list-style:none;display:grid;gap:10px;padding:0}
+.progress-list li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:2px;background:#fbfdfb}
+.progress-list li.current{border-color:var(--green);background:var(--green-soft)}
+.progress-list small{color:var(--muted)}
+.market-filters{display:grid;grid-template-columns:1fr;gap:10px;max-width:850px;margin:18px auto}
+.market-filters input,.market-filters select{min-width:0;width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font:inherit}
+@media(min-width:640px){.market-filters{grid-template-columns:2fr 1fr 1fr}}
+.transparency-calculator{margin-top:22px}
+.transparency-calculator>p{color:var(--muted);margin-bottom:14px}
+.calculator-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.calculator-grid{grid-template-columns:1fr 1fr}}
+.risk-notes{background:#fff7e6;border:1px solid #efd9a8;color:#604b1d;padding:14px;border-radius:12px;margin-top:12px}
+.listing-card img{width:100%;height:180px;object-fit:cover}
+@media(max-width:520px){.investor-panel,.transparency-calculator{padding:16px}.progress-list li{font-size:.95rem}}
