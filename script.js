@@ -910,6 +910,21 @@ function openAuth(tab, note) {
   if (n) { n.textContent = note || ""; n.classList.toggle("show", !!note); }
   openModal("auth-modal");
 }
+/* ---------- প্রোফাইল মেনু (হেডার আইকন) ---------- */
+function closeProfileMenu() {
+  const dd = document.getElementById("profile-dropdown");
+  const btn = document.getElementById("profile-btn");
+  if (dd) dd.classList.add("hidden");
+  if (btn) btn.setAttribute("aria-expanded", "false");
+}
+function toggleProfileMenu() {
+  const dd = document.getElementById("profile-dropdown");
+  const btn = document.getElementById("profile-btn");
+  if (!dd) return;
+  const willOpen = dd.classList.contains("hidden");
+  dd.classList.toggle("hidden", !willOpen);
+  if (btn) btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+}
 function authErrorMsg(err) {
   const msg = String((err && err.message) || "");
   if (/invalid login credentials/i.test(msg)) return t("auth.errInvalid");
@@ -1071,16 +1086,25 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".modal-backdrop").forEach(bd => {
     bd.addEventListener("click", e => { if (e.target === bd) closeModal(bd.id); });
   });
-  document.addEventListener("keydown", e => { if (e.key === "Escape") closeAllModals(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { closeAllModals(); closeProfileMenu(); } });
 
   // ---------- লগইন / সাইন আপ ----------
   document.querySelectorAll("[data-authtab]").forEach(b => {
     b.addEventListener("click", () => showAuthTab(b.dataset.authtab));
   });
-  const loginBtn = document.getElementById("login-btn");
-  if (loginBtn) loginBtn.addEventListener("click", () => openAuth("login"));
-  const signupBtn = document.getElementById("signup-btn");
-  if (signupBtn) signupBtn.addEventListener("click", () => openAuth("signup"));
+  // ---------- প্রোফাইল মেনু ----------
+  const profileBtn = document.getElementById("profile-btn");
+  if (profileBtn) profileBtn.addEventListener("click", e => { e.stopPropagation(); toggleProfileMenu(); });
+  document.addEventListener("click", e => {
+    const menu = document.querySelector(".profile-menu");
+    if (menu && !menu.contains(e.target)) closeProfileMenu();
+  });
+  const profileJoin = document.getElementById("profile-join");
+  if (profileJoin) profileJoin.addEventListener("click", () => { closeProfileMenu(); location.hash = "#join"; });
+  const profileLogin = document.getElementById("profile-login");
+  if (profileLogin) profileLogin.addEventListener("click", () => { closeProfileMenu(); openAuth("login"); });
+  const profileSignup = document.getElementById("profile-signup");
+  if (profileSignup) profileSignup.addEventListener("click", () => { closeProfileMenu(); openAuth("signup"); });
   const logoutBtn = document.getElementById("logout-btn");
   if (logoutBtn) logoutBtn.addEventListener("click", async () => {
     if (supa) { try { await supa.auth.signOut(); } catch (e) {} }

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
@@ -39,8 +39,16 @@
     </div>
     <div class="auth-area">
       <span id="auth-logged-out">
-        <button type="button" class="btn btn-ghost auth-btn" id="login-btn" data-i18n="auth.login">Login</button>
-        <button type="button" class="btn btn-green auth-btn" id="signup-btn" data-i18n="auth.signup">Sign up</button>
+        <span class="profile-menu">
+          <button type="button" id="profile-btn" class="profile-btn" aria-label="Profile" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+          </button>
+          <span class="profile-dropdown hidden" id="profile-dropdown" role="menu">
+            <button type="button" class="profile-item" id="profile-join" data-i18n="nav.join">Join</button>
+            <button type="button" class="profile-item" id="profile-login" data-i18n="auth.login">Login</button>
+            <button type="button" class="profile-item" id="profile-signup" data-i18n="auth.signup">Sign up</button>
+          </span>
+        </span>
       </span>
       <span id="auth-logged-in" class="hidden">
         <span class="user-chip" id="user-chip"></span>
@@ -522,7 +530,7 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="data.js?v=7"></script>
-<script src="script.js?v=9"></script>
+<script src="data.js?v=8"></script>
+<script src="script.js?v=10"></script>
 </body>
 </html>

@@ -25,7 +25,7 @@ const GANGCHIL_DATA = {
     // হাতে বদলানো সংখ্যা (override): কোনো মান null না হলে
     // সেটাই দেখাবে — Supabase-এর live সংখ্যার উপরেও জিতবে।
     // null থাকলে Supabase-এর সংখ্যা (বা তার অভাবে উপরের সংখ্যা) দেখাবে।
-    override: { farmers: null, investors: null, totalInvested: null }
+    override: { farmers: 750, investors: 200, totalInvested: 13000000 }
   },
 
   // ---------- ৬টি প্রজেক্ট (সবগুলো শুরু: জানুয়ারি ২০২৭) ----------

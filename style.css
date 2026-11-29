@@ -348,6 +348,30 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .auth-area { display: flex; align-items: center; gap: 8px; }
 .auth-area > span { display: flex; align-items: center; gap: 8px; }
 .auth-btn { padding: 8px 14px; font-size: 0.9rem; min-height: 48px; display: inline-flex; align-items: center; }
+/* ---------- প্রোফাইল আইকন + ড্রপডাউন মেনু (হেডার) ---------- */
+.profile-menu { position: relative; display: flex; }
+.profile-btn {
+  width: 48px; height: 48px; min-height: 48px; padding: 0;
+  border-radius: 50%; border: 1.5px solid var(--green-deep);
+  background: var(--green-pale); color: var(--green-deep); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.profile-btn:hover { background: var(--green-soft); }
+.profile-btn svg { width: 24px; height: 24px; }
+.profile-dropdown {
+  position: absolute; top: calc(100% + 8px); right: 0; z-index: 60;
+  min-width: 190px; max-width: calc(100vw - 24px);
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(20, 83, 45, 0.18);
+  padding: 6px; display: flex; flex-direction: column;
+}
+.profile-item {
+  border: 0; background: transparent; text-align: left; cursor: pointer;
+  font-family: inherit; font-size: 1rem; font-weight: 600; color: var(--ink);
+  padding: 12px 14px; min-height: 48px; border-radius: 10px;
+  display: flex; align-items: center;
+}
+.profile-item:hover { background: var(--green-pale); color: var(--green-deep); }
 .user-chip {
   font-size: 0.9rem; font-weight: 700; color: var(--green-deep);
   background: var(--green-soft); border: 1px solid var(--line);
