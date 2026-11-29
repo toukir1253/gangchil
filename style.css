@@ -133,33 +133,35 @@ nav a:hover { color: var(--accent); }
   border: 1.5px solid var(--green-deep);
 }
 .btn-ghost:hover { background: var(--green-soft); }
+/* ছোট বোতাম — প্রজেক্টের "ইনভেস্ট" আর বাজারের "কিনতে চাই" বোতামের লেখা ছোট রাখতে */
+.btn-sm { font-size: 0.9rem; padding: 10px 16px; min-height: 44px; }
 
-/* ---------- হিরো (WeGro-স্টাইল: পুরো ছবি, তার উপর সাদা লেখা) ---------- */
+/* ---------- হিরো (সাদা-অ্যাশ ব্যাকগ্রাউন্ড, পানির সবুজ আভা, লেখার পেছনে গাঢ় সবুজ ব্যান্ড) ---------- */
 .hero {
   background:
-    linear-gradient(180deg, rgba(0, 0, 0, 0.28) 0%, rgba(0, 0, 0, 0.10) 45%, rgba(0, 0, 0, 0.48) 100%),
-    url("assets/hero-shrimp.webp") center center / cover no-repeat;
+    linear-gradient(115deg, rgba(15, 118, 110, 0.22) 0%, rgba(15, 118, 110, 0.05) 45%, rgba(15, 118, 110, 0.18) 100%),
+    linear-gradient(180deg, #ffffff 0%, #edeef0 55%, #dde9db 100%);
   padding: 52px 0 64px;
 }
 .hero-in { display: grid; gap: 32px; align-items: center; }
 @media (min-width: 820px) { .hero-in { grid-template-columns: 1.15fr 0.85fr; } }
-.hero h1 { font-size: 2.1rem; margin: 10px 0 12px; color: #fff; }
+.hero h1 { font-size: 2.1rem; margin: 10px 0 12px; color: #fff; background: rgba(13, 110, 100, 0.94); padding: 10px 18px; border-radius: 14px; display: inline-block; box-decoration-break: clone; -webkit-box-decoration-break: clone; line-height: 1.35; }
 @media (min-width: 820px) { .hero h1 { font-size: 2.6rem; } }
-.hero p.sub { color: rgba(255, 255, 255, 0.94); font-size: 1.1rem; margin-bottom: 22px; max-width: 520px; }
+.hero p.sub { color: #33463a; font-size: 1.1rem; margin-bottom: 22px; max-width: 520px; }
 .hero .eyebrow {
-  color: #fff; background: rgba(255, 255, 255, 0.18);
-  border-color: rgba(255, 255, 255, 0.4);
+  color: var(--green-deep); background: #fff;
+  border-color: var(--line);
 }
 .hero .btn-ghost {
-  background: transparent; color: #fff;
-  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  background: transparent; color: var(--green-deep);
+  border: 1.5px solid var(--green-deep);
 }
-.hero .btn-ghost:hover { background: rgba(255, 255, 255, 0.16); }
+.hero .btn-ghost:hover { background: var(--green-soft); }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
 .hero-chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .hero .chip {
-  color: #fff; background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.35);
+  color: var(--green-deep); background: #fff;
+  border-color: var(--line);
 }
 .chip {
   font-size: 0.9rem; font-weight: 600; color: var(--green-deep);
@@ -172,10 +174,10 @@ nav a:hover { color: var(--accent); }
 }
 .hero-logo img { border-radius: 14px; width: 100%; max-width: 420px; margin: 0 auto; }
 .hero-logo .tagline {
-  margin-top: 14px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.88); font-style: italic;
+  margin-top: 14px; font-size: 0.95rem; color: var(--green-deep); font-style: italic;
 }
 .hero-logo .start-badge {
-  display: inline-block; margin-top: 12px; background: rgba(255, 255, 255, 0.2);
+  display: inline-block; margin-top: 12px; background: var(--green);
   color: #fff; font-weight: 700; font-size: 0.9rem;
   padding: 6px 14px; border-radius: 999px;
 }
@@ -248,11 +250,11 @@ nav a:hover { color: var(--accent); }
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(20, 83, 45, 0.16); }
-.card img { width: 100%; height: 190px; object-fit: cover; }
-.card-body { padding: 18px 18px 20px; display: flex; flex-direction: column; flex: 1; }
+.card img { width: 100%; height: 220px; object-fit: cover; }
+.card-body { padding: 16px 16px 18px; display: flex; flex-direction: column; flex: 1; }
 .card-body h3 { font-size: 1.2rem; margin-bottom: 4px; }
-.card-body .desc { color: var(--muted); font-size: 0.95rem; margin-bottom: 14px; }
-.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+.card-body .desc { color: var(--muted); font-size: 0.95rem; margin-bottom: 10px; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
 .fact { background: var(--green-pale); border-radius: 10px; padding: 8px 10px; }
 .fact small { display: block; font-size: 0.9rem; color: var(--muted); }
 .fact b { font-size: 1rem; color: var(--green-deep); }
@@ -325,7 +327,32 @@ nav a:hover { color: var(--accent); }
 }
 .team-card img { border-radius: 12px; box-shadow: var(--shadow); width: 150px; aspect-ratio: 35 / 45; object-fit: cover; object-position: center top; }
 .team-card blockquote { font-size: 1.05rem; color: var(--green-deep); font-weight: 600; margin: 12px 0; text-align: left; }
-.team-card .team-text { text-align: left; }
+.team-card .team-text { text-align: left; margin-bottom: 4px; }
+
+/* ---------- হ্যামবার্গার মেনু (হেডার) ---------- */
+.nav-menu-wrap { position: relative; display: flex; }
+.menu-btn {
+  width: 48px; height: 48px; min-height: 48px; padding: 0;
+  border-radius: 50%; border: 1.5px solid var(--green-deep);
+  background: var(--green-pale); color: var(--green-deep); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; line-height: 1; font-family: inherit;
+}
+.menu-btn:hover { background: var(--green-soft); }
+.nav-menu { min-width: 220px; }
+.nav-menu .profile-item { text-decoration: none; }
+
+/* ---------- মার্কেটপ্লেস: নিজের খামারের ব্যানার ---------- */
+.own-farm-banner {
+  background: linear-gradient(120deg, #e8f4ec, #f4faf5);
+  border: 2px solid var(--green); border-radius: var(--radius);
+  padding: 20px 22px; margin: 0 auto 22px; max-width: 760px;
+  text-align: left; display: flex; gap: 14px; align-items: flex-start;
+  box-shadow: var(--shadow);
+}
+.own-farm-icon { font-size: 1.8rem; line-height: 1.2; flex: 0 0 auto; }
+.own-farm-banner h3 { color: var(--green-deep); font-size: 1.2rem; margin-bottom: 4px; }
+.own-farm-banner p { color: var(--ink); margin: 0; }
 .team-card .contact { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; justify-content: center; }
 .team-card .contact a {
   display: inline-block; background: var(--green-pale); border: 1px solid var(--line);
@@ -492,7 +519,7 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .calculator-grid{display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:600px){.calculator-grid{grid-template-columns:1fr 1fr}}
 .risk-notes{background:#fff7e6;border:1px solid #efd9a8;color:#604b1d;padding:14px;border-radius:12px;margin-top:12px}
-.listing-card img{width:100%;height:180px;object-fit:cover}
+.listing-card img{width:100%;height:210px;object-fit:cover}
 @media(max-width:520px){.investor-panel,.transparency-calculator{padding:16px}.progress-list li{font-size:.95rem}}
 
 /* ---------- ইনলাইন স্টাইলের বদলে ক্লাস ---------- */
@@ -545,9 +572,9 @@ body.modal-open { overflow: hidden; }
   gap: 18px; padding-bottom: 10px; scrollbar-width: none;
 }
 .cards.carousel::-webkit-scrollbar { display: none; }
-.cards.carousel .card { flex: 0 0 82%; scroll-snap-align: start; }
-@media (min-width: 640px) { .cards.carousel .card { flex-basis: 46%; } }
-@media (min-width: 960px) { .cards.carousel .card { flex-basis: 31.5%; } }
+.cards.carousel .card { flex: 0 0 88%; scroll-snap-align: start; }
+@media (min-width: 640px) { .cards.carousel .card { flex-basis: 47%; } }
+@media (min-width: 960px) { .cards.carousel .card { flex-basis: 47%; } }
 .carousel-nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 6px; }
 .car-btn {
   width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--green-deep);

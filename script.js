@@ -126,7 +126,9 @@ const I18N = {
     "proj.dDemo": "ডেমো বিবরণ — লঞ্চের আগে মালিক আসল বিবরণ বসাবেন।",
     "market.eyebrow": "বেচা-কেনা",
     "market.title": "গাংচিল বাজার",
-    "market.sub": "খামারীরা এখানে তাদের পণ্য রাখেন — চিংড়ি, মুরগি, গরু, আম। কিনতে চাইলে আবেদন করুন।",
+    "market.sub": "এখানকার সবকিছু আসে আমাদের নিজের খামার থেকে — চিংড়ি, মুরগি, গরু, আম, মধু আর তেল। আমাদের খামারিরা চাষ করেন, আমরা পৌঁছে দিই।",
+    "market.ownFarmTitle": "আমাদের নিজের খামার থেকে — তাজা আর অরিজিনাল",
+    "market.ownFarmText": "এখানকার সবকিছু আসে আমাদের নিজের খামার থেকে — আমাদের খামারিরা চাষ করেন, গাংচিল পৌঁছে দেয়। মাঝখানে কেউ নেই, কোনো প্রিজারভেটিভ নেই।",
     "market.sell": "বিক্রি করতে চাই",
     "market.buy": "কিনতে চাই",
     "market.seller": "বিক্রেতা",
@@ -154,7 +156,7 @@ const I18N = {
     "sell.desc": "বিবরণ",
     "sell.descPh": "পণ্য সম্পর্কে সংক্ষেপে লিখুন",
     "sell.ok": "আপনার পণ্য তালিকায় যোগ হয়েছে। ক্রেতারা আপনার সাথে যোগাযোগ করবেন।",
-    "marketCats": ["চিংড়ি", "গরু-ছাগল", "মুরগি", "আম", "সবজি", "ধান", "অন্যান্য"],
+    "marketCats": ["চিংড়ি", "গরু-ছাগল", "মুরগি", "আম", "সবজি", "ধান", "তেল", "মধু", "অন্যান্য"],
     "auth.login": "লগইন",
     "auth.signup": "সাইন আপ",
     "auth.logout": "লগআউট",
@@ -313,8 +315,9 @@ const I18N = {
     "team.rubayetRole": "প্রধান বিপণন কর্মকর্তা (সিএমও)",
     "team.toukirName": "তৌকির আহমেদ",
     "team.toukirRole": "পরিচালক",
-    "team.toukirQuote": "“খামারীর পরিশ্রম আর ইনভেস্টরের আস্থা — এই দুইয়ের মাঝখানে দাঁড়িয়ে গাংচিল কাজ করে।”",
-    "team.toukirText": "গাংচিলের লক্ষ্য একটাই — গ্রামের খামারীর কাছে শহরের ইনভেস্টরের টাকা পৌঁছে দেওয়া, আর দুই পক্ষই যেন লাভের ভাগ পায় তা দেখভাল করা।",
+    "team.saifText": "গাংচিলের সামগ্রিক কৌশল, অংশীদারিত্ব ও প্রবৃদ্ধির নেতৃত্ব দেন — খামার থেকে বাজারের ধারণাটিকে এমন এক ব্যবসায় রূপ দিচ্ছেন যা খামারি ও ইনভেস্টর দুজনেরই কাজে আসে।",
+    "team.rubayetText": "বিপণন, ব্র্যান্ডিং ও প্রচারের দায়িত্বে আছেন — গাংচিলের গল্প দেশের ইনভেস্টর ও ক্রেতাদের কাছে পৌঁছে দিচ্ছেন।",
+    "team.toukirText": "প্ল্যাটফর্মের দৈনন্দিন কাজ চালান এবং খামারি ও ইনভেস্টরদের মধ্যে সমন্বয় করেন — প্রতিটা প্রজেক্ট যেন দুই পক্ষকেই তাদের লাভের ভাগ ঠিকমতো দেয়, সেটা নিশ্চিত করেন।",
     "team.photoSoon": "ছবি শীঘ্রই আসছে",
     "car.prev": "আগেরটি",
     "car.next": "পরেরটি"
@@ -440,7 +443,9 @@ const I18N = {
     "proj.dDemo": "Demo details — the owner will replace these with real project details before launch.",
     "market.eyebrow": "Buy & sell",
     "market.title": "Gangchil Marketplace",
-    "market.sub": "Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.",
+    "market.sub": "Everything here comes fresh from our own farms — shrimp, chicken, cattle, mango, honey and oil. Our farmers grow it, we deliver it.",
+    "market.ownFarmTitle": "From our own farms — fresh and original",
+    "market.ownFarmText": "Everything here comes fresh from our own farms — grown by our farmers, delivered by Gangchil. No middlemen, no preservatives.",
     "market.sell": "Sell a product",
     "market.buy": "I want to buy",
     "market.seller": "Seller",
@@ -468,7 +473,7 @@ const I18N = {
     "sell.desc": "Description",
     "sell.descPh": "Describe the product briefly",
     "sell.ok": "Your product has been listed. Buyers will contact you.",
-    "marketCats": ["Shrimp", "Cattle & goat", "Chicken", "Mango", "Vegetables", "Paddy", "Other"],
+    "marketCats": ["Shrimp", "Cattle & goat", "Chicken", "Mango", "Vegetables", "Paddy", "Oil", "Honey", "Other"],
     "auth.login": "Login",
     "auth.signup": "Sign up",
     "auth.logout": "Logout",
@@ -627,8 +632,9 @@ const I18N = {
     "team.rubayetRole": "Chief Marketing Officer (CMO)",
     "team.toukirName": "Toukir Ahmed",
     "team.toukirRole": "Director",
-    "team.toukirQuote": "“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”",
-    "team.toukirText": "Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.",
+    "team.saifText": "Leads Gangchil's overall strategy, partnerships and growth — turning the farm-to-market idea into a business that works for farmers and investors alike.",
+    "team.rubayetText": "Heads marketing, branding and outreach — bringing Gangchil's story to investors and customers across the country.",
+    "team.toukirText": "Runs the platform day to day and coordinates farmers and investors — making sure every project delivers its share of the profit to both sides.",
     "team.photoSoon": "Photo coming soon",
     "car.prev": "Previous",
     "car.next": "Next"
@@ -883,7 +889,7 @@ function renderProjects() {
         </div>
         <div class="return-pill">${ret}<small>${t("proj.returnNote")}</small></div>
         <button class="btn btn-ghost" data-details="${p.id}">${t("proj.details")}</button>
-        <button class="btn btn-green" data-invest="${p.id}">${t("proj.invest")}</button>
+        <button class="btn btn-green btn-sm" data-invest="${p.id}">${t("proj.invest")}</button>
         <p class="start">${t("proj.start")}</p>
       </div>
     </article>`;
@@ -970,7 +976,7 @@ function renderFishStock() {
           <div><small>${t("market.location")}</small><b>${pickLang(s.origin)}</b></div>
           <div><small>${t("market.price")}</small><b>${pickLang(s.price)}</b></div>
         </div>
-        <button class="btn btn-green" data-stockbuy="${s.id}">${t("market.buy")}</button>
+        <button class="btn btn-green btn-sm" data-stockbuy="${s.id}">${t("market.buy")}</button>
       </div>
     </article>`).join("");
   grid.querySelectorAll("[data-stockbuy]").forEach(btn => {
@@ -1288,7 +1294,7 @@ function renderListings() {
           <div><small>${t("market.seller")}</small><b>${l.seller}</b></div>
         </div>
         <button class="btn btn-ghost" data-detail="${l.id}">${t("market.detail")}</button>
-        <button class="btn btn-green" data-buy="${l.id}">${t("market.buy")}</button>
+        <button class="btn btn-green btn-sm" data-buy="${l.id}">${t("market.buy")}</button>
       </div>
     </article>`).join("");
   grid.querySelectorAll("[data-detail]").forEach(btn => {
@@ -1392,6 +1398,20 @@ function closeProfileMenu() {
 function toggleProfileMenu() {
   const dd = document.getElementById("profile-dropdown");
   const btn = document.getElementById("profile-btn");
+  if (!dd) return;
+  const willOpen = dd.classList.contains("hidden");
+  dd.classList.toggle("hidden", !willOpen);
+  if (btn) btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+}
+function closeNavMenu() {
+  const dd = document.getElementById("nav-menu");
+  const btn = document.getElementById("menu-btn");
+  if (dd) dd.classList.add("hidden");
+  if (btn) btn.setAttribute("aria-expanded", "false");
+}
+function toggleNavMenu() {
+  const dd = document.getElementById("nav-menu");
+  const btn = document.getElementById("menu-btn");
   if (!dd) return;
   const willOpen = dd.classList.contains("hidden");
   dd.classList.toggle("hidden", !willOpen);
@@ -1558,7 +1578,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".modal-backdrop").forEach(bd => {
     bd.addEventListener("click", e => { if (e.target === bd) closeModal(bd.id); });
   });
-  document.addEventListener("keydown", e => { if (e.key === "Escape") { closeAllModals(); closeProfileMenu(); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { closeAllModals(); closeProfileMenu(); closeNavMenu(); } });
 
   // ---------- লগইন / সাইন আপ ----------
   document.querySelectorAll("[data-authtab]").forEach(b => {
@@ -1571,6 +1591,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const menu = document.querySelector(".profile-menu");
     if (menu && !menu.contains(e.target)) closeProfileMenu();
   });
+  // ---------- হ্যামবার্গার মেনু ----------
+  const menuBtn = document.getElementById("menu-btn");
+  if (menuBtn) menuBtn.addEventListener("click", e => { e.stopPropagation(); toggleNavMenu(); });
+  document.addEventListener("click", e => {
+    const navWrap = document.querySelector(".nav-menu-wrap");
+    if (navWrap && !navWrap.contains(e.target)) closeNavMenu();
+  });
+  document.querySelectorAll("#nav-menu a").forEach(a => a.addEventListener("click", closeNavMenu));
   const profileJoin = document.getElementById("profile-join");
   if (profileJoin) profileJoin.addEventListener("click", () => { closeProfileMenu(); document.getElementById("join").scrollIntoView?.({ behavior: "smooth" }); location.hash = "#join"; });
   const profileLogin = document.getElementById("profile-login");

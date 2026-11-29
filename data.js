@@ -228,6 +228,46 @@ const GANGCHIL_DATA = {
       price: { bn: "১৫০ টাকা/কেজি", en: "৳150/kg" },
       loc: { bn: "সাতক্ষীরা", en: "Satkhira" },
       seller: { bn: "ডেমো খামারি", en: "Demo farmer" }
+    },
+    {
+      id: "demo-mustard-oil",
+      image: "assets/market-mustard-oil.webp",
+      title: { bn: "ঘানি ভাঙ্গানো সরিষার তেল — ১ লিটার", en: "Ghani-pressed mustard oil — 1 litre" },
+      cat: { bn: "তেল", en: "Oil" },
+      qty: { bn: "১ লিটার", en: "1 litre" },
+      price: { bn: "দাম জানতে মেসেজ করুন", en: "Message for price" },
+      loc: { bn: "সাতক্ষীরা", en: "Satkhira" },
+      seller: { bn: "গাংচিল খামার", en: "Gangchil farm" }
+    },
+    {
+      id: "demo-honey-sundarbans",
+      image: "assets/market-honey-sundarbans.webp",
+      title: { bn: "সুন্দরবনের মধু — ৫০০ গ্রাম", en: "Sundarbans honey — 500 g" },
+      cat: { bn: "মধু", en: "Honey" },
+      qty: { bn: "৫০০ গ্রাম", en: "500 g" },
+      price: { bn: "দাম জানতে মেসেজ করুন", en: "Message for price" },
+      loc: { bn: "সুন্দরবন", en: "Sundarbans" },
+      seller: { bn: "গাংচিল খামার", en: "Gangchil farm" }
+    },
+    {
+      id: "demo-honey-mustard",
+      image: "assets/market-honey-mustard.webp",
+      title: { bn: "সরিষা ফুলের মধু — ৫০০ গ্রাম", en: "Mustard flower honey — 500 g" },
+      cat: { bn: "মধু", en: "Honey" },
+      qty: { bn: "৫০০ গ্রাম", en: "500 g" },
+      price: { bn: "দাম জানতে মেসেজ করুন", en: "Message for price" },
+      loc: { bn: "সাতক্ষীরা", en: "Satkhira" },
+      seller: { bn: "গাংচিল খামার", en: "Gangchil farm" }
+    },
+    {
+      id: "demo-coconut-oil",
+      image: "assets/market-coconut-oil.webp",
+      title: { bn: "নারিকেল তেল — ১ লিটার", en: "Coconut oil — 1 litre" },
+      cat: { bn: "তেল", en: "Oil" },
+      qty: { bn: "১ লিটার", en: "1 litre" },
+      price: { bn: "দাম জানতে মেসেজ করুন", en: "Message for price" },
+      loc: { bn: "সাতক্ষীরা", en: "Satkhira" },
+      seller: { bn: "গাংচিল খামার", en: "Gangchil farm" }
     }
   ],
 
@@ -492,6 +532,23 @@ const GANGCHIL_DATA = {
           "Fish delivery starts at the ghat — ice goes on the moment the fish is caught. Then it is graded and packed in ice boxes.",
           "The vehicle runs chilled — the ice must not melt on the road. Big orders get their own vehicle; small orders travel together.",
           "On arrival the fish is checked again — is the cold right, is the smell right. Only then is it handed over."
+        ]
+      }
+    },
+    {
+      id: "blog-honey", img: "assets/blog-honey.webp", cat: "guide",
+      title: { bn: "খাঁটি মধু চিনবেন কীভাবে", en: "How to tell pure honey" },
+      excerpt: { bn: "পানির গ্লাস, আঙুল আর গন্ধ — তিনটে সহজ পরীক্ষায় বোঝা যায় মধু খাঁটি কি না।", en: "A glass of water, a finger and a smell — three simple tests tell you whether honey is pure." },
+      body: {
+        bn: [
+          "প্রথমে পানির পরীক্ষা — এক চামচ মধু এক গ্লাস পানিতে ছেড়ে দিন। খাঁটি মধু তলায় গিয়ে জমাট বাঁধবে, পানিতে মিশে যাবে না। চিনির সিরাপ মেশানো মধু সঙ্গে সঙ্গে পানিতে গলে যায়।",
+          "তারপর আঙুলের পরীক্ষা — এক ফোঁটা মধু আঙুলে নিয়ে উল্টো করুন। খাঁটি মধু আঙুলে লেগে থাকবে, সহজে ঝরে পড়বে না। আর গন্ধ নিন — খাঁটি মধুতে ফুলের হালকা গন্ধ থাকে, চিনির মিষ্টি গন্ধ নয়।",
+          "শেষে জমাট বাঁধা দেখুন — খাঁটি মধু ঠান্ডায় জমাট বেঁধে দানা দানা হয়ে যায়, এটাই স্বাভাবিক। জমাট বাঁধলেই মধু ভেজাল — এই ধারণাটা ভুল। গাংচিলের মধু আসে সরাসরি সুন্দরবন আর সরিষার ক্ষেত থেকে — কোনো মেশানো নেই।"
+        ],
+        en: [
+          "First, the water test — drop a spoonful of honey into a glass of water. Pure honey sinks to the bottom and stays together; it does not dissolve. Honey mixed with sugar syrup dissolves in the water right away.",
+          "Then the finger test — put a drop on your finger and turn it over. Pure honey clings to the finger and does not drip off easily. And smell it — pure honey carries a faint floral scent, not the smell of sugar.",
+          "Finally, look at crystallisation — pure honey crystallises and turns grainy in the cold, and that is normal. The idea that crystallised honey is adulterated is wrong. Gangchil's honey comes straight from the Sundarbans and the mustard fields — nothing mixed in."
         ]
       }
     }

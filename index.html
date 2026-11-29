@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 
@@ -27,13 +27,9 @@
       <span data-i18n="brand.name">Gangchil</span>
     </a>
     <nav>
-      <a href="#how" data-i18n="nav.how">How it works</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
-      <a href="#upcoming" data-i18n="nav.upcoming">Upcoming catch</a>
       <a href="#marketplace" data-i18n="nav.market">Marketplace</a>
-      <a href="#profit" data-i18n="nav.profit">Profit share</a>
-      <a href="#verify" data-i18n="nav.verify">Verification</a>
-      <a href="#blog" data-i18n="nav.blog">Blog</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Language">
@@ -57,6 +53,15 @@
         <button type="button" class="btn btn-ghost auth-btn" id="logout-btn" data-i18n="auth.logout">Logout</button>
       </span>
     </div>
+    <span class="nav-menu-wrap">
+      <button type="button" id="menu-btn" class="menu-btn" aria-label="Menu" aria-haspopup="true" aria-expanded="false">☰</button>
+      <span class="profile-dropdown nav-menu hidden" id="nav-menu" role="menu">
+        <a class="profile-item" href="#upcoming" data-i18n="nav.upcoming">Upcoming catch</a>
+        <a class="profile-item" href="#profit" data-i18n="nav.profit">Profit share</a>
+        <a class="profile-item" href="#verify" data-i18n="nav.verify">Verification</a>
+        <a class="profile-item" href="#blog" data-i18n="nav.blog">Blog</a>
+      </span>
+    </span>
   </div>
 </header>
 
@@ -162,6 +167,13 @@
       <span class="eyebrow" data-i18n="market.eyebrow">Buy &amp; sell</span>
       <h2 data-i18n="market.title">Gangchil Marketplace</h2>
       <p class="lead" data-i18n="market.sub">Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.</p>
+      <div class="own-farm-banner">
+        <span class="own-farm-icon" aria-hidden="true">🌿</span>
+        <div>
+          <h3 data-i18n="market.ownFarmTitle">From our own farms — fresh and original</h3>
+          <p data-i18n="market.ownFarmText">Everything here comes fresh from our own farms — grown by our farmers, delivered by Gangchil. No middlemen, no preservatives.</p>
+        </div>
+      </div>
       <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">Sell a product</button>
       <div class="market-filters">
         <input id="market-search" type="search" data-i18n-ph="market.searchPh" placeholder="Search by product name or place" aria-label="Search products">
@@ -528,6 +540,7 @@
         <img src="assets/team-saif-v9.webp" alt="Shafikul Alam Saif — Chief Executive Officer (CEO), Gangchil" loading="lazy">
         <h3 data-i18n="team.saifName">Shafikul Alam Saif</h3>
         <p class="team-role" data-i18n="team.saifRole">Chief Executive Officer (CEO)</p>
+        <p class="team-text" data-i18n="team.saifText">Leads Gangchil's overall strategy, partnerships and growth — turning the farm-to-market idea into a business that works for farmers and investors alike.</p>
         <div class="contact">
           <a href="tel:+8801711082312">📞 01711-082312</a>
           <a href="mailto:saif@gmail.com">✉️ saif@gmail.com</a>
@@ -537,6 +550,7 @@
         <img src="assets/team-rubayet-v2.webp" alt="Rubayet Rahi — Chief Marketing Officer (CMO), Gangchil" loading="lazy">
         <h3 data-i18n="team.rubayetName">Rubayet Rahi</h3>
         <p class="team-role" data-i18n="team.rubayetRole">Chief Marketing Officer (CMO)</p>
+        <p class="team-text" data-i18n="team.rubayetText">Heads marketing, branding and outreach — bringing Gangchil's story to investors and customers across the country.</p>
         <div class="contact">
           <a href="tel:+8801717122846">📞 01717-122846</a>
           <a href="mailto:rubayet@gmail.com">✉️ rubayet@gmail.com</a>
@@ -546,8 +560,7 @@
         <img src="assets/ceo-suit.webp" alt="Toukir Ahmed — Director, Gangchil" loading="lazy">
         <h3 data-i18n="team.toukirName">Toukir Ahmed</h3>
         <p class="team-role" data-i18n="team.toukirRole">Director</p>
-        <blockquote data-i18n="team.toukirQuote">“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”</blockquote>
-        <p class="team-text" data-i18n="team.toukirText">Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.</p>
+        <p class="team-text" data-i18n="team.toukirText">Runs the platform day to day and coordinates farmers and investors — making sure every project delivers its share of the profit to both sides.</p>
         <div class="contact">
           <a href="tel:+8801909787087">📞 01909-787087</a>
           <a href="mailto:abut00432@gmail.com">✉️ abut00432@gmail.com</a>
@@ -742,7 +755,7 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="data.js?v=10"></script>
-<script src="script.js?v=14"></script>
+<script src="data.js?v=11"></script>
+<script src="script.js?v=15"></script>
 </body>
 </html>
