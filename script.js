@@ -107,13 +107,6 @@ const I18N = {
     "form.error": "দুঃখিত, এখন ফর্ম জমা দেওয়া যাচ্ছে না। সরাসরি যোগাযোগ করুন — ফোন: 01909-787087।",
     "form.phoneError": "সঠিক ফোন নম্বর দিন — যেমন: 01XXXXXXXXX",
     "farmTypes": ["চিংড়ির ঘের", "গরু ও ছাগলের খামার", "আম বাগান", "মুরগির ফার্ম", "কৃষি", "সবজি", "অন্যান্য"],
-    "ceo.eyebrow": "আমাদের সম্পর্কে",
-    "ceo.title": "গাংচিলের পেছনের মানুষ",
-    "ceo.name": "তৌকির আহমেদ",
-    "ceo.role": "প্রতিষ্ঠাতা ও সিইও, গাংচিল",
-    "ceo.quote": "“খামারীর পরিশ্রম আর ইনভেস্টরের আস্থা — এই দুইয়ের মাঝখানে দাঁড়িয়ে গাংচিল কাজ করে।”",
-    "ceo.text": "গাংচিলের লক্ষ্য একটাই — গ্রামের খামারীর কাছে শহরের ইনভেস্টরের টাকা পৌঁছে দেওয়া, আর দুই পক্ষই যেন লাভের ভাগ পায় তা দেখভাল করা।",
-    "ceo.contact": "যোগাযোগ:",
     "footer.about": "গাংচিল একটি কৃষি ফিনটেক প্ল্যাটফর্ম — ইনভেস্টর আর খামারীকে এক জায়গায় আনে।",
     "footer.contact": "যোগাযোগ",
     "footer.quick": "দ্রুত লিংক",
@@ -226,7 +219,105 @@ const I18N = {
     "proj.sampleSales": "নমুনা বিক্রয়",
     "proj.sampleCost": "নমুনা খরচ",
     "proj.sampleNet": "সম্ভাব্য নিট",
-    "proj.sampleIOTxt": "প্রকৃত ফল ভিন্ন হতে পারে।"
+    "proj.sampleIOTxt": "প্রকৃত ফল ভিন্ন হতে পারে।",
+    "nav.upcoming": "আসন্ন ধরা",
+    "nav.blog": "ব্লগ",
+    "nav.contact": "যোগাযোগ",
+    "stock.title": "টাটকা মাছের স্টক — এখনই পাওয়া যাচ্ছে",
+    "stock.sub": "গাংচিলের নিজের স্টক — সরাসরি ঘাট আর খামার থেকে। দাম কেজি প্রতি।",
+    "stock.farmTitle": "খামারের পণ্য",
+    "stock.available": "এখন পাওয়া যাচ্ছে",
+    "stock.coming": "শীঘ্রই আসছে",
+    "stock.status": "অবস্থা",
+    "up.eyebrow": "আসন্ন ধরা",
+    "up.title": "পরের ধরা — আগেই বুক করুন",
+    "up.sub": "জোয়ার-ভাটা অনুযায়ী ধরা হয় — আগে বুক করলে আপনার ভাগ রাখা থাকে।",
+    "up.note": "তারিখ ও বুকিংয়ের হার মালিকের যাচাই সাপেক্ষে।",
+    "up.tide": "জোয়ার",
+    "up.arrives": "আসবে",
+    "up.expected": "আশা করা হচ্ছে",
+    "up.minOrder": "সর্বনিম্ন অর্ডার",
+    "up.booked": "বুকড",
+    "up.price": "আশা করা দাম",
+    "up.book": "আগে থেকে বুক করুন",
+    "demand.title": "খুঁজে পাচ্ছেন না?",
+    "demand.text": "কোন মাছ, কোন গ্রেড, কতটুকু লাগবে — জানিয়ে দিন, আমরা খুঁজে দেবো। রেস্তোরাঁ আর প্রতিষ্ঠানের জন্য।",
+    "demand.btn": "যা লাগবে জানান",
+    "sellCta.title": "মাছ বা ফসল বিক্রি করতে চান?",
+    "sellCta.sub": "খামারী বা জেলে — আপনার পণ্যের সঠিক দাম, দ্রুত পরিবহন আর সময়মতো পেমেন্ট গাংচিলের দায়িত্ব।",
+    "sellCta.p1t": "সঠিক দাম",
+    "sellCta.p1d": "বাজারের স্বচ্ছ রেটে আপনার পণ্যের দাম ঠিক হয়।",
+    "sellCta.p2t": "দ্রুত পরিবহন",
+    "sellCta.p2d": "ঘাট থেকে কোল্ড-চেইনে তুলে নিই — পণ্য তাজা থাকে।",
+    "sellCta.p3t": "সময়মতো পেমেন্ট",
+    "sellCta.p3d": "বাকি রাখা হয় না — দ্রুত আর নিরাপদ পেমেন্ট।",
+    "sellCta.btn1": "আমার মাছ বিক্রি করতে চাই",
+    "sellCta.btn2": "কেনাকাটা টিমের সাথে কথা বলুন",
+    "ops.eyebrow": "আমাদের কাজ",
+    "ops.title": "খামার থেকে ভোক্তা পর্যন্ত — সবকিছু আমরাই করি",
+    "ops.sub": "মাছ, চিংড়ি, আম, সবজি, মুরগি, গরু, ধান — যা-ই হোক, প্রতিটা ধাপ গাংচিলের হাতে।",
+    "ops.areasTitle": "আমাদের কাজের ক্ষেত্র",
+    "mis.eyebrow": "আমাদের লক্ষ্য",
+    "mis.title": "কেন গাংচিল",
+    "mis.1t": "খামারী আর জেলের ন্যায্য স্বীকৃতি",
+    "mis.1d": "মাঝখানের লোক ছাড়া সরাসরি খামারী আর জেলের কাছ থেকে নিই — তাদের পরিশ্রমের সঠিক দাম তারা পান।",
+    "mis.2t": "স্বচ্ছ সাপ্লাই চেইন",
+    "mis.2d": "কোনো লুকোচুরি নেই — গ্রেডিং খোলাখুলি, দাম খোলাখুলি, হিসাব খোলাখুলি।",
+    "mis.3t": "কোল্ড চেইনের নিশ্চয়তা",
+    "mis.3d": "বরফ আর সঠিক তাপমাত্রায় মাছ রাখা হয় — কোনো ক্ষতিকর কেমিক্যাল নেই।",
+    "mis.badge": "১০০% প্রিজারভেটিভমুক্ত",
+    "faq.eyebrow": "প্রশ্নোত্তর",
+    "faq.title": "জানতে চান? এখানে উত্তর আছে",
+    "blog.eyebrow": "ব্লগ",
+    "blog.title": "জেনে রাখুন — মাছ আর খামার নিয়ে",
+    "blog.sub": "ছোট ছোট গাইড — তাজা মাছ চেনা, কোল্ড চেইন, শুঁটকি রাখা।",
+    "blog.searchPh": "ব্লগ খুঁজুন…",
+    "blog.all": "সবগুলো",
+    "blog.cat.coldchain": "কোল্ড চেইন",
+    "blog.cat.hilsa": "ইলিশ",
+    "blog.cat.guide": "কেনার গাইড",
+    "blog.cat.logistics": "লজিস্টিকস",
+    "blog.cat.dried": "শুঁটকি",
+    "blog.read": "পড়ুন",
+    "blog.empty": "এই বিষয়ে এখনো কোনো লেখা নেই।",
+    "ct.eyebrow": "যোগাযোগ",
+    "ct.title": "আমাদের সাথে কথা বলুন",
+    "ct.sub": "অর্ডার, বুকিং বা যেকোনো প্রশ্ন — ফোন করুন, ইমেইল করুন, বা নিচের ফর্মে লিখুন।",
+    "ct.hotline": "হটলাইন",
+    "ct.emergency": "জরুরি",
+    "ct.email": "ইমেইল",
+    "ct.office": "হেড অফিস",
+    "ct.hubs": "হাব",
+    "ct.hours": "খোলার সময়",
+    "ct.formTitle": "বার্তা পাঠান",
+    "ct.name": "আপনার নাম",
+    "ct.phone": "মোবাইল নম্বর",
+    "ct.msg": "বার্তা",
+    "ct.send": "ইমেইল অ্যাপে খুলুন",
+    "ct.note": "পাঠাতে চাপ দিলে আপনার ইমেইল অ্যাপ খুলবে — বার্তাটি info@gangchill.com-এ যাবে।",
+    "ct.namePh": "নাম লিখুন",
+    "ct.phonePh": "যেমন: 01XXXXXXXXX",
+    "ct.msgPh": "আপনার বার্তা লিখুন",
+    "footer.hotline": "হটলাইন",
+    "footer.emergency": "জরুরি",
+    "footer.email": "ইমেইল",
+    "footer.office": "হেড অফিস",
+    "footer.hubs": "হাব",
+    "footer.chain": "খামার ও ঘের → সংগ্রহ → কোল্ড-চেইন → বাজার → লাভের ভাগ",
+    "team.eyebrow": "নেতৃত্ব",
+    "team.title": "গাংচিলের পেছনের মানুষেরা",
+    "team.sub": "তিনজন মিলে গাংচিল চালান — সিইও, সিএমও আর পরিচালক।",
+    "team.saifName": "শফিকুল আলম সাইফ",
+    "team.saifRole": "প্রধান নির্বাহী কর্মকর্তা (সিইও)",
+    "team.rubayetName": "রুবায়েত",
+    "team.rubayetRole": "প্রধান বিপণন কর্মকর্তা (সিএমও)",
+    "team.toukirName": "তৌকির আহমেদ",
+    "team.toukirRole": "পরিচালক",
+    "team.toukirQuote": "“খামারীর পরিশ্রম আর ইনভেস্টরের আস্থা — এই দুইয়ের মাঝখানে দাঁড়িয়ে গাংচিল কাজ করে।”",
+    "team.toukirText": "গাংচিলের লক্ষ্য একটাই — গ্রামের খামারীর কাছে শহরের ইনভেস্টরের টাকা পৌঁছে দেওয়া, আর দুই পক্ষই যেন লাভের ভাগ পায় তা দেখভাল করা।",
+    "team.photoSoon": "ছবি শীঘ্রই আসছে",
+    "car.prev": "আগেরটি",
+    "car.next": "পরেরটি"
   },
   en: {
     "nav.projects": "Projects",
@@ -330,13 +421,6 @@ const I18N = {
     "form.error": "Sorry, the form cannot be submitted right now. Please contact us directly — phone: 01909-787087.",
     "form.phoneError": "Enter a valid phone number — e.g. 01XXXXXXXXX",
     "farmTypes": ["Shrimp gher", "Cow & goat farm", "Mango orchard", "Chicken farm", "Agriculture", "Vegetables", "Other"],
-    "ceo.eyebrow": "About us",
-    "ceo.title": "The person behind Gangchil",
-    "ceo.name": "Toukir Ahmed",
-    "ceo.role": "Founder & CEO, Gangchil",
-    "ceo.quote": "“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”",
-    "ceo.text": "Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.",
-    "ceo.contact": "Contact:",
     "footer.about": "Gangchil is an agri-fintech platform — it brings investors and farmers together in one place.",
     "footer.contact": "Contact",
     "footer.quick": "Quick links",
@@ -449,7 +533,105 @@ const I18N = {
     "proj.sampleSales": "Sample sales",
     "proj.sampleCost": "Sample costs",
     "proj.sampleNet": "Possible net",
-    "proj.sampleIOTxt": "Actual results may differ."
+    "proj.sampleIOTxt": "Actual results may differ.",
+    "nav.upcoming": "Upcoming catch",
+    "nav.blog": "Blog",
+    "nav.contact": "Contact",
+    "stock.title": "Fresh fish stock — available now",
+    "stock.sub": "Gangchil's own stock — straight from the ghat and the farm. Price per kg.",
+    "stock.farmTitle": "Farm products",
+    "stock.available": "Available now",
+    "stock.coming": "Coming soon",
+    "stock.status": "Status",
+    "up.eyebrow": "Upcoming catch",
+    "up.title": "The next catch — book in advance",
+    "up.sub": "Caught with the tides — book early to reserve your share.",
+    "up.note": "Dates and booking rates are subject to the owner's confirmation.",
+    "up.tide": "Tide",
+    "up.arrives": "Arrives",
+    "up.expected": "Expected catch",
+    "up.minOrder": "Minimum order",
+    "up.booked": "Booked",
+    "up.price": "Expected price",
+    "up.book": "Book in advance",
+    "demand.title": "Can't find what you're looking for?",
+    "demand.text": "Tell us the fish, the grade and the quantity you need — we'll find it for you. For restaurants and institutions.",
+    "demand.btn": "Tell us what you need",
+    "sellCta.title": "Want to sell your fish or produce?",
+    "sellCta.sub": "Farmer or fisher — fair price, fast transport and on-time payment are Gangchil's job.",
+    "sellCta.p1t": "Fair price",
+    "sellCta.p1d": "Your product is priced at a transparent market rate.",
+    "sellCta.p2t": "Fast transport",
+    "sellCta.p2d": "Picked up from the ghat in the cold chain — stays fresh.",
+    "sellCta.p3t": "On-time payment",
+    "sellCta.p3d": "No pending dues — fast, secure payment.",
+    "sellCta.btn1": "Tell us about your fish to sell",
+    "sellCta.btn2": "Talk to the procurement team",
+    "ops.eyebrow": "How we work",
+    "ops.title": "From the farmer to the consumer — we do everything",
+    "ops.sub": "Fish, shrimp, mango, vegetables, chicken, cattle, paddy — whatever it is, every step is in Gangchil's hands.",
+    "ops.areasTitle": "Our work areas",
+    "mis.eyebrow": "Our mission",
+    "mis.title": "Why Gangchil",
+    "mis.1t": "Fair recognition for farmers and fishers",
+    "mis.1d": "We source directly from farmers and fishers, with no middlemen — they get the right price for their work.",
+    "mis.2t": "A transparent supply chain",
+    "mis.2d": "Nothing hidden — open grading, open prices, open accounts.",
+    "mis.3t": "Cold-chain assurance",
+    "mis.3d": "Fish is kept on ice at the right temperature — no harmful chemicals.",
+    "mis.badge": "100% preservative-free",
+    "faq.eyebrow": "Questions & answers",
+    "faq.title": "Questions? Here are the answers",
+    "blog.eyebrow": "Blog",
+    "blog.title": "Good to know — about fish and farms",
+    "blog.sub": "Short guides — telling fresh fish, the cold chain, storing dried fish.",
+    "blog.searchPh": "Search the blog…",
+    "blog.all": "All",
+    "blog.cat.coldchain": "Cold chain",
+    "blog.cat.hilsa": "Hilsa",
+    "blog.cat.guide": "Buying guide",
+    "blog.cat.logistics": "Logistics",
+    "blog.cat.dried": "Dried fish",
+    "blog.read": "Read",
+    "blog.empty": "No posts on this topic yet.",
+    "ct.eyebrow": "Contact",
+    "ct.title": "Talk to us",
+    "ct.sub": "Orders, bookings or any question — call, email, or write in the form below.",
+    "ct.hotline": "Hotline",
+    "ct.emergency": "Emergency",
+    "ct.email": "Email",
+    "ct.office": "Head office",
+    "ct.hubs": "Hubs",
+    "ct.hours": "Hours",
+    "ct.formTitle": "Send a message",
+    "ct.name": "Your name",
+    "ct.phone": "Mobile number",
+    "ct.msg": "Message",
+    "ct.send": "Open in your mail app",
+    "ct.note": "Tapping send opens your mail app — the message goes to info@gangchill.com.",
+    "ct.namePh": "Enter your name",
+    "ct.phonePh": "e.g. 01XXXXXXXXX",
+    "ct.msgPh": "Write your message",
+    "footer.hotline": "Hotline",
+    "footer.emergency": "Emergency",
+    "footer.email": "Email",
+    "footer.office": "Head office",
+    "footer.hubs": "Hubs",
+    "footer.chain": "Farm & gher → Collection → Cold chain → Market → Profit share",
+    "team.eyebrow": "Leadership",
+    "team.title": "The people behind Gangchil",
+    "team.sub": "Three people run Gangchil together — the CEO, the CMO and the Director.",
+    "team.saifName": "Shafikul Alam Saif",
+    "team.saifRole": "Chief Executive Officer (CEO)",
+    "team.rubayetName": "Rubayet",
+    "team.rubayetRole": "Chief Marketing Officer (CMO)",
+    "team.toukirName": "Toukir Ahmed",
+    "team.toukirRole": "Director",
+    "team.toukirQuote": "“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”",
+    "team.toukirText": "Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.",
+    "team.photoSoon": "Photo coming soon",
+    "car.prev": "Previous",
+    "car.next": "Next"
   }
 };
 
@@ -566,7 +748,7 @@ function applyLang() {
   document.querySelectorAll("[data-pct]").forEach(el => {
     el.textContent = fmtNum(el.dataset.pct) + "%";
   });
-  document.querySelectorAll(".step .num").forEach(el => {
+  document.querySelectorAll(".step .num, .mission-list .mis-num").forEach(el => {
     if (el.dataset.num) el.textContent = fmtNum(el.dataset.num);
   });
   // ভাষা বদলের বোতামে সবসময় অন্য ভাষার নাম দেখাবে
@@ -577,6 +759,12 @@ function applyLang() {
   renderProjects();
   renderFormOptions();
   renderListings();
+  renderFishStock();
+  renderUpcoming();
+  renderOperations();
+  renderFaq();
+  renderBlog();
+  renderContact();
   renderInvestorDemo();
   renderTransparency();
   if (openListing) openListingDetail(openListing);
@@ -711,6 +899,228 @@ function renderProjects() {
       document.getElementById("join").scrollIntoView?.({ behavior: "smooth" });
     });
   });
+  refreshCarousel("project-grid", "project-dots");
+}
+
+/* ---------- ক্যারোসেল (সোয়াইপ + বোতাম + ডট) ---------- */
+// ট্র্যাক = .cards.carousel; ডট একটা কার্ডের জন্য একটা।
+// স্ক্রল-লিসেনার একবারই বসে (dataset.carInit), ডট শুধু নতুন করে সাজানো হয়।
+function carouselStep(track) {
+  const card = track.querySelector(".card");
+  if (!card) return 300;
+  const w = card.getBoundingClientRect ? card.getBoundingClientRect().width : 0;
+  return (w || 300) + 18;
+}
+function refreshCarousel(trackId, dotsId) {
+  const track = document.getElementById(trackId);
+  const dots = document.getElementById(dotsId);
+  if (!track || !dots) return;
+  const cards = track.querySelectorAll(".card");
+  dots.innerHTML = Array.from(cards).map((_, i) =>
+    '<button type="button" class="car-dot' + (i === 0 ? " active" : "") + '" data-i="' + i + '" aria-label="' + t("car.next") + " " + (i + 1) + '"></button>').join("");
+  dots.querySelectorAll(".car-dot").forEach(d => {
+    d.addEventListener("click", () => {
+      const i = +d.dataset.i;
+      if (typeof track.scrollTo === "function") track.scrollTo({ left: i * carouselStep(track), behavior: "smooth" });
+      else track.scrollLeft = i * carouselStep(track);
+    });
+  });
+  if (!track.dataset.carInit) {
+    track.dataset.carInit = "1";
+    track.addEventListener("scroll", () => {
+      const step = carouselStep(track);
+      const i = Math.round(track.scrollLeft / step);
+      dots.querySelectorAll(".car-dot").forEach((d, j) => d.classList.toggle("active", j === i));
+    }, { passive: true });
+  }
+}
+function wireCarouselBtns(trackId, prevId, nextId) {
+  const track = document.getElementById(trackId);
+  if (!track || track.dataset.btnInit) return;
+  track.dataset.btnInit = "1";
+  const prev = document.getElementById(prevId);
+  const next = document.getElementById(nextId);
+  if (prev) {
+    prev.setAttribute("aria-label", t("car.prev"));
+    prev.addEventListener("click", () => {
+      if (typeof track.scrollBy === "function") track.scrollBy({ left: -carouselStep(track), behavior: "smooth" });
+      else track.scrollLeft -= carouselStep(track);
+    });
+  }
+  if (next) {
+    next.setAttribute("aria-label", t("car.next"));
+    next.addEventListener("click", () => {
+      if (typeof track.scrollBy === "function") track.scrollBy({ left: carouselStep(track), behavior: "smooth" });
+      else track.scrollLeft += carouselStep(track);
+    });
+  }
+}
+
+/* ---------- বাজার: টাটকা মাছের স্টক (আসল তালিকা) ---------- */
+function renderFishStock() {
+  const grid = document.getElementById("stock-grid");
+  if (!grid) return;
+  grid.innerHTML = GANGCHIL_DATA.fishStock.map(s => `
+    <article class="card listing-card fade-in">
+      <img src="${s.img}" alt="${pickLang(s.name)}" loading="lazy">
+      <div class="card-body">
+        <span class="chip listing-cat">${s.status === "soon" ? t("stock.coming") : t("stock.available")}</span>
+        <h3>${pickLang(s.name)}</h3>
+        <div class="listing-meta">
+          <div><small>${t("market.location")}</small><b>${pickLang(s.origin)}</b></div>
+          <div><small>${t("market.price")}</small><b>${pickLang(s.price)}</b></div>
+        </div>
+        <button class="btn btn-green" data-stockbuy="${s.id}">${t("market.buy")}</button>
+      </div>
+    </article>`).join("");
+  grid.querySelectorAll("[data-stockbuy]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const s = GANGCHIL_DATA.fishStock.find(x => x.id === btn.dataset.stockbuy);
+      if (s) onBuy({ id: s.id, title: pickLang(s.name), cat: pickLang(s.origin), qty: "", price: pickLang(s.price), loc: pickLang(s.origin), seller: "Gangchil" });
+    });
+  });
+  refreshCarousel("stock-grid", "stock-dots");
+}
+
+/* ---------- আসন্ন ধরা ---------- */
+function renderUpcoming() {
+  const grid = document.getElementById("upcoming-grid");
+  if (!grid) return;
+  grid.innerHTML = GANGCHIL_DATA.upcoming.map(u => {
+    const pct = u.bookedPct;
+    return `
+    <article class="card fade-in">
+      <img src="${u.img}" alt="${pickLang(u.name)}" loading="lazy">
+      <div class="card-body">
+        <span class="chip listing-cat">${pickLang(u.tide)}</span>
+        <h3>${pickLang(u.name)}</h3>
+        <div class="listing-meta">
+          <div><small>${t("up.arrives")}</small><b>${pickLang(u.arrives)}</b></div>
+          <div><small>${t("market.location")}</small><b>${pickLang(u.origin)}</b></div>
+          <div><small>${t("up.expected")}</small><b>${pickLang(u.expected)}</b></div>
+          <div><small>${t("up.minOrder")}</small><b>${pickLang(u.minOrder)}</b></div>
+          <div><small>${t("up.price")}</small><b>${pickLang(u.price)}</b></div>
+          <div><small>${t("up.booked")}</small><b>${fmtNum(pct)}%</b></div>
+        </div>
+        <div class="progress-track"><span style="width:${pct}%"></span></div>
+        <button class="btn btn-green" data-upbook="${u.id}">${t("up.book")}</button>
+      </div>
+    </article>`;
+  }).join("");
+  grid.querySelectorAll("[data-upbook]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const u = GANGCHIL_DATA.upcoming.find(x => x.id === btn.dataset.upbook);
+      if (u) onBuy({ id: u.id, title: pickLang(u.name), cat: pickLang(u.tide), qty: pickLang(u.minOrder), price: pickLang(u.price), loc: pickLang(u.origin), seller: "Gangchil" });
+    });
+  });
+  refreshCarousel("upcoming-grid", "upcoming-dots");
+}
+
+/* ---------- আমাদের কাজ — ধাপের চেইন + কাজের ক্ষেত্র ---------- */
+function renderOperations() {
+  const chain = document.getElementById("ops-chain");
+  if (chain) {
+    chain.innerHTML = GANGCHIL_DATA.opsSteps.map((s, i) => `
+      <div class="ops-step fade-in">
+        <div class="ops-step-img"><img src="${s.img}" alt="${pickLang(s.title)}" loading="lazy"><span class="ops-num">${fmtNum(i + 1)}</span></div>
+        <h3>${pickLang(s.title)}</h3>
+        <p>${pickLang(s.text)}</p>
+      </div>`).join("");
+  }
+  const areas = document.getElementById("ops-areas");
+  if (areas) {
+    areas.innerHTML = GANGCHIL_DATA.opsAreas.map(a => `
+      <article class="card fade-in">
+        <img src="${a.img}" alt="${pickLang(a.title)}" loading="lazy">
+        <div class="card-body"><h3>${pickLang(a.title)}</h3><p class="desc">${pickLang(a.text)}</p></div>
+      </article>`).join("");
+  }
+}
+
+/* ---------- প্রশ্নোত্তর (FAQ অ্যাকর্ডিয়ন) ---------- */
+function renderFaq() {
+  const list = document.getElementById("faq-list");
+  if (!list) return;
+  list.innerHTML = GANGCHIL_DATA.faqs.map((f, i) => `
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false" data-faq="${i}"><span>${pickLang(f.q)}</span><span class="faq-icon">+</span></button>
+      <div class="faq-a" hidden><p>${pickLang(f.a)}</p></div>
+    </div>`).join("");
+  list.querySelectorAll(".faq-q").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const item = btn.parentElement;
+      const ans = item.querySelector(".faq-a");
+      const open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      ans.hidden = !open;
+    });
+  });
+}
+
+/* ---------- ব্লগ ---------- */
+let blogCat = "";
+let blogQuery = "";
+function renderBlog() {
+  const grid = document.getElementById("blog-grid");
+  if (!grid) return;
+  const q = blogQuery.toLowerCase();
+  const posts = GANGCHIL_DATA.blogPosts.filter(p =>
+    (!blogCat || p.cat === blogCat) &&
+    (!q || (pickLang(p.title) + " " + pickLang(p.excerpt)).toLowerCase().includes(q)));
+  grid.innerHTML = posts.length ? posts.map(p => `
+    <article class="card fade-in">
+      <img src="${p.img}" alt="${pickLang(p.title)}" loading="lazy">
+      <div class="card-body">
+        <span class="chip listing-cat">${t("blog.cat." + p.cat)}</span>
+        <h3>${pickLang(p.title)}</h3>
+        <p class="desc">${pickLang(p.excerpt)}</p>
+        <button class="btn btn-ghost" data-blog="${p.id}">${t("blog.read")}</button>
+      </div>
+    </article>`).join("") : `<p class="lead">${t("blog.empty")}</p>`;
+  grid.querySelectorAll("[data-blog]").forEach(btn => {
+    btn.addEventListener("click", () => openBlogPost(btn.dataset.blog));
+  });
+  document.querySelectorAll("#blog-chips .chip-btn").forEach(c => {
+    c.classList.toggle("active", c.dataset.cat === blogCat);
+  });
+}
+function openBlogPost(id) {
+  const p = GANGCHIL_DATA.blogPosts.find(x => x.id === id);
+  const body = document.getElementById("blog-modal-body");
+  if (!p || !body) return;
+  body.innerHTML = '<img class="modal-img" src="' + p.img + '" alt="' + pickLang(p.title) + '" loading="lazy"><span class="chip">' + t("blog.cat." + p.cat) + "</span><h3>" + pickLang(p.title) + "</h3>" + pickLang(p.body).map(par => "<p>" + par + "</p>").join("");
+  openModal("blog-modal");
+}
+
+/* ---------- যোগাযোগ (কোম্পানির তথ্য + mailto ফর্ম) ---------- */
+function buildContactMailto(name, phone, msg) {
+  const to = GANGCHIL_DATA.contact.email;
+  const subject = "Gangchil — " + (lang === "bn" ? "যোগাযোগ" : "Contact") + ": " + name;
+  const body = (lang === "bn" ? "নাম: " : "Name: ") + name + "\n" + (lang === "bn" ? "মোবাইল: " : "Mobile: ") + phone + "\n\n" + msg;
+  return "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+}
+function renderContact() {
+  const c = GANGCHIL_DATA.contact;
+  const card = document.getElementById("contact-card");
+  if (card) {
+    card.innerHTML =
+      '<h3>' + t("ct.title") + "</h3>" +
+      '<p><b>' + t("ct.hotline") + ':</b> <a href="tel:+8809612000003">' + c.hotline + "</a></p>" +
+      '<p><b>' + t("ct.emergency") + ':</b> <a href="tel:+8801700000022">' + c.emergency + "</a></p>" +
+      '<p><b>' + t("ct.email") + ':</b> <a href="mailto:' + c.email + '">' + c.email + "</a></p>" +
+      '<p><b>' + t("ct.office") + ':</b> ' + pickLang(c.office) + "</p>" +
+      '<p><b>' + t("ct.hubs") + ':</b> ' + pickLang(c.hubs) + "</p>" +
+      '<p><b>' + t("ct.hours") + ':</b> ' + pickLang(c.hours) + "</p>";
+  }
+  const foot = document.getElementById("footer-contact");
+  if (foot) {
+    foot.innerHTML =
+      '<p>📞 <a href="tel:+8809612000003">' + c.hotline + "</a></p>" +
+      '<p>🚨 <a href="tel:+8801700000022">' + c.emergency + "</a></p>" +
+      '<p>✉️ <a href="mailto:' + c.email + '">' + c.email + "</a></p>" +
+      '<p class="footer-address">📍 ' + pickLang(c.office) + "</p>" +
+      '<p class="footer-address">' + t("footer.hubs") + ": " + pickLang(c.hubs) + "</p>";
+  }
 }
 
 /* ---------- ফর্মের অপশন ---------- */
@@ -862,6 +1272,7 @@ function renderListings() {
   const list = all.filter(l => (!q || (l.title + " " + l.loc + " " + l.cat).toLowerCase().includes(q)) && (!cat || l.cat === cat) && (!loc || l.loc === loc));
   if (!list.length) {
     grid.innerHTML = `<p class="lead">${t("market.empty")}</p>`;
+    refreshCarousel("listing-grid", "listing-dots");
     return;
   }
   grid.innerHTML = list.map(l => `
@@ -892,6 +1303,7 @@ function renderListings() {
       if (l) onBuy(l);
     });
   });
+  refreshCarousel("listing-grid", "listing-dots");
 }
 function marketImage(cat) {
   if (/চিংড়ি|Shrimp/i.test(cat)) return "assets/project-shrimp-2.webp";
@@ -1264,6 +1676,32 @@ document.addEventListener("DOMContentLoaded", () => {
       description: document.getElementById("sell-desc").value.trim(),
       status: "active"
     }).then(ok => { if (ok) setTimeout(loadListings, 800); });
+  });
+
+  // ---------- নতুন সেকশন: ক্যারোসেল বোতাম, ব্লগ ফিল্টার, যোগাযোগ ফর্ম ----------
+  wireCarouselBtns("project-grid", "project-prev", "project-next");
+  wireCarouselBtns("stock-grid", "stock-prev", "stock-next");
+  wireCarouselBtns("upcoming-grid", "upcoming-prev", "upcoming-next");
+  wireCarouselBtns("listing-grid", "listing-prev", "listing-next");
+  const blogSearch = document.getElementById("blog-search");
+  if (blogSearch) blogSearch.addEventListener("input", () => { blogQuery = blogSearch.value.trim(); renderBlog(); });
+  document.querySelectorAll("#blog-chips .chip-btn").forEach(c => {
+    c.addEventListener("click", () => { blogCat = c.dataset.cat; renderBlog(); });
+  });
+  const contactForm = document.getElementById("form-contact");
+  if (contactForm) contactForm.addEventListener("submit", e => {
+    e.preventDefault();
+    const url = buildContactMailto(
+      document.getElementById("ct-name").value.trim(),
+      document.getElementById("ct-phone").value.trim(),
+      document.getElementById("ct-msg").value.trim()
+    );
+    window.location.href = url;
+  });
+  const sellCtaFarmer = document.getElementById("sell-cta-farmer");
+  if (sellCtaFarmer) sellCtaFarmer.addEventListener("click", () => {
+    showTab("farmer");
+    document.getElementById("join").scrollIntoView?.({ behavior: "smooth" });
   });
 
   // ---------- সেশন + বাজারের তালিকা ----------

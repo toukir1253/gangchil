@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -29,9 +29,12 @@
     <nav>
       <a href="#how" data-i18n="nav.how">How it works</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#upcoming" data-i18n="nav.upcoming">Upcoming catch</a>
       <a href="#marketplace" data-i18n="nav.market">Marketplace</a>
       <a href="#profit" data-i18n="nav.profit">Profit share</a>
       <a href="#verify" data-i18n="nav.verify">Verification</a>
+      <a href="#blog" data-i18n="nav.blog">Blog</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Language">
       <button type="button" id="lang-btn">বাংলা</button>
@@ -119,10 +122,118 @@
       <h2 data-i18n="proj.title">Which project will you invest in?</h2>
       <p class="lead" data-i18n="proj.sub">Every project is separate — pick the one you like and invest in it. The profit % is approximate, not fixed.</p>
     </div>
-    <div class="cards" id="project-grid"><!-- filled from data.js --></div>
+    <div class="carousel-wrap">
+      <div class="cards carousel" id="project-grid"><!-- filled from data.js --></div>
+      <div class="carousel-nav">
+        <button type="button" class="car-btn" id="project-prev" aria-label="Previous">‹</button>
+        <div class="car-dots" id="project-dots"></div>
+        <button type="button" class="car-btn" id="project-next" aria-label="Next">›</button>
+      </div>
+    </div>
   </div>
 </section>
 
+
+
+<!-- ============ Upcoming catch ============ -->
+<section id="upcoming">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="up.eyebrow">Upcoming catch</span>
+      <h2 data-i18n="up.title">The next catch — book in advance</h2>
+      <p class="lead" data-i18n="up.sub">Caught with the tides — book early to reserve your share.</p>
+      <p class="demo-note" data-i18n="up.note">Dates and booking rates are subject to the owner's confirmation.</p>
+    </div>
+    <div class="carousel-wrap">
+      <div class="cards carousel" id="upcoming-grid"><!-- filled from data.js --></div>
+      <div class="carousel-nav">
+        <button type="button" class="car-btn" id="upcoming-prev" aria-label="Previous">‹</button>
+        <div class="car-dots" id="upcoming-dots"></div>
+        <button type="button" class="car-btn" id="upcoming-next" aria-label="Next">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Marketplace ============ -->
+<section id="marketplace" class="market">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="market.eyebrow">Buy &amp; sell</span>
+      <h2 data-i18n="market.title">Gangchil Marketplace</h2>
+      <p class="lead" data-i18n="market.sub">Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.</p>
+      <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">Sell a product</button>
+      <div class="market-filters">
+        <input id="market-search" type="search" data-i18n-ph="market.searchPh" placeholder="Search by product name or place" aria-label="Search products">
+        <select id="market-category" aria-label="Category"><option value="" data-i18n="market.allCat">All categories</option></select>
+        <select id="market-location" aria-label="Location"><option value="" data-i18n="market.allLoc">All locations</option></select>
+      </div>
+      <p class="demo-note" id="market-demo-note" data-i18n="market.demoNote">Demo listings — real products will appear here.</p>
+      <p class="form-err" id="sell-note" role="alert"></p>
+    </div>
+    <h3 class="sub-head" data-i18n="stock.title">Fresh fish stock — available now</h3>
+    <p class="lead sub-lead" data-i18n="stock.sub">Gangchil's own stock — straight from the ghat and the farm. Price per kg.</p>
+    <div class="carousel-wrap">
+      <div class="cards carousel" id="stock-grid"><!-- filled from data.js --></div>
+      <div class="carousel-nav">
+        <button type="button" class="car-btn" id="stock-prev" aria-label="Previous">‹</button>
+        <div class="car-dots" id="stock-dots"></div>
+        <button type="button" class="car-btn" id="stock-next" aria-label="Next">›</button>
+      </div>
+    </div>
+    <h3 class="sub-head" data-i18n="stock.farmTitle">Farm products</h3>
+    <div class="carousel-wrap">
+      <div class="cards carousel" id="listing-grid"><!-- filled from Supabase, demo fallback from data.js --></div>
+      <div class="carousel-nav">
+        <button type="button" class="car-btn" id="listing-prev" aria-label="Previous">‹</button>
+        <div class="car-dots" id="listing-dots"></div>
+        <button type="button" class="car-btn" id="listing-next" aria-label="Next">›</button>
+      </div>
+    </div>
+    <div class="demand-callout">
+      <div>
+        <h3 data-i18n="demand.title">Can't find what you're looking for?</h3>
+        <p data-i18n="demand.text">Tell us the fish, the grade and the quantity you need — we'll find it for you. For restaurants and institutions.</p>
+      </div>
+      <a class="btn btn-green" href="#marketplace" data-i18n="demand.btn">Tell us what you need</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ Sell CTA ============ -->
+<section class="sell-cta dark-band">
+  <div class="wrap">
+    <div class="center">
+      <h2 data-i18n="sellCta.title">Want to sell your fish or produce?</h2>
+      <p class="lead" data-i18n="sellCta.sub">Farmer or fisher — fair price, fast transport and on-time payment are Gangchil's job.</p>
+    </div>
+    <div class="sell-points">
+      <div class="sell-point"><h3 data-i18n="sellCta.p1t">Fair price</h3><p data-i18n="sellCta.p1d">Your product is priced at a transparent market rate.</p></div>
+      <div class="sell-point"><h3 data-i18n="sellCta.p2t">Fast transport</h3><p data-i18n="sellCta.p2d">Picked up from the ghat in the cold chain — stays fresh.</p></div>
+      <div class="sell-point"><h3 data-i18n="sellCta.p3t">On-time payment</h3><p data-i18n="sellCta.p3d">No pending dues — fast, secure payment.</p></div>
+    </div>
+    <div class="center sell-cta-btns">
+      <button type="button" class="btn btn-green" id="sell-cta-farmer" data-i18n="sellCta.btn1">Tell us about your fish to sell</button>
+      <a class="btn btn-ghost btn-light" href="#contact" data-i18n="sellCta.btn2">Talk to the procurement team</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ Operations ============ -->
+<section id="operations">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="ops.eyebrow">How we work</span>
+      <h2 data-i18n="ops.title">From the farmer to the consumer — we do everything</h2>
+      <p class="lead" data-i18n="ops.sub">Fish, shrimp, mango, vegetables, chicken, cattle, paddy — whatever it is, every step is in Gangchil's hands.</p>
+    </div>
+    <div class="ops-chain" id="ops-chain"><!-- filled from data.js --></div>
+    <h3 class="sub-head" data-i18n="ops.areasTitle">Our work areas</h3>
+    <div class="cards ops-areas" id="ops-areas"><!-- filled from data.js --></div>
+  </div>
+</section>
 
 <!-- ============ Investor experience demo ============ -->
 <section id="investor-demo" class="investor-demo">
@@ -163,7 +274,7 @@
       </svg>
       <div class="split-legend">
         <div><span class="dot dot-green"></span> <b data-i18n="split.farmer">Farmer</b> — <span data-pct="60">60%</span></div>
-        <div><span class="dot dot-blue"></span> <b data-i18n="split.investor">Investor</b> — <span data-pct="25">25%</span></div>
+        <div><span class="dot dot-accent"></span> <b data-i18n="split.investor">Investor</b> — <span data-pct="25">25%</span></div>
         <div><span class="dot dot-gold"></span> <b data-i18n="split.platform">Gangchil</b> — <span data-pct="15">15%</span></div>
       </div>
       <div class="note-box" data-i18n="split.note">The investor's 25% means 25% of the project's actual profit — it is not a fixed return. Whatever profit the project makes, the investor gets 25% of it. Less profit means a smaller payout.</div>
@@ -183,26 +294,6 @@
   </div>
 </section>
 
-<!-- ============ Marketplace ============ -->
-<section id="marketplace" class="market">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow" data-i18n="market.eyebrow">Buy &amp; sell</span>
-      <h2 data-i18n="market.title">Gangchil Marketplace</h2>
-      <p class="lead" data-i18n="market.sub">Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.</p>
-      <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">Sell a product</button>
-      <div class="market-filters">
-        <input id="market-search" type="search" data-i18n-ph="market.searchPh" placeholder="Search by product name or place" aria-label="Search products">
-        <select id="market-category" aria-label="Category"><option value="" data-i18n="market.allCat">All categories</option></select>
-        <select id="market-location" aria-label="Location"><option value="" data-i18n="market.allLoc">All locations</option></select>
-      </div>
-      <p class="demo-note" id="market-demo-note" data-i18n="market.demoNote">Demo listings — real products will appear here.</p>
-      <p class="form-err" id="sell-note" role="alert"></p>
-    </div>
-    <div class="cards" id="listing-grid"><!-- filled from Supabase, demo fallback from data.js --></div>
-  </div>
-</section>
-
 <!-- ============ Transparency dashboard ============ -->
 <section class="stats-band">
   <div class="wrap center">
@@ -215,6 +306,26 @@
       <div class="stat"><b id="stat-projects">6</b><span data-i18n="stats.projects">Projects</span></div>
     </div>
     <p class="stats-note" data-i18n="stats.note">Numbers are updated regularly.</p>
+  </div>
+</section>
+
+
+<!-- ============ Mission / About ============ -->
+<section id="mission" class="tint">
+  <div class="wrap">
+    <div class="mission-in">
+      <img src="assets/mission-fishers.webp" alt="Fishermen hauling nets at sunset" loading="lazy">
+      <div>
+        <span class="eyebrow" data-i18n="mis.eyebrow">Our mission</span>
+        <h2 data-i18n="mis.title">Why Gangchil</h2>
+        <ol class="mission-list">
+          <li><span class="mis-num" data-num="1">1</span><b data-i18n="mis.1t">Fair recognition for farmers and fishers</b><p data-i18n="mis.1d">We source directly from farmers and fishers, with no middlemen — they get the right price for their work.</p></li>
+          <li><span class="mis-num" data-num="2">2</span><b data-i18n="mis.2t">A transparent supply chain</b><p data-i18n="mis.2d">Nothing hidden — open grading, open prices, open accounts.</p></li>
+          <li><span class="mis-num" data-num="3">3</span><b data-i18n="mis.3t">Cold-chain assurance</b><p data-i18n="mis.3d">Fish is kept on ice at the right temperature — no harmful chemicals.</p></li>
+        </ol>
+        <span class="preservative-badge" data-i18n="mis.badge">100% preservative-free</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -252,6 +363,65 @@
         <h3 data-i18n="verify.5t">Monthly updates</h3>
         <p data-i18n="verify.5d">Monthly WhatsApp updates, and the website updated regularly.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="faq.eyebrow">Questions &amp; answers</span>
+      <h2 data-i18n="faq.title">Questions? Here are the answers</h2>
+    </div>
+    <div class="faq-list" id="faq-list"><!-- filled from data.js --></div>
+  </div>
+</section>
+
+
+<!-- ============ Blog ============ -->
+<section id="blog" class="tint">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="blog.eyebrow">Blog</span>
+      <h2 data-i18n="blog.title">Good to know — about fish and farms</h2>
+      <p class="lead" data-i18n="blog.sub">Short guides — telling fresh fish, the cold chain, storing dried fish.</p>
+    </div>
+    <div class="blog-tools">
+      <input id="blog-search" type="search" data-i18n-ph="blog.searchPh" placeholder="Search the blog…" aria-label="Search the blog">
+      <div class="chip-row" id="blog-chips">
+        <button type="button" class="chip-btn active" data-cat="" data-i18n="blog.all">All</button>
+        <button type="button" class="chip-btn" data-cat="coldchain" data-i18n="blog.cat.coldchain">Cold chain</button>
+        <button type="button" class="chip-btn" data-cat="hilsa" data-i18n="blog.cat.hilsa">Hilsa</button>
+        <button type="button" class="chip-btn" data-cat="guide" data-i18n="blog.cat.guide">Buying guide</button>
+        <button type="button" class="chip-btn" data-cat="logistics" data-i18n="blog.cat.logistics">Logistics</button>
+        <button type="button" class="chip-btn" data-cat="dried" data-i18n="blog.cat.dried">Dried fish</button>
+      </div>
+    </div>
+    <div class="cards" id="blog-grid"><!-- filled from data.js --></div>
+  </div>
+</section>
+
+
+<!-- ============ Contact ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="ct.eyebrow">Contact</span>
+      <h2 data-i18n="ct.title">Talk to us</h2>
+      <p class="lead" data-i18n="ct.sub">Orders, bookings or any question — call, email, or write in the form below.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card" id="contact-card"><!-- filled from data.js --></div>
+      <form class="contact-form" id="form-contact">
+        <h3 data-i18n="ct.formTitle">Send a message</h3>
+        <div class="field"><label for="ct-name" data-i18n="ct.name">Your name</label><input id="ct-name" type="text" required data-i18n-ph="ct.namePh" placeholder="Enter your name"></div>
+        <div class="field"><label for="ct-phone" data-i18n="ct.phone">Mobile number</label><input id="ct-phone" type="tel" required data-i18n-ph="ct.phonePh" placeholder="e.g. 01XXXXXXXXX"></div>
+        <div class="field"><label for="ct-msg" data-i18n="ct.msg">Message</label><textarea id="ct-msg" rows="4" required data-i18n-ph="ct.msgPh" placeholder="Write your message"></textarea></div>
+        <button class="btn btn-green btn-block" type="submit" data-i18n="ct.send">Open in your mail app</button>
+        <p class="demo-note" data-i18n="ct.note">Tapping send opens your mail app — the message goes to info@gangchill.com.</p>
+      </form>
     </div>
   </div>
 </section>
@@ -344,23 +514,38 @@
   </div>
 </section>
 
-<!-- ============ CEO ============ -->
-<section class="ceo">
+
+<!-- ============ Leadership ============ -->
+<section id="team" class="team dark-band">
   <div class="wrap">
-    <div class="ceo-in">
-      <img src="assets/ceo-suit.webp" alt="Toukir Ahmed — Founder & CEO, Gangchil" loading="lazy">
-      <div>
-        <span class="eyebrow" data-i18n="ceo.eyebrow">About us</span>
-        <h2 data-i18n="ceo.title">The person behind Gangchil</h2>
-        <h3 class="ceo-name" data-i18n="ceo.name">Toukir Ahmed</h3>
-        <p class="ceo-role" data-i18n="ceo.role">Founder &amp; CEO, Gangchil</p>
-        <blockquote data-i18n="ceo.quote">“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”</blockquote>
-        <p data-i18n="ceo.text">Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.</p>
+    <div class="center">
+      <span class="eyebrow" data-i18n="team.eyebrow">Leadership</span>
+      <h2 data-i18n="team.title">The people behind Gangchil</h2>
+      <p class="lead" data-i18n="team.sub">Three people run Gangchil together — the CEO, the CMO and the Director.</p>
+    </div>
+    <div class="team-grid">
+      <article class="team-card">
+        <img src="assets/team-saif.webp" alt="Shafikul Alam Saif — Chief Executive Officer (CEO), Gangchil" loading="lazy">
+        <h3 data-i18n="team.saifName">Shafikul Alam Saif</h3>
+        <p class="team-role" data-i18n="team.saifRole">Chief Executive Officer (CEO)</p>
+      </article>
+      <article class="team-card">
+        <div class="team-avatar" aria-hidden="true">R</div>
+        <h3 data-i18n="team.rubayetName">Rubayet</h3>
+        <p class="team-role" data-i18n="team.rubayetRole">Chief Marketing Officer (CMO)</p>
+        <p class="team-note" data-i18n="team.photoSoon">Photo coming soon</p>
+      </article>
+      <article class="team-card">
+        <img src="assets/ceo-suit.webp" alt="Toukir Ahmed — Director, Gangchil" loading="lazy">
+        <h3 data-i18n="team.toukirName">Toukir Ahmed</h3>
+        <p class="team-role" data-i18n="team.toukirRole">Director</p>
+        <blockquote data-i18n="team.toukirQuote">“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”</blockquote>
+        <p class="team-text" data-i18n="team.toukirText">Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.</p>
         <div class="contact">
           <a href="tel:+8801909787087">📞 01909-787087</a>
           <a href="mailto:abut00432@gmail.com">✉️ abut00432@gmail.com</a>
         </div>
-      </div>
+      </article>
     </div>
   </div>
 </section>
@@ -378,21 +563,23 @@
       </div>
       <div>
         <h3 class="footer-heading" data-i18n="footer.contact">Contact</h3>
-        <p>📞 <a href="tel:+8801909787087">01909-787087</a></p>
-        <p>✉️ <a href="mailto:abut00432@gmail.com">abut00432@gmail.com</a></p>
-        <p class="footer-address" data-i18n="footer.address">📍 Satkhira, Bangladesh</p>
+        <div id="footer-contact"><!-- filled from data.js --></div>
       </div>
       <div>
         <h3 class="footer-heading" data-i18n="footer.quick">Quick links</h3>
         <ul class="footer-quick">
           <li><a href="#how" data-i18n="nav.how">How it works</a></li>
           <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#upcoming" data-i18n="nav.upcoming">Upcoming catch</a></li>
           <li><a href="#marketplace" data-i18n="nav.market">Marketplace</a></li>
+          <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
           <li><a href="#verify" data-i18n="nav.verify">Verification</a></li>
           <li><a href="#join" data-i18n="nav.join">Join</a></li>
         </ul>
       </div>
     </div>
+    <div class="chain-strip" data-i18n="footer.chain">Farm &amp; gher → Collection → Cold chain → Market → Profit share</div>
     <p class="copy" data-i18n="footer.rights">© 2026 Gangchil — All rights reserved</p>
     <p class="footer-links"><a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a> · <a href="terms.html" data-i18n="footer.terms">Terms</a></p>
   </div>
@@ -538,8 +725,17 @@
   </div>
 </div>
 
+
+<!-- ============ Blog article modal ============ -->
+<div class="modal-backdrop" id="blog-modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button type="button" class="modal-close" data-close="blog-modal" aria-label="Close">×</button>
+    <div id="blog-modal-body"></div>
+  </div>
+</div>
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="data.js?v=9"></script>
-<script src="script.js?v=12"></script>
+<script src="data.js?v=10"></script>
+<script src="script.js?v=13"></script>
 </body>
 </html>
