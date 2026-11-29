@@ -1100,7 +1100,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (menu && !menu.contains(e.target)) closeProfileMenu();
   });
   const profileJoin = document.getElementById("profile-join");
-  if (profileJoin) profileJoin.addEventListener("click", () => { closeProfileMenu(); location.hash = "#join"; });
+  if (profileJoin) profileJoin.addEventListener("click", () => { closeProfileMenu(); document.getElementById("join").scrollIntoView?.({ behavior: "smooth" }); location.hash = "#join"; });
   const profileLogin = document.getElementById("profile-login");
   if (profileLogin) profileLogin.addEventListener("click", () => { closeProfileMenu(); openAuth("login"); });
   const profileSignup = document.getElementById("profile-signup");
