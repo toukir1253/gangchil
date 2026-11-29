@@ -42,6 +42,7 @@ const I18N = {
     "split.farmer": "খামারী",
     "split.investor": "ইনভেস্টর",
     "split.platform": "গাংচিল",
+    "split.donutCenter": "লাভের ভাগ",
     "split.note": "ইনভেস্টরের ২৫% মানে প্রজেক্টের আসল লাভের ২৫% — এটা নির্দিষ্ট কোনো রিটার্ন নয়। প্রজেক্টে যত লাভ হবে, তার ২৫% ইনভেস্টর পাবেন। লাভ কম হলে পাওনাও কম হবে।",
     "split.loss": "প্রজেক্টে লস হলে ইনভেস্টর আর গাংচিল বহন করবে — খামারী নয়।",
     "proj.eyebrow": "আমাদের প্রজেক্ট",
@@ -249,6 +250,7 @@ const I18N = {
     "split.farmer": "Farmer",
     "split.investor": "Investor",
     "split.platform": "Gangchil",
+    "split.donutCenter": "Profit share",
     "split.note": "The investor's 25% means 25% of the project's actual profit — it is not a fixed return. Whatever profit the project makes, the investor gets 25% of it. Less profit means a smaller payout.",
     "split.loss": "If a project makes a loss, the investor and Gangchil bear it — not the farmer.",
     "proj.eyebrow": "Our projects",
@@ -502,6 +504,25 @@ function renderTransparency() {
 }
 
 
+/* ---------- হালকা ফেইড-ইন (শুধু স্ক্রলে) ---------- */
+let fadeObserver = null;
+function watchFadeIns() {
+  document.querySelectorAll("main section, footer").forEach(el => el.classList.add("fade-in"));
+  const els = document.querySelectorAll(".fade-in:not(.visible):not([data-fade-watched])");
+  if (!("IntersectionObserver" in window)) {
+    els.forEach(el => el.classList.add("visible"));
+    return;
+  }
+  if (!fadeObserver) {
+    fadeObserver = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add("visible"); fadeObserver.unobserve(en.target); }
+      });
+    }, { threshold: 0.1 });
+  }
+  els.forEach(el => { el.dataset.fadeWatched = "1"; fadeObserver.observe(el); });
+}
+
 /* ---------- ভাষা প্রয়োগ ---------- */
 function applyLang() {
   document.documentElement.lang = lang === "bn" ? "bn" : "en";
@@ -531,6 +552,7 @@ function applyLang() {
   if (openListing) openListingDetail(openListing);
   // প্রজেক্টের বিস্তারিত মোডাল খোলা থাকলে নতুন ভাষায় আবার দেখাবে
   if (openProjectId) renderProjectModal(openProjectId);
+  watchFadeIns();
   try { localStorage.setItem("gangchil-lang", lang); } catch (e) {}
 }
 
@@ -574,7 +596,7 @@ function renderProjects() {
     const desc = p.desc[lang];
     const ret = fmtNum(p.ret[0]) + "–" + fmtNum(p.ret[1]) + "%";
     return `
-    <article class="card">
+    <article class="card fade-in">
       <img src="${p.img}" alt="${name}" loading="lazy">
       <div class="card-body">
         <h3>${name}</h3>
@@ -633,7 +655,7 @@ function openModal(id) {
   if (!m) return;
   m.classList.add("open");
   m.setAttribute("aria-hidden", "false");
-  document.body.style.overflow = "hidden";
+  document.body.classList.add("modal-open");
 }
 function closeModal(id) {
   const m = document.getElementById(id);
@@ -642,14 +664,14 @@ function closeModal(id) {
   m.setAttribute("aria-hidden", "true");
   if (id === "project-modal") openProjectId = null;
   if (id === "listing-modal") openListing = null;
-  if (!document.querySelector(".modal-backdrop.open")) document.body.style.overflow = "";
+  if (!document.querySelector(".modal-backdrop.open")) document.body.classList.remove("modal-open");
 }
 function closeAllModals() {
   document.querySelectorAll(".modal-backdrop.open").forEach(m => {
     m.classList.remove("open");
     m.setAttribute("aria-hidden", "true");
   });
-  document.body.style.overflow = "";
+  document.body.classList.remove("modal-open");
 }
 
 /* ---------- প্রজেক্টের বিস্তারিত মোডাল ---------- */
@@ -672,7 +694,7 @@ function renderProjectModal(id) {
     <h4>${t("proj.sampleIO")}</h4>
     <p>${t("proj.sampleBudget")} ${money(p.budgetLakh * 100000)}; ${t("proj.sampleSales")} ${money(p.budgetLakh * 100000 * plan.sales / 100)}; ${t("proj.sampleCost")} ${money(p.budgetLakh * 100000 * plan.expense / 100)}; ${t("proj.sampleNet")} ${money(p.budgetLakh * 100000 * (plan.sales - plan.expense) / 100)}${sep}${t("proj.sampleIOTxt")}</p>` : "";
   body.innerHTML = `
-    <img class="modal-img" src="${p.img}" alt="${p.name[lang]}">
+    <img class="modal-img" src="${p.img}" alt="${p.name[lang]}" loading="lazy">
     <h3>${p.name[lang]}</h3>
     <p class="desc">${p.desc[lang]}</p>
     <p><span class="demo-badge">${t("proj.dDemo")}</span></p>
@@ -691,7 +713,7 @@ function renderProjectModal(id) {
     <h4>${t("proj.dFarmer")}</h4>
     <p>${d.farmer}</p>
     <div class="note-box">${t("proj.dSplit")}</div>
-    <button class="btn btn-green" style="width:100%; margin-top:16px;" data-invest="${p.id}">${t("proj.invest")}</button>`;
+    <button class="btn btn-green btn-block btn-spaced" data-invest="${p.id}">${t("proj.invest")}</button>`;
   body.querySelector("[data-invest]").addEventListener("click", () => {
     closeAllModals();
     showTab("investor");
@@ -734,7 +756,7 @@ function renderListings() {
   if (!grid) return;
   const all = currentListings.length ? currentListings : GANGCHIL_DATA.marketDemo.map(normalizeListing);
   const isDemo = !currentListings.length;
-  if (note) note.style.display = isDemo ? "" : "none";
+  if (note) note.classList.toggle("hidden", !isDemo);
   // ফিল্টার সিলেক্টগুলো বর্তমান ভাষায় আবার সাজানো (আগের বাছাই ধরে রেখে)
   const cs = document.getElementById("market-category");
   const ls = document.getElementById("market-location");
@@ -755,7 +777,7 @@ function renderListings() {
     return;
   }
   grid.innerHTML = list.map(l => `
-    <article class="card listing-card">
+    <article class="card listing-card fade-in">
       <img src="${l.image || marketImage(l.cat)}" alt="${l.title}" loading="lazy">
       <div class="card-body">
         <span class="chip listing-cat">${l.cat}</span>
@@ -784,19 +806,19 @@ function renderListings() {
   });
 }
 function marketImage(cat) {
-  if (/চিংড়ি|Shrimp/i.test(cat)) return "assets/project-shrimp-2.jpg";
-  if (/গরু|Cattle/i.test(cat)) return "assets/project-cow-goat-2.jpg";
-  if (/মুরগি|Chicken/i.test(cat)) return "assets/project-chicken-2.jpg";
-  if (/আম|Mango/i.test(cat)) return "assets/project-mango-2.jpg";
-  if (/সবজি|Vegetable/i.test(cat)) return "assets/project-vegetables.jpg";
-  return "assets/project-agriculture.jpg";
+  if (/চিংড়ি|Shrimp/i.test(cat)) return "assets/project-shrimp-2.webp";
+  if (/গরু|Cattle/i.test(cat)) return "assets/project-cow-goat-2.webp";
+  if (/মুরগি|Chicken/i.test(cat)) return "assets/project-chicken-2.webp";
+  if (/আম|Mango/i.test(cat)) return "assets/project-mango-2.webp";
+  if (/সবজি|Vegetable/i.test(cat)) return "assets/project-vegetables.webp";
+  return "assets/project-agriculture.webp";
 }
 let openListing = null;
 function openListingDetail(l) {
   const body = document.getElementById("listing-modal-body");
   if (!body) return;
   openListing = l;
-  body.innerHTML = '<img class="modal-img" src="' + (l.image || marketImage(l.cat)) + '" alt="' + l.title + '"><span class="chip">' + l.cat + '</span><h3>' + l.title + '</h3><div class="listing-meta"><div><small>' + t("market.price") + "</small><b>" + l.price + "</b></div><div><small>" + t("market.quantity") + "</small><b>" + l.qty + "</b></div><div><small>" + t("market.location") + "</small><b>" + l.loc + "</b></div><div><small>" + t("market.seller") + "</small><b>" + l.seller + '</b></div></div><p class="demo-note">' + t("market.listNote") + "</p>";
+  body.innerHTML = '<img class="modal-img" src="' + (l.image || marketImage(l.cat)) + '" alt="' + l.title + '" loading="lazy"><span class="chip">' + l.cat + '</span><h3>' + l.title + '</h3><div class="listing-meta"><div><small>' + t("market.price") + "</small><b>" + l.price + "</b></div><div><small>" + t("market.quantity") + "</small><b>" + l.qty + "</b></div><div><small>" + t("market.location") + "</small><b>" + l.loc + "</b></div><div><small>" + t("market.seller") + "</small><b>" + l.seller + '</b></div></div><p class="demo-note">' + t("market.listNote") + "</p>";
   openModal("listing-modal");
 }
 async function loadListings() {
@@ -839,8 +861,8 @@ function renderAuthArea() {
   const inn = document.getElementById("auth-logged-in");
   const chip = document.getElementById("user-chip");
   if (!out || !inn) return;
-  out.style.display = currentUser ? "none" : "";
-  inn.style.display = currentUser ? "" : "none";
+  out.classList.toggle("hidden", !!currentUser);
+  inn.classList.toggle("hidden", !currentUser);
   if (currentUser && chip) {
     chip.textContent = (currentUser.name || currentUser.email) + " · " + roleLabel(currentUser.role);
   }

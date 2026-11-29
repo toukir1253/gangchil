@@ -6,16 +6,16 @@
 <title>Gangchil — Farms and investment, one platform</title>
 <meta name="description" content="Gangchil — an agri-fintech platform. You invest, the farmer farms, and Gangchil takes care of everything. Shrimp gher, cow & goat, mango orchard, chicken, agriculture, vegetables — Satkhira.">
 <meta property="og:title" content="Gangchil — Farms and investment, one platform">
-<meta property="og:description" content="Gangchil — an agri-fintech platform. You invest, the farmer farms, and Gangchil takes care of everything.">
-<meta property="og:image" content="https://toukir1253.github.io/gangchil/assets/logo-full.jpg">
+<meta property="og:description" content="গাংচিল — কৃষি ফিনটেক প্ল্যাটফর্ম। আপনি ইনভেস্ট করবেন, খামারি খামার করবেন, আর সবকিছু দেখভাল করবে গাংচিল। চিংড়ির ঘের, গরু-ছাগল, আম বাগান, মুরগি, কৃষি, সবজি — সাতক্ষীরা।">
+<meta property="og:image" content="https://toukir1253.github.io/gangchil/assets/og-image.jpg">
 <meta property="og:url" content="https://toukir1253.github.io/gangchil/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -23,13 +23,13 @@
 <header>
   <div class="header-in">
     <a class="brand" href="#top">
-      <img src="assets/logo-icon.jpg" alt="Gangchil">
+      <img src="assets/logo-icon.png" alt="Gangchil">
       <span data-i18n="brand.name">Gangchil</span>
     </a>
     <nav>
+      <a href="#how" data-i18n="nav.how">How it works</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
       <a href="#marketplace" data-i18n="nav.market">Marketplace</a>
-      <a href="#how" data-i18n="nav.how">How it works</a>
       <a href="#profit" data-i18n="nav.profit">Profit share</a>
       <a href="#join" data-i18n="nav.join">Join</a>
     </nav>
@@ -41,7 +41,7 @@
         <button type="button" class="btn btn-ghost auth-btn" id="login-btn" data-i18n="auth.login">Login</button>
         <button type="button" class="btn btn-green auth-btn" id="signup-btn" data-i18n="auth.signup">Sign up</button>
       </span>
-      <span id="auth-logged-in" style="display:none">
+      <span id="auth-logged-in" class="hidden">
         <span class="user-chip" id="user-chip"></span>
         <button type="button" class="btn btn-ghost auth-btn" id="logout-btn" data-i18n="auth.logout">Logout</button>
       </span>
@@ -71,6 +71,34 @@
     <div class="hero-logo">
       <p class="tagline" data-i18n="hero.tagline">Invest in farms — share the harvest</p>
       <span class="start-badge" data-i18n="hero.start">All projects start: January 2027</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ How it works ============ -->
+<section id="how">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="how.eyebrow">How it works</span>
+      <h2 data-i18n="how.title">Three parties, one platform</h2>
+      <p class="lead" data-i18n="how.sub">Gangchil sits in the middle and organises everything — the investor provides the money, the farmer does the work, Gangchil looks after it all.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num" data-num="1">1</div>
+        <h3 data-i18n="how.1t">The investor invests</h3>
+        <p data-i18n="how.1d">Choose a project and invest. There is a written agreement with stamp.</p>
+      </div>
+      <div class="step">
+        <div class="num" data-num="2">2</div>
+        <h3 data-i18n="how.2t">The farmer farms</h3>
+        <p data-i18n="how.2d">The farmer works the land — shrimp, cattle, mango, chicken, paddy, vegetables. The farming stays in the farmer's hands.</p>
+      </div>
+      <div class="step">
+        <div class="num" data-num="3">3</div>
+        <h3 data-i18n="how.3t">Gangchil handles everything</h3>
+        <p data-i18n="how.3d">The platform delivers the money to the farmer, keeps the accounts, sends updates, and shares out the profit.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -107,56 +135,8 @@
   </div>
 </section>
 
-<!-- ============ Marketplace ============ -->
-<section id="marketplace" class="market">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow" data-i18n="market.eyebrow">Buy &amp; sell</span>
-      <h2 data-i18n="market.title">Gangchil Marketplace</h2>
-      <p class="lead" data-i18n="market.sub">Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.</p>
-      <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">Sell a product</button>
-      <div class="market-filters">
-        <input id="market-search" type="search" data-i18n-ph="market.searchPh" placeholder="Search by product name or place" aria-label="Search products">
-        <select id="market-category" aria-label="Category"><option value="" data-i18n="market.allCat">All categories</option></select>
-        <select id="market-location" aria-label="Location"><option value="" data-i18n="market.allLoc">All locations</option></select>
-      </div>
-      <p class="demo-note" id="market-demo-note" data-i18n="market.demoNote">Demo listings — real products will appear here.</p>
-      <p class="form-err" id="sell-note" role="alert"></p>
-    </div>
-    <div class="cards" id="listing-grid"><!-- filled from Supabase, demo fallback from data.js --></div>
-  </div>
-</section>
-
-<!-- ============ How it works ============ -->
-<section id="how">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow" data-i18n="how.eyebrow">How it works</span>
-      <h2 data-i18n="how.title">Three parties, one platform</h2>
-      <p class="lead" data-i18n="how.sub">Gangchil sits in the middle and organises everything — the investor provides the money, the farmer does the work, Gangchil looks after it all.</p>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <div class="num" data-num="1">1</div>
-        <h3 data-i18n="how.1t">The investor invests</h3>
-        <p data-i18n="how.1d">Choose a project and invest. There is a written agreement with stamp.</p>
-      </div>
-      <div class="step">
-        <div class="num" data-num="2">2</div>
-        <h3 data-i18n="how.2t">The farmer farms</h3>
-        <p data-i18n="how.2d">The farmer works the land — shrimp, cattle, mango, chicken, paddy, vegetables. The farming stays in the farmer's hands.</p>
-      </div>
-      <div class="step">
-        <div class="num" data-num="3">3</div>
-        <h3 data-i18n="how.3t">Gangchil handles everything</h3>
-        <p data-i18n="how.3d">The platform delivers the money to the farmer, keeps the accounts, sends updates, and shares out the profit.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ Profit share ============ -->
-<section id="profit" style="background: rgba(244,250,245,0.45);">
+<section id="profit" class="tint">
   <div class="wrap">
     <div class="center">
       <span class="eyebrow" data-i18n="split.eyebrow">Profit share</span>
@@ -164,11 +144,15 @@
       <p class="lead" data-i18n="split.sub">A project's profit is split three ways — the biggest share goes to the farmer.</p>
     </div>
     <div class="split-wrap">
-      <div class="split-bar" role="img" aria-label="Farmer 60%, Investor 25%, Gangchil 15%">
-        <div class="split-farmer" data-pct="60">60%</div>
-        <div class="split-investor" data-pct="25">25%</div>
-        <div class="split-platform" data-pct="15">15%</div>
-      </div>
+      <svg class="donut" viewBox="0 0 200 200" role="img" aria-label="Farmer 60%, Investor 25%, Gangchil 15%">
+        <circle class="donut-bg" cx="100" cy="100" r="80"></circle>
+        <g transform="rotate(-90 100 100)">
+        <circle class="donut-seg seg-farmer" cx="100" cy="100" r="80" stroke-dasharray="301.6 201.1" stroke-dashoffset="0"></circle>
+        <circle class="donut-seg seg-investor" cx="100" cy="100" r="80" stroke-dasharray="125.7 377" stroke-dashoffset="-301.6"></circle>
+        <circle class="donut-seg seg-platform" cx="100" cy="100" r="80" stroke-dasharray="75.4 427.3" stroke-dashoffset="-427.3"></circle>
+        </g>
+        <text class="donut-center" x="100" y="100" data-i18n="split.donutCenter">Profit share</text>
+      </svg>
       <div class="split-legend">
         <div><span class="dot dot-green"></span> <b data-i18n="split.farmer">Farmer</b> — <span data-pct="60">60%</span></div>
         <div><span class="dot dot-blue"></span> <b data-i18n="split.investor">Investor</b> — <span data-pct="25">25%</span></div>
@@ -188,6 +172,26 @@
       <div class="risk-notes"><b data-i18n="calc.riskTitle">Risk and loss rules:</b> <span data-i18n="calc.risk">Sales can fall, disease or pests can strike, weather can turn, market prices can drop, and transport and storage costs can rise. If there is a loss, this profit-split formula shows no profit for any party; who bears which loss must be clear in the written agreement.</span></div>
     </div>
     </div>
+  </div>
+</section>
+
+<!-- ============ Marketplace ============ -->
+<section id="marketplace" class="market">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow" data-i18n="market.eyebrow">Buy &amp; sell</span>
+      <h2 data-i18n="market.title">Gangchil Marketplace</h2>
+      <p class="lead" data-i18n="market.sub">Farmers list their products here — shrimp, chicken, cattle, mango. Apply to buy what you need.</p>
+      <button class="btn btn-green" id="sell-btn" data-i18n="market.sell">Sell a product</button>
+      <div class="market-filters">
+        <input id="market-search" type="search" data-i18n-ph="market.searchPh" placeholder="Search by product name or place" aria-label="Search products">
+        <select id="market-category" aria-label="Category"><option value="" data-i18n="market.allCat">All categories</option></select>
+        <select id="market-location" aria-label="Location"><option value="" data-i18n="market.allLoc">All locations</option></select>
+      </div>
+      <p class="demo-note" id="market-demo-note" data-i18n="market.demoNote">Demo listings — real products will appear here.</p>
+      <p class="form-err" id="sell-note" role="alert"></p>
+    </div>
+    <div class="cards" id="listing-grid"><!-- filled from Supabase, demo fallback from data.js --></div>
   </div>
 </section>
 
@@ -232,7 +236,7 @@
 </section>
 
 <!-- ============ Join (forms) ============ -->
-<section id="join" style="background: rgba(244,250,245,0.45);">
+<section id="join" class="tint">
   <div class="wrap">
     <div class="center">
       <span class="eyebrow" data-i18n="join.eyebrow">Join</span>
@@ -263,7 +267,7 @@
           <label for="inv-amount" data-i18n="form.amount">How much will you invest</label>
           <input id="inv-amount" type="number" min="5000" required data-i18n-ph="form.amountPh" placeholder="e.g. 50000">
         </div>
-        <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+        <button class="btn btn-green btn-block" type="submit" data-i18n="form.submit">Submit</button>
         <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
         <div class="form-err" role="alert"></div>
       </form>
@@ -286,7 +290,7 @@
           <label for="farmer-land" data-i18n="form.land">Land size and location</label>
           <input id="farmer-land" type="text" required data-i18n-ph="form.landPh" placeholder="e.g. 2 bigha, Satkhira">
         </div>
-        <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+        <button class="btn btn-green btn-block" type="submit" data-i18n="form.submit">Submit</button>
         <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
         <div class="form-err" role="alert"></div>
       </form>
@@ -298,12 +302,12 @@
 <section class="ceo">
   <div class="wrap">
     <div class="ceo-in">
-      <img src="assets/ceo-suit.jpg" alt="Toukir Ahmed — Founder & CEO, Gangchil">
+      <img src="assets/ceo-suit.webp" alt="Toukir Ahmed — Founder & CEO, Gangchil" loading="lazy">
       <div>
         <span class="eyebrow" data-i18n="ceo.eyebrow">About us</span>
         <h2 data-i18n="ceo.title">The person behind Gangchil</h2>
-        <h3 style="margin-top:10px;" data-i18n="ceo.name">Toukir Ahmed</h3>
-        <p style="color: var(--muted);" data-i18n="ceo.role">Founder &amp; CEO, Gangchil</p>
+        <h3 class="ceo-name" data-i18n="ceo.name">Toukir Ahmed</h3>
+        <p class="ceo-role" data-i18n="ceo.role">Founder &amp; CEO, Gangchil</p>
         <blockquote data-i18n="ceo.quote">“A farmer's hard work and an investor's trust — Gangchil stands between the two and makes it work.”</blockquote>
         <p data-i18n="ceo.text">Gangchil has one goal — to carry the city investor's money to the village farmer, and to look after the profit share of both sides.</p>
         <div class="contact">
@@ -322,21 +326,23 @@
   <div class="wrap">
     <div class="footer-in">
       <div>
-        <img src="assets/logo-full.png" alt="Gangchil">
-        <p style="margin-top:12px; font-style: italic;" data-i18n="hero.tagline">Invest in farms — share the harvest</p>
-        <p style="margin-top:8px;" data-i18n="footer.about">Gangchil is an agri-fintech platform — it brings investors and farmers together in one place.</p>
+        <img src="assets/logo-full.png" alt="Gangchil" loading="lazy">
+        <p class="footer-tagline" data-i18n="hero.tagline">Invest in farms — share the harvest</p>
+        <p class="footer-about" data-i18n="footer.about">Gangchil is an agri-fintech platform — it brings investors and farmers together in one place.</p>
       </div>
       <div>
-        <h3 style="color:#fff; margin-bottom:10px;" data-i18n="footer.contact">Contact</h3>
+        <h3 class="footer-heading" data-i18n="footer.contact">Contact</h3>
         <p>📞 <a href="tel:+8801909787087">01909-787087</a></p>
         <p>✉️ <a href="mailto:abut00432@gmail.com">abut00432@gmail.com</a></p>
-        <p style="margin-top:10px;" data-i18n="footer.address">📍 Satkhira, Bangladesh</p>
+        <p class="footer-address" data-i18n="footer.address">📍 Satkhira, Bangladesh</p>
       </div>
     </div>
     <p class="copy" data-i18n="footer.rights">© 2026 Gangchil — All rights reserved</p>
     <p class="footer-links"><a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a> · <a href="terms.html" data-i18n="footer.terms">Terms</a></p>
   </div>
 </footer>
+
+<a class="btn btn-green sticky-join" href="#join" data-i18n="nav.join">Join</a>
 
 <!-- ============ Listing details modal ============ -->
 <div class="modal-backdrop" id="listing-modal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true"><button type="button" class="modal-close" data-close="listing-modal" aria-label="Close">×</button><div id="listing-modal-body"></div></div></div>
@@ -367,7 +373,7 @@
         <label for="login-password" data-i18n="auth.password">Password</label>
         <input id="login-password" type="password" required minlength="6" data-i18n-ph="auth.passwordPh" placeholder="Enter your password">
       </div>
-      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="auth.login">Login</button>
+      <button class="btn btn-green btn-block" type="submit" data-i18n="auth.login">Login</button>
       <div class="form-ok" data-i18n="form.ok">Thank you! We received your details. The Gangchil team will contact you soon.</div>
       <div class="form-err" role="alert"></div>
     </form>
@@ -392,7 +398,7 @@
           <label><input type="radio" name="role" value="farmer"><span><b data-i18n="auth.roleFarmer">Farmer</b><small data-i18n="auth.roleFarmerD">I want to sell products and farm</small></span></label>
         </div>
       </div>
-      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="auth.signup">Sign up</button>
+      <button class="btn btn-green btn-block" type="submit" data-i18n="auth.signup">Sign up</button>
       <div class="form-ok" role="alert"></div>
       <div class="form-err" role="alert"></div>
     </form>
@@ -423,7 +429,7 @@
         <label for="buy-msg" data-i18n="buy.msg">Message (optional)</label>
         <input id="buy-msg" type="text" data-i18n-ph="buy.msgPh" placeholder="Write anything for the seller">
       </div>
-      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+      <button class="btn btn-green btn-block" type="submit" data-i18n="form.submit">Submit</button>
       <div class="form-ok" data-i18n="buy.ok">Your buy request has been sent. The seller will contact you.</div>
       <div class="form-err" role="alert"></div>
     </form>
@@ -469,7 +475,7 @@
         <label for="sell-desc" data-i18n="sell.desc">Description</label>
         <input id="sell-desc" type="text" data-i18n-ph="sell.descPh" placeholder="Describe the product briefly">
       </div>
-      <button class="btn btn-green" type="submit" style="width:100%" data-i18n="form.submit">Submit</button>
+      <button class="btn btn-green btn-block" type="submit" data-i18n="form.submit">Submit</button>
       <div class="form-ok" data-i18n="sell.ok">Your product has been listed. Buyers will contact you.</div>
       <div class="form-err" role="alert"></div>
     </form>
@@ -477,7 +483,7 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="data.js?v=6"></script>
-<script src="script.js?v=7"></script>
+<script src="data.js?v=7"></script>
+<script src="script.js?v=8"></script>
 </body>
 </html>

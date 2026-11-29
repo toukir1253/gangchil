@@ -26,10 +26,10 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--ink);
   background-color: var(--cream);
-  background-image: url("assets/bg-gher-sunset.jpg");
+  background-image: url("assets/bg-gher-sunset.webp");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -106,7 +106,7 @@ nav a:hover { color: var(--blue); }
 .lang-toggle button {
   border: 0; background: transparent; padding: 6px 13px; cursor: pointer;
   font-family: inherit; font-size: 0.9rem; font-weight: 600; color: var(--muted);
-  min-height: 44px; display: inline-flex; align-items: center;
+  min-height: 48px; display: inline-flex; align-items: center;
 }
 .lang-toggle button.active { background: var(--green-deep); color: #fff; }
 @media (min-width: 760px) {
@@ -116,7 +116,8 @@ nav a:hover { color: var(--blue); }
 
 /* ---------- বোতাম ---------- */
 .btn {
-  display: inline-block; padding: 12px 22px; border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 12px 22px; border-radius: 999px;
   font-weight: 600; font-size: 1rem; cursor: pointer; border: 0;
   font-family: inherit; text-align: center;
 }
@@ -134,7 +135,7 @@ nav a:hover { color: var(--blue); }
 .hero {
   background:
     linear-gradient(180deg, rgba(0, 0, 0, 0.28) 0%, rgba(0, 0, 0, 0.10) 45%, rgba(0, 0, 0, 0.48) 100%),
-    url("assets/hero-shrimp.jpg") center center / cover no-repeat;
+    url("assets/hero-shrimp.webp") center center / cover no-repeat;
   padding: 52px 0 64px;
 }
 .hero-in { display: grid; gap: 32px; align-items: center; }
@@ -209,12 +210,15 @@ nav a:hover { color: var(--blue); }
 .step p { color: var(--muted); font-size: 0.97rem; }
 
 /* ---------- লাভের ভাগ ---------- */
-.split-wrap { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 28px 22px; box-shadow: var(--shadow); }
-.split-bar { display: flex; height: 46px; border-radius: 999px; overflow: hidden; margin: 18px 0 14px; }
-.split-bar div { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 0.95rem; }
-.split-farmer { background: var(--green); flex: 60; }
-.split-investor { background: var(--blue); flex: 25; }
-.split-platform { background: var(--gold); flex: 15; }
+.split-wrap { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 22px; box-shadow: var(--shadow); }
+/* ---------- লাভের ভাগ: ডোনাট চার্ট ---------- */
+.donut { display: block; width: 200px; height: 200px; margin: 18px auto 14px; }
+.donut-bg { fill: none; stroke: #e7eee8; stroke-width: 32; }
+.donut-seg { fill: none; stroke-width: 32; }
+.seg-farmer { stroke: var(--green); }
+.seg-investor { stroke: var(--blue); }
+.seg-platform { stroke: var(--gold); }
+.donut-center { fill: var(--green-deep); font-size: 1.05rem; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
 .split-legend { display: grid; gap: 8px; font-size: 0.97rem; }
 @media (min-width: 760px) { .split-legend { grid-template-columns: repeat(3, 1fr); } }
 .split-legend b { color: var(--green-deep); }
@@ -230,7 +234,7 @@ nav a:hover { color: var(--blue); }
 @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 960px) { .cards { grid-template-columns: 1fr 1fr 1fr; } }
 .card {
-  background: #fff; border: 1px solid var(--line); border-radius: 20px;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
   overflow: hidden; box-shadow: var(--shadow);
   display: flex; flex-direction: column;
 }
@@ -255,7 +259,7 @@ nav a:hover { color: var(--blue); }
 @media (min-width: 760px) { .terms-list { grid-template-columns: 1fr 1fr; } }
 .term {
   display: flex; gap: 12px; background: #fff; border: 1px solid var(--line);
-  border-radius: 14px; padding: 16px;
+  border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow);
 }
 .term .tick {
   flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%;
@@ -267,10 +271,10 @@ nav a:hover { color: var(--blue); }
 .pay-chips .chip { background: var(--green-soft); }
 
 /* ---------- ফর্ম ---------- */
-.join-card { background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); overflow: hidden; }
+.join-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 .tabs { display: flex; }
 .tabs button {
-  flex: 1; border: 0; background: var(--green-pale); padding: 15px;
+  flex: 1; border: 0; background: var(--green-pale); padding: 15px; min-height: 48px;
   font-family: inherit; font-size: 1.05rem; font-weight: 700; color: var(--muted); cursor: pointer;
 }
 .tabs button.active { background: #fff; color: var(--green-deep); }
@@ -341,7 +345,7 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 /* ---------- লগইন / সাইন আপ (হেডার) ---------- */
 .auth-area { display: flex; align-items: center; gap: 8px; }
 .auth-area > span { display: flex; align-items: center; gap: 8px; }
-.auth-btn { padding: 8px 14px; font-size: 0.9rem; min-height: 44px; display: inline-flex; align-items: center; }
+.auth-btn { padding: 8px 14px; font-size: 0.9rem; min-height: 48px; display: inline-flex; align-items: center; }
 .user-chip {
   font-size: 0.9rem; font-weight: 700; color: var(--green-deep);
   background: var(--green-soft); border: 1px solid var(--line);
@@ -373,7 +377,7 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 }
 .modal-backdrop.open { display: flex; }
 .modal {
-  position: relative; background: #fff; border-radius: 20px;
+  position: relative; background: #fff; border-radius: var(--radius);
   width: min(560px, 100%); padding: 26px 20px 22px; margin: auto 0;
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.25);
 }
@@ -382,7 +386,7 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .modal p { margin-bottom: 10px; }
 .modal-close {
   position: absolute; top: 10px; right: 12px; z-index: 2;
-  width: 44px; height: 44px; border: 0; border-radius: 50%;
+  width: 48px; height: 48px; border: 0; border-radius: 50%;
   background: var(--green-pale); color: var(--green-deep);
   font-size: 1.5rem; line-height: 1; cursor: pointer;
 }
@@ -409,7 +413,7 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 
 /* Investor journey, project plan, marketplace filtering and transparency demo */
 .investor-demo{background:rgba(244,250,245,.65)}
-.investor-panel,.transparency-calculator{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);max-width:850px;margin:0 auto}
+.investor-panel,.transparency-calculator{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);max-width:850px;margin:0 auto}
 .investor-panel h3,.transparency-calculator h3{margin:18px 0 10px}
 .progress-track{height:12px;border-radius:99px;background:#e7eee8;overflow:hidden;margin:12px 0}
 .progress-track span{display:block;height:100%;background:var(--green);border-radius:99px}
@@ -427,3 +431,34 @@ footer .copy { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #
 .risk-notes{background:#fff7e6;border:1px solid #efd9a8;color:#604b1d;padding:14px;border-radius:12px;margin-top:12px}
 .listing-card img{width:100%;height:180px;object-fit:cover}
 @media(max-width:520px){.investor-panel,.transparency-calculator{padding:16px}.progress-list li{font-size:.95rem}}
+
+/* ---------- ইনলাইন স্টাইলের বদলে ক্লাস ---------- */
+.hidden { display: none !important; }
+body.modal-open { overflow: hidden; }
+.tint { background: rgba(244, 250, 245, 0.45); }
+.btn-block { width: 100%; }
+.btn-spaced { margin-top: 16px; }
+.ceo-name { margin-top: 10px; }
+.ceo-role { color: var(--muted); }
+.footer-tagline { margin-top: 12px; font-style: italic; }
+.footer-about { margin-top: 8px; }
+.footer-heading { color: #fff; margin-bottom: 10px; }
+.footer-address { margin-top: 10px; }
+
+/* ---------- নিচে স্থির "যোগ দিন" বাটন (শুধু ফোনে) ---------- */
+.sticky-join { display: none; }
+@media (max-width: 759px) {
+  body { padding-bottom: 76px; }
+  .sticky-join {
+    display: inline-flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60;
+    box-shadow: 0 8px 24px rgba(20, 83, 45, 0.35);
+  }
+}
+
+/* ---------- হালকা ফেইড-ইন (শুধু স্ক্রলে) ---------- */
+.fade-in { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.fade-in.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .fade-in { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}

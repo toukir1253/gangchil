@@ -35,7 +35,7 @@ const GANGCHIL_DATA = {
   // details = প্রজেক্টের বিস্তারিত (ডেমো) — what / spend / steps / farmer
   projects: [
     {
-      id: "shrimp", img: "assets/project-shrimp-2.jpg",
+      id: "shrimp", img: "assets/project-shrimp-2.webp",
       budgetLakh: 20, months: 6, ret: [20, 30],
       name: { bn: "চিংড়ির ঘের", en: "Shrimp Gher" },
       desc: {
@@ -58,7 +58,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "cow-goat", img: "assets/project-cow-goat-2.jpg",
+      id: "cow-goat", img: "assets/project-cow-goat-2.webp",
       budgetLakh: 15, months: 12, ret: [20, 25],
       name: { bn: "গরু ও ছাগলের খামার", en: "Cow & Goat Farm" },
       desc: {
@@ -81,7 +81,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "mango", img: "assets/project-mango-2.jpg",
+      id: "mango", img: "assets/project-mango-2.webp",
       budgetLakh: 10, months: 12, ret: [18, 25],
       name: { bn: "আম বাগান", en: "Mango Orchard" },
       desc: {
@@ -104,7 +104,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "chicken", img: "assets/project-chicken-2.jpg",
+      id: "chicken", img: "assets/project-chicken-2.webp",
       budgetLakh: 8, months: 6, ret: [20, 30],
       name: { bn: "মুরগির ফার্ম", en: "Chicken Farm" },
       desc: {
@@ -127,7 +127,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "agriculture", img: "assets/project-agriculture.jpg",
+      id: "agriculture", img: "assets/project-agriculture.webp",
       budgetLakh: 5, months: 6, ret: [18, 25],
       name: { bn: "কৃষি", en: "Agriculture" },
       desc: {
@@ -150,7 +150,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "vegetables", img: "assets/project-vegetables.jpg",
+      id: "vegetables", img: "assets/project-vegetables.webp",
       budgetLakh: 3, months: 4, ret: [20, 30],
       name: { bn: "সবজি", en: "Vegetables" },
       desc: {
