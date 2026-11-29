@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
 
@@ -132,6 +132,7 @@
       <div class="carousel-nav">
         <button type="button" class="car-btn" id="project-prev" aria-label="Previous">‹</button>
         <div class="car-dots" id="project-dots"></div>
+        <span class="car-count" id="project-count"></span>
         <button type="button" class="car-btn" id="project-next" aria-label="Next">›</button>
       </div>
     </div>
@@ -154,6 +155,7 @@
       <div class="carousel-nav">
         <button type="button" class="car-btn" id="upcoming-prev" aria-label="Previous">‹</button>
         <div class="car-dots" id="upcoming-dots"></div>
+        <span class="car-count" id="upcoming-count"></span>
         <button type="button" class="car-btn" id="upcoming-next" aria-label="Next">›</button>
       </div>
     </div>
@@ -190,6 +192,7 @@
       <div class="carousel-nav">
         <button type="button" class="car-btn" id="stock-prev" aria-label="Previous">‹</button>
         <div class="car-dots" id="stock-dots"></div>
+        <span class="car-count" id="stock-count"></span>
         <button type="button" class="car-btn" id="stock-next" aria-label="Next">›</button>
       </div>
     </div>
@@ -199,6 +202,7 @@
       <div class="carousel-nav">
         <button type="button" class="car-btn" id="listing-prev" aria-label="Previous">‹</button>
         <div class="car-dots" id="listing-dots"></div>
+        <span class="car-count" id="listing-count"></span>
         <button type="button" class="car-btn" id="listing-next" aria-label="Next">›</button>
       </div>
     </div>
@@ -242,6 +246,12 @@
       <p class="lead" data-i18n="ops.sub">Fish, shrimp, mango, vegetables, chicken, cattle, paddy — whatever it is, every step is in Gangchil's hands.</p>
     </div>
     <div class="ops-chain" id="ops-chain"><!-- filled from data.js --></div>
+    <div class="carousel-nav">
+      <button type="button" class="car-btn" id="ops-prev" aria-label="Previous">‹</button>
+      <div class="car-dots" id="ops-dots"></div>
+      <span class="car-count" id="ops-count"></span>
+      <button type="button" class="car-btn" id="ops-next" aria-label="Next">›</button>
+    </div>
     <h3 class="sub-head" data-i18n="ops.areasTitle">Our work areas</h3>
     <div class="cards ops-areas" id="ops-areas"><!-- filled from data.js --></div>
   </div>
@@ -756,6 +766,6 @@
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="data.js?v=11"></script>
-<script src="script.js?v=15"></script>
+<script src="script.js?v=16"></script>
 </body>
 </html>

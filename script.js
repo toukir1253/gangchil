@@ -320,7 +320,9 @@ const I18N = {
     "team.toukirText": "প্ল্যাটফর্মের দৈনন্দিন কাজ চালান এবং খামারি ও ইনভেস্টরদের মধ্যে সমন্বয় করেন — প্রতিটা প্রজেক্ট যেন দুই পক্ষকেই তাদের লাভের ভাগ ঠিকমতো দেয়, সেটা নিশ্চিত করেন।",
     "team.photoSoon": "ছবি শীঘ্রই আসছে",
     "car.prev": "আগেরটি",
-    "car.next": "পরেরটি"
+    "car.next": "পরেরটি",
+    "car.count": "{a}–{b} / মোট {t}টি",
+    "car.countOne": "{a} / মোট {t}টি"
   },
   en: {
     "nav.projects": "Projects",
@@ -637,7 +639,9 @@ const I18N = {
     "team.toukirText": "Runs the platform day to day and coordinates farmers and investors — making sure every project delivers its share of the profit to both sides.",
     "team.photoSoon": "Photo coming soon",
     "car.prev": "Previous",
-    "car.next": "Next"
+    "car.next": "Next",
+    "car.count": "{a}–{b} of {t}",
+    "car.countOne": "{a} of {t}"
   }
 };
 
@@ -905,23 +909,24 @@ function renderProjects() {
       document.getElementById("join").scrollIntoView?.({ behavior: "smooth" });
     });
   });
-  refreshCarousel("project-grid", "project-dots");
+  refreshCarousel("project-grid", "project-dots", ".card", "project-count");
 }
 
 /* ---------- ক্যারোসেল (সোয়াইপ + বোতাম + ডট) ---------- */
 // ট্র্যাক = .cards.carousel; ডট একটা কার্ডের জন্য একটা।
 // স্ক্রল-লিসেনার একবারই বসে (dataset.carInit), ডট শুধু নতুন করে সাজানো হয়।
 function carouselStep(track) {
-  const card = track.querySelector(".card");
+  const card = track.querySelector(track.dataset.cardSel || ".card");
   if (!card) return 300;
   const w = card.getBoundingClientRect ? card.getBoundingClientRect().width : 0;
   return (w || 300) + 18;
 }
-function refreshCarousel(trackId, dotsId) {
+function refreshCarousel(trackId, dotsId, cardSel, countId) {
   const track = document.getElementById(trackId);
   const dots = document.getElementById(dotsId);
   if (!track || !dots) return;
-  const cards = track.querySelectorAll(".card");
+  track.dataset.cardSel = cardSel || ".card";
+  const cards = track.querySelectorAll(track.dataset.cardSel);
   dots.innerHTML = Array.from(cards).map((_, i) =>
     '<button type="button" class="car-dot' + (i === 0 ? " active" : "") + '" data-i="' + i + '" aria-label="' + t("car.next") + " " + (i + 1) + '"></button>').join("");
   dots.querySelectorAll(".car-dot").forEach(d => {
@@ -931,14 +936,29 @@ function refreshCarousel(trackId, dotsId) {
       else track.scrollLeft = i * carouselStep(track);
     });
   });
+  updateCarCount(track, cards, countId);
   if (!track.dataset.carInit) {
     track.dataset.carInit = "1";
     track.addEventListener("scroll", () => {
       const step = carouselStep(track);
       const i = Math.round(track.scrollLeft / step);
       dots.querySelectorAll(".car-dot").forEach((d, j) => d.classList.toggle("active", j === i));
+      updateCarCount(track, cards, countId);
     }, { passive: true });
   }
+}
+/* ক্যারোসেলে এখন কোনগুলো দেখা যাচ্ছে + মোট কয়টা: "১–২ / মোট ৬টি" */
+function updateCarCount(track, cards, countId) {
+  const el = countId && document.getElementById(countId);
+  if (!el || !cards.length) return;
+  const total = cards.length;
+  const step = carouselStep(track);
+  const vis = Math.max(1, Math.round((track.clientWidth || step) / step));
+  let i = Math.round(track.scrollLeft / step);
+  i = Math.max(0, Math.min(i, total - 1));
+  const a = i + 1, b = Math.min(i + vis, total);
+  const pat = t(a === b ? "car.countOne" : "car.count");
+  el.textContent = pat.replace("{a}", fmtNum(a)).replace("{b}", fmtNum(b)).replace("{t}", fmtNum(total));
 }
 function wireCarouselBtns(trackId, prevId, nextId) {
   const track = document.getElementById(trackId);
@@ -985,7 +1005,7 @@ function renderFishStock() {
       if (s) onBuy({ id: s.id, title: pickLang(s.name), cat: pickLang(s.origin), qty: "", price: pickLang(s.price), loc: pickLang(s.origin), seller: "Gangchil" });
     });
   });
-  refreshCarousel("stock-grid", "stock-dots");
+  refreshCarousel("stock-grid", "stock-dots", ".card", "stock-count");
 }
 
 /* ---------- আসন্ন ধরা ---------- */
@@ -1019,7 +1039,7 @@ function renderUpcoming() {
       if (u) onBuy({ id: u.id, title: pickLang(u.name), cat: pickLang(u.tide), qty: pickLang(u.minOrder), price: pickLang(u.price), loc: pickLang(u.origin), seller: "Gangchil" });
     });
   });
-  refreshCarousel("upcoming-grid", "upcoming-dots");
+  refreshCarousel("upcoming-grid", "upcoming-dots", ".card", "upcoming-count");
 }
 
 /* ---------- আমাদের কাজ — ধাপের চেইন + কাজের ক্ষেত্র ---------- */
@@ -1041,6 +1061,7 @@ function renderOperations() {
         <div class="card-body"><h3>${pickLang(a.title)}</h3><p class="desc">${pickLang(a.text)}</p></div>
       </article>`).join("");
   }
+  refreshCarousel("ops-chain", "ops-dots", ".ops-step", "ops-count");
 }
 
 /* ---------- প্রশ্নোত্তর (FAQ অ্যাকর্ডিয়ন) ---------- */
@@ -1278,7 +1299,7 @@ function renderListings() {
   const list = all.filter(l => (!q || (l.title + " " + l.loc + " " + l.cat).toLowerCase().includes(q)) && (!cat || l.cat === cat) && (!loc || l.loc === loc));
   if (!list.length) {
     grid.innerHTML = `<p class="lead">${t("market.empty")}</p>`;
-    refreshCarousel("listing-grid", "listing-dots");
+    refreshCarousel("listing-grid", "listing-dots", ".card", "listing-count");
     return;
   }
   grid.innerHTML = list.map(l => `
@@ -1309,7 +1330,7 @@ function renderListings() {
       if (l) onBuy(l);
     });
   });
-  refreshCarousel("listing-grid", "listing-dots");
+  refreshCarousel("listing-grid", "listing-dots", ".card", "listing-count");
 }
 function marketImage(cat) {
   if (/চিংড়ি|Shrimp/i.test(cat)) return "assets/project-shrimp-2.webp";
@@ -1711,6 +1732,7 @@ document.addEventListener("DOMContentLoaded", () => {
   wireCarouselBtns("stock-grid", "stock-prev", "stock-next");
   wireCarouselBtns("upcoming-grid", "upcoming-prev", "upcoming-next");
   wireCarouselBtns("listing-grid", "listing-prev", "listing-next");
+  wireCarouselBtns("ops-chain", "ops-prev", "ops-next");
   const blogSearch = document.getElementById("blog-search");
   if (blogSearch) blogSearch.addEventListener("input", () => { blogQuery = blogSearch.value.trim(); renderBlog(); });
   document.querySelectorAll("#blog-chips .chip-btn").forEach(c => {
