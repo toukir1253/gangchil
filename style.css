@@ -31,22 +31,19 @@ html { scroll-behavior: smooth; }
 body {
   font-family: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--ink);
-  background-color: var(--cream);
-  background-image: url("assets/bg-garden.webp");
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: cover;
+  background-color: #eef0ee;
+  background-image: linear-gradient(180deg, #ffffff 0%, #edeef0 55%, #dde9db 100%);
   background-attachment: fixed;
   line-height: 1.65;
   font-size: 16px;
 }
-/* বাগানের ছবির উপর মাঝারি ক্রিমের আস্তর — ছবিটা মোটামুটি বোঝা যাবে, লেখাও পরিষ্কার পড়া যাবে */
+/* সাদা-অ্যাশ ব্যাকগ্রাউন্ড — উপরে সাদা, নিচে অ্যাশ (সবুজ-অ্যাশ), নিচটা সাদা থাকবে না */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: rgba(250, 246, 239, 0.6);
+  background: rgba(255, 255, 255, 0.08);
   pointer-events: none;
 }
 
@@ -136,32 +133,32 @@ nav a:hover { color: var(--accent); }
 /* ছোট বোতাম — প্রজেক্টের "ইনভেস্ট" আর বাজারের "কিনতে চাই" বোতামের লেখা ছোট রাখতে */
 .btn-sm { font-size: 0.9rem; padding: 10px 16px; min-height: 44px; }
 
-/* ---------- হিরো (সাদা-অ্যাশ ব্যাকগ্রাউন্ড, পানির সবুজ আভা, লেখার পেছনে গাঢ় সবুজ ব্যান্ড) ---------- */
+/* ---------- হিরো (WeGro-স্টাইল: পুরো ছবি, তার উপর সাদা লেখা) ---------- */
 .hero {
   background:
-    linear-gradient(115deg, rgba(15, 118, 110, 0.22) 0%, rgba(15, 118, 110, 0.05) 45%, rgba(15, 118, 110, 0.18) 100%),
-    linear-gradient(180deg, #ffffff 0%, #edeef0 55%, #dde9db 100%);
+    linear-gradient(180deg, rgba(0, 0, 0, 0.28) 0%, rgba(0, 0, 0, 0.10) 45%, rgba(0, 0, 0, 0.48) 100%),
+    url("assets/hero-shrimp.webp") center center / cover no-repeat;
   padding: 52px 0 64px;
 }
 .hero-in { display: grid; gap: 32px; align-items: center; }
 @media (min-width: 820px) { .hero-in { grid-template-columns: 1.15fr 0.85fr; } }
-.hero h1 { font-size: 2.1rem; margin: 10px 0 12px; color: #fff; background: rgba(13, 110, 100, 0.94); padding: 10px 18px; border-radius: 14px; display: inline-block; box-decoration-break: clone; -webkit-box-decoration-break: clone; line-height: 1.35; }
+.hero h1 { font-size: 2.1rem; margin: 10px 0 12px; color: #fff; }
 @media (min-width: 820px) { .hero h1 { font-size: 2.6rem; } }
-.hero p.sub { color: #33463a; font-size: 1.1rem; margin-bottom: 22px; max-width: 520px; }
+.hero p.sub { color: rgba(255, 255, 255, 0.94); font-size: 1.1rem; margin-bottom: 22px; max-width: 520px; }
 .hero .eyebrow {
-  color: var(--green-deep); background: #fff;
-  border-color: var(--line);
+  color: #fff; background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.4);
 }
 .hero .btn-ghost {
-  background: transparent; color: var(--green-deep);
-  border: 1.5px solid var(--green-deep);
+  background: transparent; color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
 }
-.hero .btn-ghost:hover { background: var(--green-soft); }
+.hero .btn-ghost:hover { background: rgba(255, 255, 255, 0.16); }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
 .hero-chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .hero .chip {
-  color: var(--green-deep); background: #fff;
-  border-color: var(--line);
+  color: #fff; background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.35);
 }
 .chip {
   font-size: 0.9rem; font-weight: 600; color: var(--green-deep);
@@ -174,10 +171,10 @@ nav a:hover { color: var(--accent); }
 }
 .hero-logo img { border-radius: 14px; width: 100%; max-width: 420px; margin: 0 auto; }
 .hero-logo .tagline {
-  margin-top: 14px; font-size: 0.95rem; color: var(--green-deep); font-style: italic;
+  margin-top: 14px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.88); font-style: italic;
 }
 .hero-logo .start-badge {
-  display: inline-block; margin-top: 12px; background: var(--green);
+  display: inline-block; margin-top: 12px; background: rgba(255, 255, 255, 0.2);
   color: #fff; font-weight: 700; font-size: 0.9rem;
   padding: 6px 14px; border-radius: 999px;
 }
