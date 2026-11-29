@@ -116,6 +116,7 @@ const I18N = {
     "ceo.contact": "যোগাযোগ:",
     "footer.about": "গাংচিল একটি কৃষি ফিনটেক প্ল্যাটফর্ম — ইনভেস্টর আর খামারীকে এক জায়গায় আনে।",
     "footer.contact": "যোগাযোগ",
+    "footer.quick": "দ্রুত লিংক",
     "footer.address": "সাতক্ষীরা, বাংলাদেশ",
     "footer.privacy": "গোপনীয়তা নীতি",
     "footer.terms": "শর্তাবলী",
@@ -338,6 +339,7 @@ const I18N = {
     "ceo.contact": "Contact:",
     "footer.about": "Gangchil is an agri-fintech platform — it brings investors and farmers together in one place.",
     "footer.contact": "Contact",
+    "footer.quick": "Quick links",
     "footer.address": "Satkhira, Bangladesh",
     "footer.privacy": "Privacy policy",
     "footer.terms": "Terms",
@@ -587,15 +589,26 @@ function applyLang() {
 /* ---------- ড্যাশবোর্ড (হাইব্রিড) ---------- */
 // অগ্রাধিকার: data.js-এর override (null নয় এমন মান) >
 // Supabase public_stats ভিউয়ের live সংখ্যা > data.js-এর সংখ্যা।
+// কাউন্টার অ্যানিমেশনের অবস্থা: লক্ষ্য মান statsTargets-এ থাকে;
+// অ্যানিমেশন না হওয়া পর্যন্ত show() শুধু লক্ষ্য জমা রাখে, DOM-এ
+// চূড়ান্ত মান লেখে না — স্ক্রলে এলে ০ থেকে গুনে উঠবে।
+let statsAnimated = false;
+let statsAnimating = false;
+let statsTargets = null; // { farmers, investors, invested, projects }
 function renderStats() {
   const d = GANGCHIL_DATA.dashboard;
-  const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
   const ov = d.override || {};
   const show = (farmers, investors, invested) => {
-    set("stat-farmers", fmtNum(ov.farmers ?? farmers));
-    set("stat-investors", fmtNum(ov.investors ?? investors));
-    set("stat-invested", fmtMoney(ov.totalInvested ?? invested));
-    set("stat-projects", fmtNum(d.projects));
+    statsTargets = {
+      farmers: ov.farmers ?? farmers,
+      investors: ov.investors ?? investors,
+      invested: ov.totalInvested ?? invested,
+      projects: d.projects
+    };
+    // অ্যানিমেশন হয়ে গেলে চূড়ান্ত মান সরাসরি লিখবে
+    // (ভাষা বদল / live সংখ্যা এলে); অ্যানিমেশন চলাকালীন
+    // লিখবে না — নইলে গোনার মাঝখানে সংখ্যা লাফিয়ে যেত।
+    if (statsAnimated && !statsAnimating) writeStatsFinal();
   };
   show(d.farmers, d.investors, d.totalInvested);
   if (typeof SUPABASE_URL === "undefined" || !SUPABASE_URL || !SUPABASE_ANON_KEY) return;
@@ -613,6 +626,53 @@ function renderStats() {
       );
     })
     .catch(() => { /* live সংখ্যা না এলে data.js-এর সংখ্যাই থাকবে */ });
+}
+
+/* ---------- ড্যাশবোর্ডের সংখ্যা গুনে ওঠা (কাউন্টার) ---------- */
+// .stats-band প্রথমবার স্ক্রলে এলে ৪টি সংখ্যা ~১.২ সেকেন্ডে ০ থেকে
+// আসল মানে গুনে উঠবে (fmtNum/fmtMoney দিয়ে — বাংলা/ইংরেজি দুই ভাষাতেই)।
+// prefers-reduced-motion থাকলে বা IntersectionObserver না থাকলে
+// চূড়ান্ত মান সরাসরি দেখাবে, অ্যানিমেশন নয়।
+function writeStatsFinal() {
+  if (!statsTargets) return;
+  const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+  set("stat-farmers", fmtNum(statsTargets.farmers));
+  set("stat-investors", fmtNum(statsTargets.investors));
+  set("stat-invested", fmtMoney(statsTargets.invested));
+  set("stat-projects", fmtNum(statsTargets.projects));
+}
+function animateStats() {
+  if (statsAnimated || !statsTargets) return;
+  statsAnimated = true;
+  statsAnimating = true;
+  const reduce = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("requestAnimationFrame" in window)) { statsAnimating = false; writeStatsFinal(); return; }
+  const start = Date.now();
+  const dur = 1200;
+  const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+  const step = () => {
+    const p = Math.min(1, (Date.now() - start) / dur);
+    const e = 1 - Math.pow(1 - p, 3); // easeOutCubic
+    // লক্ষ্য মান সরাসরি statsTargets থেকে পড়া — live সংখ্যা
+    // অ্যানিমেশনের মাঝখানে এলে গোনা সেখানেই মসৃণভাবে মিলবে।
+    set("stat-farmers", fmtNum(Math.round(statsTargets.farmers * e)));
+    set("stat-investors", fmtNum(Math.round(statsTargets.investors * e)));
+    set("stat-invested", fmtMoney(Math.round(statsTargets.invested * e)));
+    set("stat-projects", fmtNum(Math.round(statsTargets.projects * e)));
+    if (p < 1) requestAnimationFrame(step);
+    else { statsAnimating = false; writeStatsFinal(); }
+  };
+  requestAnimationFrame(step);
+}
+function watchStatsCounter() {
+  const band = document.querySelector(".stats-band");
+  if (!band || !("IntersectionObserver" in window)) { writeStatsFinal(); statsAnimated = true; return; }
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { obs.disconnect(); animateStats(); }
+    });
+  }, { threshold: 0.3 });
+  obs.observe(band);
 }
 
 /* ---------- প্রজেক্ট কার্ড ---------- */
@@ -835,9 +895,9 @@ function renderListings() {
 }
 function marketImage(cat) {
   if (/চিংড়ি|Shrimp/i.test(cat)) return "assets/project-shrimp-2.webp";
-  if (/গরু|Cattle/i.test(cat)) return "assets/project-cow-goat-2.webp";
+  if (/গরু|Cattle/i.test(cat)) return "assets/market-cow.webp";
   if (/মুরগি|Chicken/i.test(cat)) return "assets/project-chicken-2.webp";
-  if (/আম|Mango/i.test(cat)) return "assets/project-mango-2.webp";
+  if (/আম|Mango/i.test(cat)) return "assets/project-mango-3.webp";
   if (/সবজি|Vegetable/i.test(cat)) return "assets/project-vegetables.webp";
   return "assets/project-agriculture.webp";
 }
@@ -1215,4 +1275,5 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   loadListings();
   applyLang();
+  watchStatsCounter();
 });

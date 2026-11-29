@@ -81,7 +81,7 @@ const GANGCHIL_DATA = {
       }
     },
     {
-      id: "mango", img: "assets/project-mango-2.webp",
+      id: "mango", img: "assets/project-mango-3.webp",
       budgetLakh: 10, months: 12, ret: [18, 25],
       name: { bn: "আম বাগান", en: "Mango Orchard" },
       desc: {
@@ -190,6 +190,7 @@ const GANGCHIL_DATA = {
     },
     {
       id: "demo-fry",
+      image: "assets/market-shrimp-fry.webp",
       title: { bn: "বাগদা চিংড়ির পোনা", en: "Bagda shrimp fry" },
       cat: { bn: "চিংড়ি", en: "Shrimp" },
       qty: { bn: "১০,০০০ পোনা", en: "10,000 fry" },
@@ -208,6 +209,7 @@ const GANGCHIL_DATA = {
     },
     {
       id: "demo-cow",
+      image: "assets/market-cow.webp",
       title: { bn: "গাভী গরু — ১টি", en: "Dairy cow — 1" },
       cat: { bn: "গরু", en: "Cattle" },
       qty: { bn: "১টি", en: "1" },
